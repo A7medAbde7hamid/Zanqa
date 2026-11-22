@@ -17,14 +17,31 @@
               "difficulty": "easy",
               "question_text": "Computer programs are also known as:",
               "options": [
-                { "option_id": "A", "text": "Hardware" },
-                { "option_id": "B", "text": "Software" },
-                { "option_id": "C", "text": "Input devices" },
-                { "option_id": "D", "text": "Operating systems" }
+                {
+                  "option_id": "A",
+                  "text": "Hardware"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Software"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Input devices"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Operating systems"
+                }
               ],
               "correct_answer": "B",
               "explanation": "The lecture states that computer programs, known as software, are instructions to the computer.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Programs, Algorithms, and Flowchart Symbols", "page": 1, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Programs, Algorithms, and Flowchart Symbols",
+                "page": 1,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -34,14 +51,31 @@
               "difficulty": "medium",
               "question_text": "An algorithm is defined as:",
               "options": [
-                { "option_id": "A", "text": "A set of instructions written in machine language" },
-                { "option_id": "B", "text": "An ordered set of unambiguous steps that describes a process" },
-                { "option_id": "C", "text": "A flowchart symbol for decision making" },
-                { "option_id": "D", "text": "A high-level programming language" }
+                {
+                  "option_id": "A",
+                  "text": "A set of instructions written in machine language"
+                },
+                {
+                  "option_id": "B",
+                  "text": "An ordered set of unambiguous steps that describes a process"
+                },
+                {
+                  "option_id": "C",
+                  "text": "A flowchart symbol for decision making"
+                },
+                {
+                  "option_id": "D",
+                  "text": "A high-level programming language"
+                }
               ],
               "correct_answer": "B",
               "explanation": "The lecture defines an algorithm as an ordered set of unambiguous steps that describes a process.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Programs, Algorithms, and Flowchart Symbols", "page": 1, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Programs, Algorithms, and Flowchart Symbols",
+                "page": 1,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -51,14 +85,31 @@
               "difficulty": "easy",
               "question_text": "Which flowchart symbol is used to represent the beginning or the end of a task?",
               "options": [
-                { "option_id": "A", "text": "Flowline" },
-                { "option_id": "B", "text": "Terminal" },
-                { "option_id": "C", "text": "Processing" },
-                { "option_id": "D", "text": "Decision" }
+                {
+                  "option_id": "A",
+                  "text": "Flowline"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Terminal"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Processing"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Decision"
+                }
               ],
               "correct_answer": "B",
               "explanation": "The Terminal symbol is used to represent the beginning (Start) or the end (End) of a task.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Programs, Algorithms, and Flowchart Symbols", "page": 1, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Programs, Algorithms, and Flowchart Symbols",
+                "page": 1,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -68,14 +119,31 @@
               "difficulty": "easy",
               "question_text": "Which flowchart symbol is used for arithmetic and data-manipulation operations?",
               "options": [
-                { "option_id": "A", "text": "Input/Output" },
-                { "option_id": "B", "text": "Decision" },
-                { "option_id": "C", "text": "Processing" },
-                { "option_id": "D", "text": "Flowline" }
+                {
+                  "option_id": "A",
+                  "text": "Input/Output"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Decision"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Processing"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Flowline"
+                }
               ],
               "correct_answer": "C",
               "explanation": "The Processing symbol is used for arithmetic and data-manipulation operations.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Programs, Algorithms, and Flowchart Symbols", "page": 1, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Programs, Algorithms, and Flowchart Symbols",
+                "page": 1,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -85,14 +153,31 @@
               "difficulty": "medium",
               "question_text": "Which flowchart symbol is used for any logic or comparison operations?",
               "options": [
-                { "option_id": "A", "text": "Flowline" },
-                { "option_id": "B", "text": "Terminal" },
-                { "option_id": "C", "text": "Input/Output" },
-                { "option_id": "D", "text": "Decision" }
+                {
+                  "option_id": "A",
+                  "text": "Flowline"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Terminal"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Input/Output"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Decision"
+                }
               ],
               "correct_answer": "D",
               "explanation": "The Decision symbol is used for any logic or comparison operations.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Programs, Algorithms, and Flowchart Symbols", "page": 1, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Programs, Algorithms, and Flowchart Symbols",
+                "page": 1,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             }
@@ -107,14 +192,31 @@
               "difficulty": "easy",
               "question_text": "Which statement structure follows instructions from one line to the next without skipping over any lines?",
               "options": [
-                { "option_id": "A", "text": "Sequence" },
-                { "option_id": "B", "text": "Decision" },
-                { "option_id": "C", "text": "Looping" },
-                { "option_id": "D", "text": "Branching" }
+                {
+                  "option_id": "A",
+                  "text": "Sequence"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Decision"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Looping"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Branching"
+                }
               ],
               "correct_answer": "A",
               "explanation": "The lecture defines sequence as following instructions from one line to the next without skipping over any lines.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Control Structures: Sequence, Decision, and Looping", "page": 1, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Control Structures: Sequence, Decision, and Looping",
+                "page": 1,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -124,14 +226,31 @@
               "difficulty": "medium",
               "question_text": "In a decision structure, if the answer to a question is \"Yes\" then one group of instructions is executed; if the answer is \"No,\" then:",
               "options": [
-                { "option_id": "A", "text": "The program stops" },
-                { "option_id": "B", "text": "Another group of instructions is executed" },
-                { "option_id": "C", "text": "The same group is executed again" },
-                { "option_id": "D", "text": "The program loops indefinitely" }
+                {
+                  "option_id": "A",
+                  "text": "The program stops"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Another group of instructions is executed"
+                },
+                {
+                  "option_id": "C",
+                  "text": "The same group is executed again"
+                },
+                {
+                  "option_id": "D",
+                  "text": "The program loops indefinitely"
+                }
               ],
               "correct_answer": "B",
               "explanation": "The lecture states that if the answer is \"No,\" then another group is executed.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Control Structures: Sequence, Decision, and Looping", "page": 1, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Control Structures: Sequence, Decision, and Looping",
+                "page": 1,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -141,14 +260,31 @@
               "difficulty": "easy",
               "question_text": "A series of instructions that are executed over and over is called:",
               "options": [
-                { "option_id": "A", "text": "Sequence" },
-                { "option_id": "B", "text": "Decision" },
-                { "option_id": "C", "text": "Looping" },
-                { "option_id": "D", "text": "Terminal" }
+                {
+                  "option_id": "A",
+                  "text": "Sequence"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Decision"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Looping"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Terminal"
+                }
               ],
               "correct_answer": "C",
               "explanation": "The lecture defines looping as a series of instructions executed over and over.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Control Structures: Sequence, Decision, and Looping", "page": 1, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Control Structures: Sequence, Decision, and Looping",
+                "page": 1,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -160,7 +296,12 @@
               "correct_answer": false,
               "explanation": "The example algorithm for average uses a sequence structure: input sum, compute average, output average. There is no decision.",
               "correction": "The algorithm for finding the average of six numbers uses a sequence structure, not a decision structure.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Control Structures: Sequence, Decision, and Looping", "page": 2, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Control Structures: Sequence, Decision, and Looping",
+                "page": 2,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -172,13 +313,34 @@
               "max_score": 10,
               "model_answer": "Start\nUse variable: score\nInput score\nIF score >= 50\n    print(\"Pass\")\nELSE\n    print(\"Fail\")\nStop\nFlowchart: Terminal Start; Input/Output symbol for input score; Decision symbol for score >= 50; two branches: true leads to Input/Output print(\"Pass\"), false leads to Input/Output print(\"Fail\"); both branches lead to Terminal Stop.",
               "grading_rubric": [
-                { "criterion": "Start and variable", "description": "Includes Start, variable score, and input score.", "points": 2 },
-                { "criterion": "Decision condition", "description": "Correctly uses IF score >= 50 with true/false branches.", "points": 3 },
-                { "criterion": "Output messages", "description": "Prints \"Pass\" for true and \"Fail\" for false.", "points": 2 },
-                { "criterion": "Flowchart symbols", "description": "Uses terminal, input/output, decision symbols correctly and connects them with flowlines.", "points": 3 }
+                {
+                  "criterion": "Start and variable",
+                  "description": "Includes Start, variable score, and input score.",
+                  "points": 2
+                },
+                {
+                  "criterion": "Decision condition",
+                  "description": "Correctly uses IF score >= 50 with true/false branches.",
+                  "points": 3
+                },
+                {
+                  "criterion": "Output messages",
+                  "description": "Prints \"Pass\" for true and \"Fail\" for false.",
+                  "points": 2
+                },
+                {
+                  "criterion": "Flowchart symbols",
+                  "description": "Uses terminal, input/output, decision symbols correctly and connects them with flowlines.",
+                  "points": 3
+                }
               ],
               "grading_notes": "Accept equivalent pseudocode and flowchart that correctly represent the decision structure.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Control Structures: Sequence, Decision, and Looping", "page": 3, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Control Structures: Sequence, Decision, and Looping",
+                "page": 3,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             }
@@ -193,14 +355,31 @@
               "difficulty": "easy",
               "question_text": "A program written in a high-level programming language is called:",
               "options": [
-                { "option_id": "A", "text": "Machine code" },
-                { "option_id": "B", "text": "Source program or source code" },
-                { "option_id": "C", "text": "Bytecode" },
-                { "option_id": "D", "text": "Object code" }
+                {
+                  "option_id": "A",
+                  "text": "Machine code"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Source program or source code"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Bytecode"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Object code"
+                }
               ],
               "correct_answer": "B",
               "explanation": "The lecture states that a program written in a high-level language is called a source program or source code.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Compilation and Execution", "page": 5, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Compilation and Execution",
+                "page": 5,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -210,14 +389,31 @@
               "difficulty": "medium",
               "question_text": "Which tool reads one statement from the source code, translates it to machine code, and executes it right away?",
               "options": [
-                { "option_id": "A", "text": "Compiler" },
-                { "option_id": "B", "text": "Interpreter" },
-                { "option_id": "C", "text": "Editor" },
-                { "option_id": "D", "text": "Linker" }
+                {
+                  "option_id": "A",
+                  "text": "Compiler"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Interpreter"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Editor"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Linker"
+                }
               ],
               "correct_answer": "B",
               "explanation": "The lecture defines an interpreter as reading one statement, translating it to machine code, and executing it right away.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Compilation and Execution", "page": 5, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Compilation and Execution",
+                "page": 5,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -227,14 +423,31 @@
               "difficulty": "medium",
               "question_text": "Which tool translates the entire source code into a machine-code file, which is then executed?",
               "options": [
-                { "option_id": "A", "text": "Interpreter" },
-                { "option_id": "B", "text": "Compiler" },
-                { "option_id": "C", "text": "Debugger" },
-                { "option_id": "D", "text": "Profiler" }
+                {
+                  "option_id": "A",
+                  "text": "Interpreter"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Compiler"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Debugger"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Profiler"
+                }
               ],
               "correct_answer": "B",
               "explanation": "The lecture defines a compiler as translating the entire source code into a machine-code file, which is then executed.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Compilation and Execution", "page": 5, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Compilation and Execution",
+                "page": 5,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -244,14 +457,31 @@
               "difficulty": "easy",
               "question_text": "What is the file extension for a Java bytecode file?",
               "options": [
-                { "option_id": "A", "text": ".exe" },
-                { "option_id": "B", "text": ".class" },
-                { "option_id": "C", "text": ".java" },
-                { "option_id": "D", "text": ".code" }
+                {
+                  "option_id": "A",
+                  "text": ".exe"
+                },
+                {
+                  "option_id": "B",
+                  "text": ".class"
+                },
+                {
+                  "option_id": "C",
+                  "text": ".java"
+                },
+                {
+                  "option_id": "D",
+                  "text": ".code"
+                }
               ],
               "correct_answer": "B",
               "explanation": "The lecture shows Java Bytecodes (.class) as an intermediate step.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Compilation and Execution", "page": 5, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Compilation and Execution",
+                "page": 5,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -263,7 +493,12 @@
               "correct_answer": false,
               "explanation": "The lecture lists Source Codes (.java) and Java Bytecodes (.class).",
               "correction": "Java source code file has a .java extension; bytecode has .class.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Compilation and Execution", "page": 5, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Compilation and Execution",
+                "page": 5,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -275,7 +510,12 @@
               "correct_answer": true,
               "explanation": "The lecture states that Java is Object-Oriented (OO).",
               "correction": null,
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Compilation and Execution", "page": 5, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Compilation and Execution",
+                "page": 5,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -287,12 +527,29 @@
               "max_score": 10,
               "model_answer": "An interpreter reads one statement from the source code, translates it to machine code, and executes it right away. A compiler translates the entire source code into a machine-code file, which is then executed. Java programs normally go through three steps: 1) Source Codes (.java) – write source code using an editor or IDE; 2) Java Bytecodes (.class) – use Java compiler to compile/build; 3) Run/Execute – use Java Runtime to run the bytecode.",
               "grading_rubric": [
-                { "criterion": "Interpreter definition", "description": "States that interpreter translates and executes one statement at a time.", "points": 3 },
-                { "criterion": "Compiler definition", "description": "States that compiler translates entire source code into machine-code file before execution.", "points": 3 },
-                { "criterion": "Java steps", "description": "Lists Source Codes (.java), Java Bytecodes (.class), and Run/Execute.", "points": 4 }
+                {
+                  "criterion": "Interpreter definition",
+                  "description": "States that interpreter translates and executes one statement at a time.",
+                  "points": 3
+                },
+                {
+                  "criterion": "Compiler definition",
+                  "description": "States that compiler translates entire source code into machine-code file before execution.",
+                  "points": 3
+                },
+                {
+                  "criterion": "Java steps",
+                  "description": "Lists Source Codes (.java), Java Bytecodes (.class), and Run/Execute.",
+                  "points": 4
+                }
               ],
               "grading_notes": "Accept equivalent wording that reflects the lecture's definitions and steps.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Compilation and Execution", "page": 5, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Compilation and Execution",
+                "page": 5,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             }
@@ -307,14 +564,31 @@
               "difficulty": "easy",
               "question_text": "Which of the following is a single-line comment in Java?",
               "options": [
-                { "option_id": "A", "text": "/* comment */" },
-                { "option_id": "B", "text": "// comment" },
-                { "option_id": "C", "text": "<!-- comment -->" },
-                { "option_id": "D", "text": "# comment" }
+                {
+                  "option_id": "A",
+                  "text": "/* comment */"
+                },
+                {
+                  "option_id": "B",
+                  "text": "// comment"
+                },
+                {
+                  "option_id": "C",
+                  "text": "<!-- comment -->"
+                },
+                {
+                  "option_id": "D",
+                  "text": "# comment"
+                }
               ],
               "correct_answer": "B",
               "explanation": "The lecture shows single-line comment as //.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols", "page": 5, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols",
+                "page": 5,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -324,14 +598,31 @@
               "difficulty": "medium",
               "question_text": "Reserved words in Java are:",
               "options": [
-                { "option_id": "A", "text": "Words that have a specific meaning to the compiler and cannot be used for other purposes" },
-                { "option_id": "B", "text": "Words that can be used as class names" },
-                { "option_id": "C", "text": "Words that must start with a digit" },
-                { "option_id": "D", "text": "Words that contain spaces" }
+                {
+                  "option_id": "A",
+                  "text": "Words that have a specific meaning to the compiler and cannot be used for other purposes"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Words that can be used as class names"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Words that must start with a digit"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Words that contain spaces"
+                }
               ],
               "correct_answer": "A",
               "explanation": "The lecture defines reserved words/keywords as words that have a specific meaning to the compiler and cannot be used for other purposes.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols", "page": 6, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols",
+                "page": 6,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -341,14 +632,31 @@
               "difficulty": "easy",
               "question_text": "Which of the following is a valid class name in Java?",
               "options": [
-                { "option_id": "A", "text": "123student" },
-                { "option_id": "B", "text": "Student Class" },
-                { "option_id": "C", "text": "Student_Class" },
-                { "option_id": "D", "text": "class" }
+                {
+                  "option_id": "A",
+                  "text": "123student"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Student Class"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Student_Class"
+                },
+                {
+                  "option_id": "D",
+                  "text": "class"
+                }
               ],
               "correct_answer": "C",
               "explanation": "Valid class names consist of letters, digits, underscores, and dollar signs; cannot start with a digit, be a reserved word, or contain spaces. Student_Class is valid.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols", "page": 6, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols",
+                "page": 6,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -358,14 +666,31 @@
               "difficulty": "medium",
               "question_text": "Which of the following is an invalid class name?",
               "options": [
-                { "option_id": "A", "text": "Student" },
-                { "option_id": "B", "text": "Student1" },
-                { "option_id": "C", "text": "Student_Class" },
-                { "option_id": "D", "text": "1StudentClass" }
+                {
+                  "option_id": "A",
+                  "text": "Student"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Student1"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Student_Class"
+                },
+                {
+                  "option_id": "D",
+                  "text": "1StudentClass"
+                }
               ],
               "correct_answer": "D",
               "explanation": "A class name cannot start with a digit; 1StudentClass starts with 1, so it is invalid.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols", "page": 6, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols",
+                "page": 6,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -375,14 +700,31 @@
               "difficulty": "easy",
               "question_text": "In order to run a Java class, the class must contain a method named:",
               "options": [
-                { "option_id": "A", "text": "main" },
-                { "option_id": "B", "text": "void" },
-                { "option_id": "C", "text": "print" },
-                { "option_id": "D", "text": "class" }
+                {
+                  "option_id": "A",
+                  "text": "main"
+                },
+                {
+                  "option_id": "B",
+                  "text": "void"
+                },
+                {
+                  "option_id": "C",
+                  "text": "print"
+                },
+                {
+                  "option_id": "D",
+                  "text": "class"
+                }
               ],
               "correct_answer": "A",
               "explanation": "The lecture states that in order to run a class, the class must contain a method named main.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols", "page": 7, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols",
+                "page": 7,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -392,14 +734,31 @@
               "difficulty": "medium",
               "question_text": "Which print method prints and stays in the same line?",
               "options": [
-                { "option_id": "A", "text": "println()" },
-                { "option_id": "B", "text": "print()" },
-                { "option_id": "C", "text": "printf()" },
-                { "option_id": "D", "text": "display()" }
+                {
+                  "option_id": "A",
+                  "text": "println()"
+                },
+                {
+                  "option_id": "B",
+                  "text": "print()"
+                },
+                {
+                  "option_id": "C",
+                  "text": "printf()"
+                },
+                {
+                  "option_id": "D",
+                  "text": "display()"
+                }
               ],
               "correct_answer": "B",
               "explanation": "The lecture states that print() prints and stays in the same line.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols", "page": 7, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols",
+                "page": 7,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -411,7 +770,12 @@
               "correct_answer": true,
               "explanation": "The lecture states that every statement in Java ends with a semicolon.",
               "correction": null,
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols", "page": 7, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols",
+                "page": 7,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -423,7 +787,12 @@
               "correct_answer": true,
               "explanation": "The lecture states that a pair of braces forms a block that groups components of a program.",
               "correction": null,
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols", "page": 7, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols",
+                "page": 7,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -435,13 +804,34 @@
               "max_score": 10,
               "model_answer": "A class name is a sequence of characters that consists of letters, digits, underscores (_), and dollar signs ($). A class name cannot: start with a digit, be a reserved word, or contain spaces. Valid examples: Student (letters only), Student_Class (letters and underscore). Invalid examples: 123student (starts with a digit), Student Class (contains a space). Other valid examples include Student1, $StudentClass, _StudentClass1. Other invalid examples include class, public, void (reserved words), 1StudentClass (starts with digit).",
               "grading_rubric": [
-                { "criterion": "Allowed characters", "description": "States letters, digits, underscores, and dollar signs are allowed.", "points": 2 },
-                { "criterion": "Restrictions", "description": "Lists cannot start with digit, cannot be reserved word, cannot contain spaces.", "points": 3 },
-                { "criterion": "Valid examples", "description": "Provides two valid class names and explains why they are valid.", "points": 2 },
-                { "criterion": "Invalid examples", "description": "Provides two invalid class names and explains why they are invalid.", "points": 3 }
+                {
+                  "criterion": "Allowed characters",
+                  "description": "States letters, digits, underscores, and dollar signs are allowed.",
+                  "points": 2
+                },
+                {
+                  "criterion": "Restrictions",
+                  "description": "Lists cannot start with digit, cannot be reserved word, cannot contain spaces.",
+                  "points": 3
+                },
+                {
+                  "criterion": "Valid examples",
+                  "description": "Provides two valid class names and explains why they are valid.",
+                  "points": 2
+                },
+                {
+                  "criterion": "Invalid examples",
+                  "description": "Provides two invalid class names and explains why they are invalid.",
+                  "points": 3
+                }
               ],
               "grading_notes": "Accept any valid and invalid examples that follow the lecture's rules.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols", "page": 6, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols",
+                "page": 6,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -453,16 +843,49 @@
               "max_score": 10,
               "model_answer": "The special symbols are: {} opening and closing braces – denote a block to enclose statements; () opening and closing parentheses – used with methods; [] opening and closing brackets – denotes an array; // double slashes – precedes a comment line; \"\" opening and closing quotation marks – enclosing a string; ; semicolon – marks the end of a statement.",
               "grading_rubric": [
-                { "criterion": "Braces {}", "description": "States they denote a block to enclose statements.", "points": 2 },
-                { "criterion": "Parentheses ()", "description": "States they are used with methods.", "points": 1 },
-                { "criterion": "Brackets []", "description": "States they denote an array.", "points": 1 },
-                { "criterion": "Double slashes //", "description": "States they precede a comment line.", "points": 1 },
-                { "criterion": "Quotation marks \"\"", "description": "States they enclose a string.", "points": 1 },
-                { "criterion": "Semicolon ;", "description": "States it marks the end of a statement.", "points": 1 },
-                { "criterion": "Completeness", "description": "Covers all six symbols accurately.", "points": 3 }
+                {
+                  "criterion": "Braces {}",
+                  "description": "States they denote a block to enclose statements.",
+                  "points": 2
+                },
+                {
+                  "criterion": "Parentheses ()",
+                  "description": "States they are used with methods.",
+                  "points": 1
+                },
+                {
+                  "criterion": "Brackets []",
+                  "description": "States they denote an array.",
+                  "points": 1
+                },
+                {
+                  "criterion": "Double slashes //",
+                  "description": "States they precede a comment line.",
+                  "points": 1
+                },
+                {
+                  "criterion": "Quotation marks \"\"",
+                  "description": "States they enclose a string.",
+                  "points": 1
+                },
+                {
+                  "criterion": "Semicolon ;",
+                  "description": "States it marks the end of a statement.",
+                  "points": 1
+                },
+                {
+                  "criterion": "Completeness",
+                  "description": "Covers all six symbols accurately.",
+                  "points": 3
+                }
               ],
               "grading_notes": "Award partial credit for each correct symbol meaning.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols", "page": 7, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Syntax: Comments, Reserved Words, Class Names, Main Method, Statements, and Symbols",
+                "page": 7,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             }
@@ -477,14 +900,31 @@
               "difficulty": "medium",
               "question_text": "What is the exact output of the following code?\nSystem.out.print(\"Java is a \");\nSystem.out.print(\"programming language\");",
               "options": [
-                { "option_id": "A", "text": "Java is a programming language" },
-                { "option_id": "B", "text": "Java is a\nprogramming language" },
-                { "option_id": "C", "text": "Java is a \nprogramming language" },
-                { "option_id": "D", "text": "Java is a programming language\n" }
+                {
+                  "option_id": "A",
+                  "text": "Java is a programming language"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Java is a\nprogramming language"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Java is a \nprogramming language"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Java is a programming language\n"
+                }
               ],
               "correct_answer": "A",
               "explanation": "Both use print(), so the text stays on the same line: \"Java is a programming language\".",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Output and Code Analysis", "page": 10, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Output and Code Analysis",
+                "page": 10,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -494,14 +934,31 @@
               "difficulty": "medium",
               "question_text": "What is the exact output of the following code?\nSystem.out.println(\"Java is a \");\nSystem.out.print(\"programming language\");",
               "options": [
-                { "option_id": "A", "text": "Java is a programming language" },
-                { "option_id": "B", "text": "Java is a\nprogramming language" },
-                { "option_id": "C", "text": "Java is a \nprogramming language" },
-                { "option_id": "D", "text": "Java is a programming language\n" }
+                {
+                  "option_id": "A",
+                  "text": "Java is a programming language"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Java is a\nprogramming language"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Java is a \nprogramming language"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Java is a programming language\n"
+                }
               ],
               "correct_answer": "B",
               "explanation": "println() prints and goes to the next line, so \"Java is a\" is followed by a newline, then print() outputs \"programming language\" on the next line.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Output and Code Analysis", "page": 10, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Output and Code Analysis",
+                "page": 10,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -513,7 +970,12 @@
               "correct_answer": true,
               "explanation": "Both statements use println(), which prints and moves to the next line, so each word appears on its own line.",
               "correction": null,
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Output and Code Analysis", "page": 11, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Output and Code Analysis",
+                "page": 11,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -525,7 +987,12 @@
               "correct_answer": false,
               "explanation": "print() stays on the same line, so the output will be \"Have Fun\" on one line (with a space after Have), then a newline after Fun.",
               "correction": "The code prints \"Have Fun\" on the same line, not each on a separate line.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Output and Code Analysis", "page": 11, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Output and Code Analysis",
+                "page": 11,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             },
@@ -537,17 +1004,2370 @@
               "max_score": 10,
               "model_answer": "Original code:\n/ Try to find the errors\nPublic class Test1 {\n    public static main(String[] a) {\n        System.out.println('Welcome');\n        System.out.println(\"to\");\n        System.out.println(\"TM105\");\n        System.out.print(\"Nice \")\n        System.out.println(Program);\n    }\n}\nErrors and corrections:\n1. Comment should start with // not /\n2. Public should be public (lowercase).\n3. Missing void return type: public static void main.\n4. Argument name should be args (or any name) but type String[] is correct; missing []? Actually String[] a is fine, but conventionally args. Not an error.\n5. Character literal 'Welcome' should be string \"Welcome\".\n6. Missing semicolon after System.out.print(\"Nice \").\n7. Program should be in quotes: \"Program\".\nCorrected code:\n// Try to find the errors\npublic class Test1 {\n    public static void main(String[] args) {\n        System.out.println(\"Welcome\");\n        System.out.println(\"to\");\n        System.out.println(\"TM105\");\n        System.out.print(\"Nice \");\n        System.out.println(\"Program\");\n    }\n}\nOutput:\nWelcome\nto\nTM105\nNice Program",
               "grading_rubric": [
-                { "criterion": "Comment error", "description": "Corrects single slash comment to //.", "points": 1 },
-                { "criterion": "Class keyword case", "description": "Corrects Public to public.", "points": 1 },
-                { "criterion": "Main method signature", "description": "Adds void and corrects args.", "points": 2 },
-                { "criterion": "String quotes", "description": "Changes 'Welcome' to \"Welcome\".", "points": 1 },
-                { "criterion": "Missing semicolon", "description": "Adds semicolon after print statement.", "points": 1 },
-                { "criterion": "Program string", "description": "Adds quotes around Program.", "points": 1 },
-                { "criterion": "Corrected code", "description": "Provides fully corrected code.", "points": 2 },
-                { "criterion": "Exact output", "description": "States output correctly.", "points": 1 }
+                {
+                  "criterion": "Comment error",
+                  "description": "Corrects single slash comment to //.",
+                  "points": 1
+                },
+                {
+                  "criterion": "Class keyword case",
+                  "description": "Corrects Public to public.",
+                  "points": 1
+                },
+                {
+                  "criterion": "Main method signature",
+                  "description": "Adds void and corrects args.",
+                  "points": 2
+                },
+                {
+                  "criterion": "String quotes",
+                  "description": "Changes 'Welcome' to \"Welcome\".",
+                  "points": 1
+                },
+                {
+                  "criterion": "Missing semicolon",
+                  "description": "Adds semicolon after print statement.",
+                  "points": 1
+                },
+                {
+                  "criterion": "Program string",
+                  "description": "Adds quotes around Program.",
+                  "points": 1
+                },
+                {
+                  "criterion": "Corrected code",
+                  "description": "Provides fully corrected code.",
+                  "points": 2
+                },
+                {
+                  "criterion": "Exact output",
+                  "description": "States output correctly.",
+                  "points": 1
+                }
               ],
               "grading_notes": "Accept any five distinct compilation errors that match the lecture's content (syntax). The exact output must match the corrected code.",
-              "source": { "lecture": "Introduction to Computer Programming", "topic": "Java Output and Code Analysis", "page": 10, "slide": null },
+              "source": {
+                "lecture": "Introduction to Computer Programming",
+                "topic": "Java Output and Code Analysis",
+                "page": 10,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lecture_number": 2,
+      "lecture_title": "Java Question Bank",
+      "topics": [
+        {
+          "topic_name": "True / False Questions",
+          "questions": [
+            {
+              "question_id": "JAVA-PDF-TF-001",
+              "type": "true_false",
+              "question_text": "Computer programs are also known as software.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 1,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-002",
+              "type": "true_false",
+              "question_text": "Programs are instructions that tell the computer what to do.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 1,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-003",
+              "type": "true_false",
+              "question_text": "Programs are written using programming languages.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 1,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-004",
+              "type": "true_false",
+              "question_text": "An algorithm is an unordered set of ambiguous steps that describes a process.",
+              "correct_answer": false,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 1,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-005",
+              "type": "true_false",
+              "question_text": "Algorithms can be designed using flowcharts or pseudocode.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 1,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-006",
+              "type": "true_false",
+              "question_text": "The flowline symbol is used to connect symbols and indicate the flow of logic.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 1,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-007",
+              "type": "true_false",
+              "question_text": "The terminal symbol is used to represent the beginning or the end of a task.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 1,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-008",
+              "type": "true_false",
+              "question_text": "The processing symbol is used for input and output operations.",
+              "correct_answer": false,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 1,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-009",
+              "type": "true_false",
+              "question_text": "The decision symbol is used for any logic or comparison operations.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 1,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-010",
+              "type": "true_false",
+              "question_text": "The processing symbol is used for arithmetic and data-manipulation operations.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 1,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-011",
+              "type": "true_false",
+              "question_text": "In the sequence structure, instructions are followed from one line to the next without skipping any lines.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 1,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-012",
+              "type": "true_false",
+              "question_text": "In the decision structure, if the answer to a question is \"Yes\", one group of instructions is executed; if the answer is \"No\", another group is executed.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 1,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-013",
+              "type": "true_false",
+              "question_text": "In the looping structure, a series of instructions is executed over and over.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 1,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-014",
+              "type": "true_false",
+              "question_text": "In the algorithm for finding the average of six numbers, where the sum is given by the user, the average is calculated as Sum / 6. Question Bank – Introduction to Computer Programming (Java)",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 1,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-015",
+              "type": "true_false",
+              "question_text": "The algorithm that accepts two numbers and calculates their sum and product uses the variables sum, product, number1, and number2.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-016",
+              "type": "true_false",
+              "question_text": "In the algorithm that checks whether a number is positive or non-positive, the number 0 is displayed as \"Positive\".",
+              "correct_answer": false,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-017",
+              "type": "true_false",
+              "question_text": "In the pass/fail algorithm, a student passes if the score is 50 or more.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-018",
+              "type": "true_false",
+              "question_text": "In the algorithm that prints the numbers from 1 to 5, 1 is added to number in each repetition.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-019",
+              "type": "true_false",
+              "question_text": "In the algorithm that finds the sum of 6 test scores, the variable sum is initialized to 0.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-020",
+              "type": "true_false",
+              "question_text": "In the algorithm that finds the sum of 6 test scores, the loop continues while i <= 6.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-021",
+              "type": "true_false",
+              "question_text": "Java is an Object-Oriented programming language.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-022",
+              "type": "true_false",
+              "question_text": "A program written in a high-level language is called machine code.",
+              "correct_answer": false,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-023",
+              "type": "true_false",
+              "question_text": "A computer can understand source code directly without any translation.",
+              "correct_answer": false,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-024",
+              "type": "true_false",
+              "question_text": "The translation of Java programs is done using an interpreter or a compiler.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-025",
+              "type": "true_false",
+              "question_text": "An interpreter translates the entire source code into a machine-code file.",
+              "correct_answer": false,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-026",
+              "type": "true_false",
+              "question_text": "A compiler reads one statement from the source code, translates it, and executes it right away.",
+              "correct_answer": false,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-027",
+              "type": "true_false",
+              "question_text": "A Java source code file has the .java extension.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-028",
+              "type": "true_false",
+              "question_text": "A Java bytecode file has the .class extension.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-029",
+              "type": "true_false",
+              "question_text": "Java programs normally go through three steps: write the source code, compile-build, and run-execute.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-030",
+              "type": "true_false",
+              "question_text": "A single-line comment in Java begins with double slashes (//). Question Bank – Introduction to Computer Programming (Java)",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-031",
+              "type": "true_false",
+              "question_text": "A multi-line comment in Java begins with /* and ends with */.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-032",
+              "type": "true_false",
+              "question_text": "Keywords are always spelled with all lowercase letters.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-033",
+              "type": "true_false",
+              "question_text": "\"Class\" (with a capital C) is a keyword in Java.",
+              "correct_answer": false,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-034",
+              "type": "true_false",
+              "question_text": "A class name can start with a digit.",
+              "correct_answer": false,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-035",
+              "type": "true_false",
+              "question_text": "A class name can contain spaces.",
+              "correct_answer": false,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-036",
+              "type": "true_false",
+              "question_text": "$StudentClass is a valid class name.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-037",
+              "type": "true_false",
+              "question_text": "The word void can be used as a class name.",
+              "correct_answer": false,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-038",
+              "type": "true_false",
+              "question_text": "In order to run a class, the class must contain a method named main.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-039",
+              "type": "true_false",
+              "question_text": "The program starts execution from the main method.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-040",
+              "type": "true_false",
+              "question_text": "The println() method prints and stays on the same line.",
+              "correct_answer": false,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-041",
+              "type": "true_false",
+              "question_text": "The printf() method is used for formatted print.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-042",
+              "type": "true_false",
+              "question_text": "Every statement in Java ends with a semicolon (;).",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-043",
+              "type": "true_false",
+              "question_text": "A pair of braces in a program forms a block that groups components of the program.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-044",
+              "type": "true_false",
+              "question_text": "Parentheses () denote an array.",
+              "correct_answer": false,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-045",
+              "type": "true_false",
+              "question_text": "Square brackets [] denote an array.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-046",
+              "type": "true_false",
+              "question_text": "Quotation marks (\" \") are used to enclose a string.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-047",
+              "type": "true_false",
+              "question_text": "IntelliJ is an example of a Java IDE.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-048",
+              "type": "true_false",
+              "question_text": "Using comments in the program code is not recommended as a programming style. Question Bank – Introduction to Computer Programming (Java)",
+              "correct_answer": false,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-049",
+              "type": "true_false",
+              "question_text": "The line public static Void main(String[] args) compiles without errors.",
+              "correct_answer": false,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 4,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-TF-050",
+              "type": "true_false",
+              "question_text": "The statements System.out.print(\"Java is a \"); and System.out.print(\"programming language\"); display the text on the same line.",
+              "correct_answer": true,
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "True / False Questions",
+                "page": 4,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            }
+          ]
+        },
+        {
+          "topic_name": "Multiple-Choice Questions",
+          "questions": [
+            {
+              "question_id": "JAVA-PDF-MCQ-001",
+              "type": "mcq",
+              "question_text": "Computer programs are known as:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Hardware"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Software"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Input device"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Operating System"
+                }
+              ],
+              "correct_answer": "B",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 4,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-002",
+              "type": "mcq",
+              "question_text": "Which of the following is not a programming language?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Java"
+                },
+                {
+                  "option_id": "B",
+                  "text": "COBOL"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Windows"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Pascal"
+                }
+              ],
+              "correct_answer": "C",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 4,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-003",
+              "type": "mcq",
+              "question_text": "An algorithm is:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "A random group of statements"
+                },
+                {
+                  "option_id": "B",
+                  "text": "An ordered set of unambiguous steps that describes a process"
+                },
+                {
+                  "option_id": "C",
+                  "text": "A type of hardware"
+                },
+                {
+                  "option_id": "D",
+                  "text": "A programming language"
+                }
+              ],
+              "correct_answer": "B",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 4,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-004",
+              "type": "mcq",
+              "question_text": "In the algorithm that calculates a student's total grade from TMA, MTA, and Final, the total is calculated as:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "TMA - MTA"
+                },
+                {
+                  "option_id": "B",
+                  "text": "TMA x MTA"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Final only"
+                },
+                {
+                  "option_id": "D",
+                  "text": "TMA + MTA + Final"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 4,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-005",
+              "type": "mcq",
+              "question_text": "Which symbol represents the beginning or the end of a task?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Decision"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Processing"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Terminal"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Flowline"
+                }
+              ],
+              "correct_answer": "C",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 4,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-006",
+              "type": "mcq",
+              "question_text": "Which symbol is used for input and output operations?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Input/Output"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Flowline"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Terminal"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Decision"
+                }
+              ],
+              "correct_answer": "A",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 5,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-007",
+              "type": "mcq",
+              "question_text": "Which symbol is used for arithmetic and data-manipulation operations?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Decision"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Terminal"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Flowline"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Processing"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 5,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-008",
+              "type": "mcq",
+              "question_text": "Which symbol is used for any logic or comparison operations?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Processing"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Decision"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Input/Output"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Flowline"
+                }
+              ],
+              "correct_answer": "B",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 5,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-009",
+              "type": "mcq",
+              "question_text": "Which symbol is used to connect symbols and indicate the flow of logic?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Flowline"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Terminal"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Processing"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Decision"
+                }
+              ],
+              "correct_answer": "A",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 5,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-010",
+              "type": "mcq",
+              "question_text": "Which statement structure follows instructions from one line to the next without skipping any lines?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Looping"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Decision"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Sequence"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Terminal"
+                }
+              ],
+              "correct_answer": "C",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 5,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-011",
+              "type": "mcq",
+              "question_text": "Which statement structure executes one group of instructions if the answer is \"Yes\" and another group if the answer is \"No\"?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Sequence"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Decision"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Looping"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Terminal"
+                }
+              ],
+              "correct_answer": "B",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 5,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-012",
+              "type": "mcq",
+              "question_text": "Which statement structure executes a series of instructions over and over?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Decision"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Sequence"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Terminal"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Looping"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 6,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-013",
+              "type": "mcq",
+              "question_text": "In the algorithm for finding the average of six numbers, the average is calculated as:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Sum x 6"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Sum + 6"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Sum / 6"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Sum - 6"
+                }
+              ],
+              "correct_answer": "C",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 6,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-014",
+              "type": "mcq",
+              "question_text": "In the algorithm that calculates the sum and the product of two numbers, the product is calculated as:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "number1 + number2"
+                },
+                {
+                  "option_id": "B",
+                  "text": "number1 x number2"
+                },
+                {
+                  "option_id": "C",
+                  "text": "number1 / number2"
+                },
+                {
+                  "option_id": "D",
+                  "text": "number1 - number2"
+                }
+              ],
+              "correct_answer": "B",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 6,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-015",
+              "type": "mcq",
+              "question_text": "The area of a rectangle is calculated as:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "length + width"
+                },
+                {
+                  "option_id": "B",
+                  "text": "2 x (length + width)"
+                },
+                {
+                  "option_id": "C",
+                  "text": "length / width"
+                },
+                {
+                  "option_id": "D",
+                  "text": "length x width"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 6,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-016",
+              "type": "mcq",
+              "question_text": "The perimeter of a rectangle is calculated as:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "length x width"
+                },
+                {
+                  "option_id": "B",
+                  "text": "2 x (length + width)"
+                },
+                {
+                  "option_id": "C",
+                  "text": "length + width"
+                },
+                {
+                  "option_id": "D",
+                  "text": "2 x length x width"
+                }
+              ],
+              "correct_answer": "B",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 6,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-017",
+              "type": "mcq",
+              "question_text": "A student passes if the score is:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Less than 50"
+                },
+                {
+                  "option_id": "B",
+                  "text": "50 or more"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Exactly 100"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Equal to 0"
+                }
+              ],
+              "correct_answer": "B",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 6,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-018",
+              "type": "mcq",
+              "question_text": "To print all odd numbers from 1 to 100, the condition used is:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Number % 2 equals zero"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Number % 2 not equal zero"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Number > 100"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Number = 1"
+                }
+              ],
+              "correct_answer": "B",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 7,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-019",
+              "type": "mcq",
+              "question_text": "In the algorithm that finds the sum of 6 test scores, the initial value of sum is:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "6"
+                },
+                {
+                  "option_id": "B",
+                  "text": "1"
+                },
+                {
+                  "option_id": "C",
+                  "text": "testScore"
+                },
+                {
+                  "option_id": "D",
+                  "text": "0"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 7,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-020",
+              "type": "mcq",
+              "question_text": "Java is:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "A hardware device"
+                },
+                {
+                  "option_id": "B",
+                  "text": "An operating system"
+                },
+                {
+                  "option_id": "C",
+                  "text": "An Object-Oriented programming language"
+                },
+                {
+                  "option_id": "D",
+                  "text": "A compiler"
+                }
+              ],
+              "correct_answer": "C",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 7,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-021",
+              "type": "mcq",
+              "question_text": "A program written in a high-level programming language is called:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Instruction"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Source code"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Application"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Machine code"
+                }
+              ],
+              "correct_answer": "B",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 7,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-022",
+              "type": "mcq",
+              "question_text": "Because a computer cannot understand source code, the source code must be translated into:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Flowchart"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Pseudocode"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Machine code"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Comment"
+                }
+              ],
+              "correct_answer": "C",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 7,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-023",
+              "type": "mcq",
+              "question_text": "Which statement correctly displays the word Welcome?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "System.out.println('Welcome');"
+                },
+                {
+                  "option_id": "B",
+                  "text": "System.out.printIn(\"Welcome\");"
+                },
+                {
+                  "option_id": "C",
+                  "text": "System.out.println(\"Welcome\");"
+                },
+                {
+                  "option_id": "D",
+                  "text": "system.out.println(\"Welcome\");"
+                }
+              ],
+              "correct_answer": "C",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 7,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-024",
+              "type": "mcq",
+              "question_text": "Which tool reads one statement from the source code, translates it to machine code, and then executes it right away?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Compiler"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Interpreter"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Both of them"
+                },
+                {
+                  "option_id": "D",
+                  "text": "None of them"
+                }
+              ],
+              "correct_answer": "B",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 8,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-025",
+              "type": "mcq",
+              "question_text": "Which tool translates the entire source code into a machine-code file that is then executed?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Interpreter"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Both of them"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Compiler"
+                },
+                {
+                  "option_id": "D",
+                  "text": "None of them"
+                }
+              ],
+              "correct_answer": "C",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 8,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-026",
+              "type": "mcq",
+              "question_text": "What is the file extension of a Java source code file?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": ".class"
+                },
+                {
+                  "option_id": "B",
+                  "text": ".exe"
+                },
+                {
+                  "option_id": "C",
+                  "text": ".code"
+                },
+                {
+                  "option_id": "D",
+                  "text": ".java"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 8,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-027",
+              "type": "mcq",
+              "question_text": "What is the file extension of a Java bytecode file?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": ".class"
+                },
+                {
+                  "option_id": "B",
+                  "text": ".java"
+                },
+                {
+                  "option_id": "C",
+                  "text": ".exe"
+                },
+                {
+                  "option_id": "D",
+                  "text": ".code"
+                }
+              ],
+              "correct_answer": "A",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 8,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-028",
+              "type": "mcq",
+              "question_text": "Which of the following shows the correct steps of a Java program?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Run, compile, write"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Compile, write, run"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Write source code, compile-build, run-execute"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Run, write, compile"
+                }
+              ],
+              "correct_answer": "C",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 8,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-029",
+              "type": "mcq",
+              "question_text": "Which symbol precedes a single-line comment?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "/*"
+                },
+                {
+                  "option_id": "B",
+                  "text": "//"
+                },
+                {
+                  "option_id": "C",
+                  "text": ";"
+                },
+                {
+                  "option_id": "D",
+                  "text": "{}"
+                }
+              ],
+              "correct_answer": "B",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 8,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-030",
+              "type": "mcq",
+              "question_text": "Which symbol begins a multi-line comment?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "//"
+                },
+                {
+                  "option_id": "B",
+                  "text": "\""
+                },
+                {
+                  "option_id": "C",
+                  "text": "/*"
+                },
+                {
+                  "option_id": "D",
+                  "text": "[]"
+                }
+              ],
+              "correct_answer": "C",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 9,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-031",
+              "type": "mcq",
+              "question_text": "Keywords are always spelled with:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "All uppercase letters"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Mixed case letters"
+                },
+                {
+                  "option_id": "C",
+                  "text": "A capital first letter"
+                },
+                {
+                  "option_id": "D",
+                  "text": "All lowercase letters"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 9,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-032",
+              "type": "mcq",
+              "question_text": "Which of the following is a keyword?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Welcome"
+                },
+                {
+                  "option_id": "B",
+                  "text": "args"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Student"
+                },
+                {
+                  "option_id": "D",
+                  "text": "static"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 9,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-033",
+              "type": "mcq",
+              "question_text": "Which of the following is a valid class name?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "123student"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Student Class"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Student_Class"
+                },
+                {
+                  "option_id": "D",
+                  "text": "class"
+                }
+              ],
+              "correct_answer": "C",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 9,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-034",
+              "type": "mcq",
+              "question_text": "Which of the following is an invalid class name?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "$StudentClass"
+                },
+                {
+                  "option_id": "B",
+                  "text": "_tudentClass1"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Student1"
+                },
+                {
+                  "option_id": "D",
+                  "text": "1StudentClass"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 9,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-035",
+              "type": "mcq",
+              "question_text": "A class name cannot:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Contain letters"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Contain underscores"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Contain dollar signs"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Start with a digit"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 9,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-036",
+              "type": "mcq",
+              "question_text": "Which of the following is a valid identifier in Java?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "public"
+                },
+                {
+                  "option_id": "B",
+                  "text": "static Question Bank – Introduction to Computer Programming (Java)"
+                },
+                {
+                  "option_id": "C",
+                  "text": "void"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Class"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 9,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-037",
+              "type": "mcq",
+              "question_text": "Which of the following is not a valid identifier in Java?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "$Fall$Course"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Fall_1_Course"
+                },
+                {
+                  "option_id": "C",
+                  "text": "1_fall_Course"
+                },
+                {
+                  "option_id": "D",
+                  "text": "$_Fall_Course"
+                }
+              ],
+              "correct_answer": "C",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 10,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-038",
+              "type": "mcq",
+              "question_text": "Which of the following is a valid identifier in Java?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "5M105_MTA1$1"
+                },
+                {
+                  "option_id": "B",
+                  "text": "M105_MTA1%"
+                },
+                {
+                  "option_id": "C",
+                  "text": "M105_MTA-1"
+                },
+                {
+                  "option_id": "D",
+                  "text": "None of the above"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 10,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-039",
+              "type": "mcq",
+              "question_text": "In order to run a class in Java, the class must contain a method named:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "void()"
+                },
+                {
+                  "option_id": "B",
+                  "text": "print()"
+                },
+                {
+                  "option_id": "C",
+                  "text": "class()"
+                },
+                {
+                  "option_id": "D",
+                  "text": "main()"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 10,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-040",
+              "type": "mcq",
+              "question_text": "The program starts execution from:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "The comment"
+                },
+                {
+                  "option_id": "B",
+                  "text": "The class name"
+                },
+                {
+                  "option_id": "C",
+                  "text": "The main method"
+                },
+                {
+                  "option_id": "D",
+                  "text": "The semicolon"
+                }
+              ],
+              "correct_answer": "C",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 10,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-041",
+              "type": "mcq",
+              "question_text": "A statement in Java represents:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "A comment"
+                },
+                {
+                  "option_id": "B",
+                  "text": "An action or a sequence of actions"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Only a keyword"
+                },
+                {
+                  "option_id": "D",
+                  "text": "A class name"
+                }
+              ],
+              "correct_answer": "B",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 10,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-042",
+              "type": "mcq",
+              "question_text": "Which print method prints and goes to the next line?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "print()"
+                },
+                {
+                  "option_id": "B",
+                  "text": "println()"
+                },
+                {
+                  "option_id": "C",
+                  "text": "printf()"
+                },
+                {
+                  "option_id": "D",
+                  "text": "main()"
+                }
+              ],
+              "correct_answer": "B",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 10,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-043",
+              "type": "mcq",
+              "question_text": "Which print method prints and stays on the same line?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "println()"
+                },
+                {
+                  "option_id": "B",
+                  "text": "printf()"
+                },
+                {
+                  "option_id": "C",
+                  "text": "main()"
+                },
+                {
+                  "option_id": "D",
+                  "text": "print()"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 11,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-044",
+              "type": "mcq",
+              "question_text": "Which print method is used for formatted print?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "print()"
+                },
+                {
+                  "option_id": "B",
+                  "text": "println()"
+                },
+                {
+                  "option_id": "C",
+                  "text": "printf()"
+                },
+                {
+                  "option_id": "D",
+                  "text": "main()"
+                }
+              ],
+              "correct_answer": "C",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 11,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-045",
+              "type": "mcq",
+              "question_text": "Every statement in Java ends with a:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Period (.)"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Comma (,)"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Colon (:)"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Semicolon (;)"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 11,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-046",
+              "type": "mcq",
+              "question_text": "A pair of braces in a program forms a:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Comment"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Block"
+                },
+                {
+                  "option_id": "C",
+                  "text": "String"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Array"
+                }
+              ],
+              "correct_answer": "B",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 11,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-047",
+              "type": "mcq",
+              "question_text": "Which symbol denotes an array?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "{}"
+                },
+                {
+                  "option_id": "B",
+                  "text": "()"
+                },
+                {
+                  "option_id": "C",
+                  "text": "[]"
+                },
+                {
+                  "option_id": "D",
+                  "text": "\" \""
+                }
+              ],
+              "correct_answer": "C",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 11,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-048",
+              "type": "mcq",
+              "question_text": "Which symbol is used with methods?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "{}"
+                },
+                {
+                  "option_id": "B",
+                  "text": "[]"
+                },
+                {
+                  "option_id": "C",
+                  "text": "\" \""
+                },
+                {
+                  "option_id": "D",
+                  "text": "()"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 11,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-049",
+              "type": "mcq",
+              "question_text": "Quotation marks are used to enclose:",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "A comment"
+                },
+                {
+                  "option_id": "B",
+                  "text": "A block Question Bank – Introduction to Computer Programming (Java)"
+                },
+                {
+                  "option_id": "C",
+                  "text": "A method"
+                },
+                {
+                  "option_id": "D",
+                  "text": "A string"
+                }
+              ],
+              "correct_answer": "D",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 11,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": []
+            },
+            {
+              "question_id": "JAVA-PDF-MCQ-050",
+              "type": "mcq",
+              "question_text": "Which of the following is a popular Java IDE?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Compiler"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Interpreter"
+                },
+                {
+                  "option_id": "C",
+                  "text": "IntelliJ"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Source code"
+                }
+              ],
+              "correct_answer": "C",
+              "source": {
+                "lecture": "Java Question Bank",
+                "topic": "Multiple-Choice Questions",
+                "page": 12,
+                "slide": null
+              },
               "approval_status": "pending",
               "review_notes": []
             }
@@ -557,9 +3377,9 @@
     }
   ],
   "generation_summary": {
-    "total_questions": 32,
-    "mcq_count": 20,
-    "true_false_count": 7,
+    "total_questions": 132,
+    "mcq_count": 70,
+    "true_false_count": 57,
     "essay_count": 5,
     "easy_count": 13,
     "medium_count": 14,
