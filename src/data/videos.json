@@ -125,25 +125,33 @@
    }
   ]
  },
- "unmapped": {
-  "folder": "تمارين مختلطة",
-  "note": "cross-subject practice videos, not tied to one subject",
-  "videos": [
-   {
-    "title": "تمارين محلولة — بنوك الأربع (الجزء الأول)",
-    "driveId": "1U15zjJZkutNTJ4zSrfVIUCXtTW9UDeec",
-    "duration": "13:38"
-   },
-   {
-    "title": "تمارين محلولة — بنوك الأربع (الجزء الثاني)",
-    "driveId": "1R66J7NZJtFlbH85spb_jNiYkNjyid7R3",
-    "duration": "14:08"
-   },
-   {
-    "title": "تمارين مختلطة — مراجعة",
-    "driveId": "1odThmLVxubKQaPp5Rdq9CSKhTs8lv3rf",
-    "duration": "7:02"
-   }
-  ]
- }
+ "mixed": [
+  {
+   "title": "تمارين محلولة — بنوك الأربع (الجزء الأول)",
+   "driveId": "1U15zjJZkutNTJ4zSrfVIUCXtTW9UDeec",
+   "duration": "13:38",
+   "seconds": 818,
+   "sizeMb": 6.1,
+   "embed": "https://drive.google.com/file/d/1U15zjJZkutNTJ4zSrfVIUCXtTW9UDeec/preview",
+   "open": "https://drive.google.com/file/d/1U15zjJZkutNTJ4zSrfVIUCXtTW9UDeec/view"
+  },
+  {
+   "title": "تمارين محلولة — بنوك الأربع (الجزء الثاني)",
+   "driveId": "1R66J7NZJtFlbH85spb_jNiYkNjyid7R3",
+   "duration": "14:08",
+   "seconds": 848,
+   "sizeMb": 6.1,
+   "embed": "https://drive.google.com/file/d/1R66J7NZJtFlbH85spb_jNiYkNjyid7R3/preview",
+   "open": "https://drive.google.com/file/d/1R66J7NZJtFlbH85spb_jNiYkNjyid7R3/view"
+  },
+  {
+   "title": "تمارين مختلطة — مراجعة",
+   "driveId": "1odThmLVxubKQaPp5Rdq9CSKhTs8lv3rf",
+   "duration": "7:02",
+   "seconds": 422,
+   "sizeMb": 3.0,
+   "embed": "https://drive.google.com/file/d/1odThmLVxubKQaPp5Rdq9CSKhTs8lv3rf/preview",
+   "open": "https://drive.google.com/file/d/1odThmLVxubKQaPp5Rdq9CSKhTs8lv3rf/view"
+  }
+ ]
 }

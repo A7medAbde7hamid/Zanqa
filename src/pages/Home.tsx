@@ -1,13 +1,19 @@
 import { ArrowRight, BookOpen, Clock3, Sparkles, Target } from 'lucide-react';
+import { useState } from 'react';
 import { navigate } from '../router';
 import { getHistory } from '../store';
 import { materialsFor, subjects, totals } from '../data';
+import videosJson from '../data/videos.json';
 import { useStoreTick } from '../router';
 
 const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
 
+type Video = { title: string; driveId: string; duration: string; seconds: number; sizeMb: number; embed: string; open: string };
+const MIXED = (videosJson as { mixed?: Video[] }).mixed ?? [];
+
 export default function Home() {
   useStoreTick();
+  const [openVideo, setOpenVideo] = useState<number | null>(null);
   const done = getHistory();
   const last = done[0];
   const lastSubject = last ? subjects.find(s => s.name === last.course) : undefined;
@@ -61,6 +67,47 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      {MIXED.length > 0 && (
+        <section className="section">
+          <div className="section-head">
+            <div>
+              <div className="eyebrow">ACROSS ALL FOUR BANKS</div>
+              <h2>Mixed practice</h2>
+            </div>
+          </div>
+          <p className="page-intro" style={{ margin: '-6px 0 14px' }}>
+            {plural(MIXED.length, 'video')} · {Math.round(MIXED.reduce((n, v) => n + v.seconds, 0) / 60)} minutes.
+            Worked questions from the four banks, plus a mixed revision pass.
+          </p>
+          <div className="video-list">
+            {MIXED.map((v, i) => (
+              <article className="video-card" key={v.driveId}>
+                <div className="video-top">
+                  <span className="video-num">{String(i + 1).padStart(2, '0')}</span>
+                  <div className="video-text">
+                    <b dir="auto">{v.title}</b>
+                    <small>{v.duration} · {v.sizeMb} MB</small>
+                  </div>
+                  <button className="primary" onClick={() => setOpenVideo(openVideo === i ? null : i)}>
+                    {openVideo === i ? 'Hide' : 'Watch'}
+                  </button>
+                </div>
+                {openVideo === i && (
+                  <>
+                    <div className="video-frame">
+                      <iframe src={v.embed} title={v.title} loading="lazy" allow="autoplay; fullscreen" allowFullScreen />
+                    </div>
+                    <p className="video-note">
+                      Opens inside the page. <a href={v.open} target="_blank" rel="noopener">Open in Drive</a>
+                    </p>
+                  </>
+                )}
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="stat-row">
         <div><span className="stat-icon"><BookOpen /></span><b>{totals.subjects}</b><small>courses ready</small></div>
