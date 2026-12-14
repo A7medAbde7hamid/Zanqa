@@ -1,37 +1,77 @@
-import { useMemo, useState } from 'react';
-import { ArrowDownToLine, ArrowLeft, ArrowRight, BookOpen, Check, ChevronDown, Clock3, FileText, Headphones, Home, Library, ListFilter, Search, Sparkles, Target, X } from 'lucide-react';
-import lectureManifest from '../lecture-manifest.json';
-type Q={question_id:string;type:string;difficulty?:string;question_text:string;options?:{option_id:string;text:string}[];correct_answer?:string|boolean;explanation?:string;model_answer?:string;source?:{lecture?:string;topic?:string}};
-type Course={subject:{name:string};lectures:{lecture_number:number;lecture_title:string;topics:{topic_name:string;questions:Q[]}[]}[]};
-const banks=import.meta.glob('../Sub/*.json',{eager:true,import:'default'}) as Record<string,unknown>;
-const files=lectureManifest.map(item=>({...item,url:import.meta.env.BASE_URL+item.path.split('/').map(part=>encodeURIComponent(part)).join('/')}));
-const courseData=Object.entries(banks).map(([key,value])=>{const raw=(value as Course).subject.name;const name=key.toLowerCase().includes('ai app')?'AI Applications':raw;return {key,name,data:value as Course,questions:(value as Course).lectures.flatMap(l=>l.topics.flatMap(t=>t.questions)),lectureNames:(value as Course).lectures.map(l=>l.lecture_title)};});
-const aliases:Record<string,string>={AI:'Artificial Intelligence','Ai App':'AI Applications',DS:'Data Science',ES:'Expert Systems',HaS:'Health and Safety',HoT:'History of Technology',Java:'Java Programming',PoT:'Introduction to Technology'};
-const iconFor=(ext:string)=>ext==='mp4'?Headphones:FileText;
-function App(){
- const [view,setView]=useState<'home'|'courses'|'course'|'quiz'|'results'|'history'|'library'>('home'); const [course,setCourse]=useState(courseData[0]); const [tab,setTab]=useState('Lectures'); const [search,setSearch]=useState(''); const [filter,setFilter]=useState('All'); const [kind,setKind]=useState('Mixed'); const [limit,setLimit]=useState(10); const [quiz,Qset]=useState<Q[]>([]); const [index,Iset]=useState(0); const [answers,Aset]=useState<Record<string,string>>({}); const [done,Dset]=useState<{score:number;total:number;course:string;date:string}[]>(()=>JSON.parse(localStorage.getItem('zanqa-history')||'[]')); const [showSettings,Sset]=useState(false);
- const courseFiles=useMemo(()=>files.filter(f=>aliases[f.folder]===course.name&& !/question bank|questions/i.test(f.file)),[course]);
- const courseQ=course.questions.filter(q=>(filter==='All'||q.source?.lecture===filter)&&(kind==='Mixed'||q.type===(kind==='True / false'?'true_false':kind.toLowerCase())));
- const showCourse=(c:typeof courseData[number],t='Lectures')=>{setCourse(c);setTab(t);setView('course');};
- const openAsset=(f:typeof files[number])=>{const w=window.open(f.url,'_blank','noopener');if(!w)location.href=f.url;};
- const startQuiz=(onlyLecture?:string,incorrect=false)=>{let pool=course.questions.filter(q=>(onlyLecture?q.source?.lecture===onlyLecture:filter==='All'||q.source?.lecture===filter)&&(kind==='Mixed'||q.type===(kind==='True / false'?'true_false':kind.toLowerCase()))&&(!incorrect||done.length===0));if(pool.length===0){alert('No questions match these choices. Try Mixed or All lectures.');return;}pool=[...pool].sort(()=>Math.random()-.5).slice(0,limit);Qset(pool);Iset(0);Aset({});setView('quiz');};
- const finish=()=>{const graded=quiz.filter(q=>q.type!=='essay');const score=graded.filter(q=>answers[q.question_id]===String(q.correct_answer)).length;const item={score,total:graded.length,course:course.name,date:new Date().toISOString()};const next=[item,...done].slice(0,30);Dset(next);localStorage.setItem('zanqa-history',JSON.stringify(next));setView('results');};
- const go=(v:typeof view)=>setView(v); const q=quiz[index];
- return <div className="app"><header className="topbar"><button className="brand" onClick={()=>go('home')} aria-label="ZANQA home"><span className="brandmark">z.</span><span>ZANQA</span></button><nav aria-label="Main navigation"><button className={view==='home'?'active':''} onClick={()=>go('home')}><Home size={17}/>Home</button><button className={view==='courses'||view==='course'?'active':''} onClick={()=>go('courses')}><Library size={17}/>Courses</button><button className={view==='history'?'active':''} onClick={()=>go('history')}><Target size={17}/>Progress</button></nav><button className="today" onClick={()=>go('history')}><span className="status-dot"/>Your study space</button></header>
- <main>
- {view==='home'&&<><section className="hero"><div className="hero-copy"><div className="eyebrow"><Sparkles size={15}/> A calmer way to study</div><h1>Make room for<br/><em>understanding.</em></h1><p>Find your lectures, practice what matters, and keep your progress close.</p><button className="primary" onClick={()=>go('courses')}>Browse courses <ArrowRight size={17}/></button></div><div className="hero-art" aria-hidden="true"><div className="sun"/><div className="book book-back"/><div className="book book-front"><div className="book-lines"/><span>FIELD<br/>NOTES<br/><b>01—08</b></span></div><span className="art-label">YOUR NEXT<br/>GOOD SESSION</span></div></section>
- <section className="section"><div className="section-head"><div><div className="eyebrow">PICK UP WHERE YOU LEFT OFF</div><h2>{done.length?'Continue studying':'Your courses'}</h2></div><button className="text-button" onClick={()=>go('courses')}>All courses <ArrowRight size={16}/></button></div>
- {done.length>0&&<button className="continue-card" onClick={()=>{const c=courseData.find(c=>c.name===done[0].course);if(c)showCourse(c,'Practice')}}><span className="continue-icon"><BookOpen/></span><span><b>{done[0].course}</b><small>Last session · {new Date(done[0].date).toLocaleDateString()}</small></span><ArrowRight className="end"/></button>}
- <div className="course-grid">{courseData.slice(0,4).map((c,i)=><button className="course-card" key={c.key} onClick={()=>showCourse(c)}><div className={`course-index tone-${i%4}`}>0{i+1}</div><span className="course-name">{c.name}</span><span className="course-meta">{c.questions.length} questions <i>·</i> {files.filter(f=>aliases[f.folder]===c.name).length} materials</span><ArrowRight className="course-arrow" size={18}/></button>)}</div></section>
- <section className="stat-row"><div><span className="stat-icon"><BookOpen/></span><b>{courseData.length}</b><small>courses ready</small></div><div><span className="stat-icon coral"><Target/></span><b>{courseData.reduce((n,c)=>n+c.questions.length,0)}</b><small>practice questions</small></div><div><span className="stat-icon gold"><Clock3/></span><b>{files.filter(f=>!(/question bank|questions/i.test(f.file))).length}</b><small>study materials</small></div></section><p className="local-note">Your progress stays on this device. It doesn’t sync between devices.</p></>}
- {view==='courses'&&<section className="page"><div className="eyebrow">THE COURSE SHELF</div><h1 className="page-title">Find your subject.</h1><p className="page-intro">Lectures and practice, together in one place.</p><div className="searchbar"><Search size={19}/><input value={search} onChange={e=>setSearch(e.target.value)} placeholder="Search a course or code…" aria-label="Search courses"/></div><div className="course-grid">{courseData.filter(c=>c.name.toLowerCase().includes(search.toLowerCase())).map((c,i)=><button className="course-card" key={c.key} onClick={()=>showCourse(c)}><div className={`course-index tone-${i%4}`}>0{i+1}</div><span className="course-name">{c.name}</span><span className="course-meta">{c.questions.length} questions <i>·</i> {files.filter(f=>aliases[f.folder]===c.name).length} materials</span><ArrowRight className="course-arrow" size={18}/></button>)}</div></section>}
- {view==='course'&&<section className="page"><button className="back" onClick={()=>go('courses')}><ArrowLeft size={16}/> All courses</button><div className="course-header"><div className="eyebrow">COURSE SPACE</div><h1 className="page-title">{course.name}</h1><p className="page-intro">Study materials and focused practice for your next session.</p><div className="pills"><span>{courseFiles.length} materials</span><span>{course.questions.length} questions</span></div></div><div className="tabs" role="tablist">{['Lectures','Practice','Progress'].map(t=><button role="tab" aria-selected={tab===t} className={tab===t?'selected':''} onClick={()=>setTab(t)} key={t}>{t}</button>)}</div>
- {tab==='Lectures'&&<><div className="list-head"><div><h2>Lecture library</h2><p>Open a file to study. PDFs preview in your browser; other formats open or download.</p></div><div className="select-wrap"><ListFilter size={15}/><select value={filter} onChange={e=>setFilter(e.target.value)}><option>All</option>{course.lectureNames.map(l=><option key={l}>{l}</option>)}</select><ChevronDown size={15}/></div></div><div className="material-list">{courseFiles.map((f,i)=>{const Icon=iconFor(f.ext);return <article className="material" key={f.path}><span className="material-icon"><Icon size={19}/></span><div className="material-text"><b>{f.file.replace(/.[^.]+$/,'')}</b><small>{f.ext.toUpperCase()} · {f.folder}</small></div><button className="outline small" onClick={()=>openAsset(f)}>{f.ext==='pdf'?'Open':'Open / download'} <ArrowRight size={15}/></button></article>})}{courseFiles.length===0&&<div className="empty">No lecture files are mapped to this course yet.</div>}</div></>}
- {tab==='Practice'&&<><div className="setup-card"><div className="eyebrow">BUILD A SESSION</div><h2>Practice with purpose.</h2><p>Choose what to include. Questions keep their original lecture and topic references.</p><div className="setup-grid"><label>Question type<select value={kind} onChange={e=>setKind(e.target.value)}><option>Mixed</option><option>mcq</option><option>True / false</option><option>essay</option></select></label><label>Lecture<select value={filter} onChange={e=>setFilter(e.target.value)}><option>All</option>{course.lectureNames.map(l=><option key={l}>{l}</option>)}</select></label><label>Question count<select value={limit} onChange={e=>setLimit(+e.target.value)}>{[5,10,15,20,30,40,60,80,999].map(n=><option key={n} value={n}>{n===999?'All matching':n}</option>)}</select></label></div><div className="match-count">{courseQ.length} questions match your filters</div><button className="primary" onClick={()=>startQuiz()}>Start practice <ArrowRight size={17}/></button></div></>}
- {tab==='Progress'&&<div className="history-list">{done.filter(d=>d.course===course.name).map((d,i)=><div className="history-item" key={i}><span className="history-badge">{d.total?Math.round(d.score/d.total*100)+'%':'—'}</span><span><b>Practice session</b><small>{new Date(d.date).toLocaleString()}</small></span></div>)}{!done.some(d=>d.course===course.name)&&<div className="empty">Your sessions for this course will appear here after you practice.</div>}</div>}</section>}
- {view==='quiz'&&q&&<section className="page quiz-page"><div className="quiz-top"><button className="back" onClick={()=>{if(confirm('Leave this practice session? Your answers will be lost.'))go('course')}}><X size={16}/> Exit practice</button><span>{course.name}</span></div><div className="progress-line"><span style={{width:`${(index+1)/quiz.length*100}%`}}/></div><div className="question-meta"><span>QUESTION {String(index+1).padStart(2,'0')} / {String(quiz.length).padStart(2,'0')}</span><span>{q.difficulty||'Practice'}</span></div><h1 className="question">{q.question_text}</h1>{q.source&&<p className="source-line">{q.source.lecture}{q.source.topic?` · ${q.source.topic}`:''}</p>}<div className="answer-list">{q.type==='mcq'?q.options?.map(o=><button className={`answer-option ${answers[q.question_id]===o.option_id?'chosen':''}`} key={o.option_id} onClick={()=>Aset({...answers,[q.question_id]:o.option_id})}><span>{o.option_id}</span>{o.text}{answers[q.question_id]===o.option_id&&<Check size={17}/>}</button>):q.type==='true_false'?['true','false'].map(a=><button className={`answer-option ${answers[q.question_id]===a?'chosen':''}`} key={a} onClick={()=>Aset({...answers,[q.question_id]:a})}><span>{a==='true'?'T':'F'}</span>{a==='true'?'True':'False'}</button>):<><label className="essay-label" htmlFor="essay">Your response <span>Self-reviewed · no automatic grading</span></label><textarea id="essay" rows={7} value={answers[q.question_id]||''} onChange={e=>Aset({...answers,[q.question_id]:e.target.value})} placeholder="Write your answer…"/></>}</div>{q.type!=='essay'&&answers[q.question_id]!==undefined&&<div className={`instant-feedback ${answers[q.question_id]===String(q.correct_answer)?'is-correct':'is-incorrect'}`} aria-live="polite"><b>{answers[q.question_id]===String(q.correct_answer)?'Correct':'Not quite'}</b><span>Correct answer: {q.type==='mcq'?`${q.correct_answer}${q.options?.find(o=>o.option_id===String(q.correct_answer))?` — ${q.options.find(o=>o.option_id===String(q.correct_answer))?.text}`:''}`:String(q.correct_answer)}</span>{q.explanation&&<p>{q.explanation}</p>}</div>}<div className="quiz-controls"><button className="outline" disabled={index===0} onClick={()=>Iset(index-1)}><ArrowLeft size={16}/> Previous</button><span>{Object.keys(answers).length} answered</span>{index<quiz.length-1?<button className="primary" onClick={()=>Iset(index+1)}>Next <ArrowRight size={16}/></button>:<button className="primary" onClick={finish}>Finish practice <Check size={16}/></button>}</div></section>}
- {view==='results'&&<section className="page results"><span className="result-icon"><Check size={28}/></span><div className="eyebrow">SESSION COMPLETE</div><h1 className="page-title">Good work showing up.</h1><p className="page-intro">Your progress is saved on this device.</p><div className="result-card"><b>{quiz.filter(item=>item.type!=='essay').length?`${quiz.filter(item=>item.type!=='essay').filter(item=>answers[item.question_id]===String(item.correct_answer)).length} / ${quiz.filter(item=>item.type!=='essay').length}`:'Self-review'}</b><span>{quiz.some(item=>item.type==='essay')?'Essay responses need your review.':'Correct answers'}</span></div><div className="review-list">{quiz.map((item,i)=><article className="review-item" key={item.question_id}><b>{String(i+1).padStart(2,'0')} · {item.question_text}</b><p>Your answer: {answers[item.question_id]||'Not answered'}</p>{item.type==='essay'?<details><summary>Review guidance and model answer</summary><p>{item.model_answer||'Use the lecture notes to review your response.'}</p></details>:<><p className={answers[item.question_id]===String(item.correct_answer)?'correct':'incorrect'}>Correct answer: {String(item.correct_answer)}</p>{item.explanation&&<small>{item.explanation}</small>}</>}</article>)}</div><div className="button-row"><button className="primary" onClick={()=>startQuiz(undefined,true)}>Retry incorrect <ArrowRight size={16}/></button><button className="outline" onClick={()=>startQuiz()}>Repeat quiz</button><button className="outline" onClick={()=>showCourse(course,'Lectures')}>Review lectures</button></div></section>}
- {view==='history'&&<section className="page"><div className="eyebrow">YOUR DEVICE</div><h1 className="page-title">Progress, kept close.</h1><p className="page-intro">Sessions are saved in this browser and don’t sync between devices.</p><div className="history-list">{done.map((d,i)=><button className="history-item" key={i} onClick={()=>{const c=courseData.find(c=>c.name===d.course);if(c)showCourse(c,'Progress')}}><span className="history-badge">{d.total?Math.round(d.score/d.total*100)+'%':'—'}</span><span><b>{d.course}</b><small>{new Date(d.date).toLocaleString()}</small></span><ArrowRight className="end"/></button>)}{done.length===0&&<div className="empty"><Target size={24}/><b>Your first session starts here.</b><p>Finish a practice quiz and your progress will show up here.</p></div>}</div>{done.length>0&&<button className="clear" onClick={()=>Sset(true)}>Clear local history</button>}</section>}
- </main><footer><span className="brandmark mini">z.</span><span>ZANQA · A little more clarity, every day.</span><button onClick={()=>go('courses')}>Browse courses</button></footer>{showSettings&&<div className="modal-back" role="presentation" onClick={()=>Sset(false)}><div className="modal" role="dialog" aria-modal="true" aria-labelledby="dialog-title" onClick={e=>e.stopPropagation()}><h2 id="dialog-title">Clear your study history?</h2><p>This removes saved sessions from this device. This can’t be undone.</p><div className="button-row"><button className="outline" onClick={()=>Sset(false)}>Keep history</button><button className="primary danger" onClick={()=>{Dset([]);localStorage.removeItem('zanqa-history');Sset(false)}}>Clear history</button></div></div></div>}</div>
+import { useEffect, useState } from 'react';
+import { Home as HomeIcon, Library, Target } from 'lucide-react';
+import { navigate, useRoute } from './router';
+import { bySlug, loadSubject } from './data';
+import type { Subject } from './types';
+import HomePage from './pages/Home';
+import CoursesPage from './pages/Courses';
+import CoursePage from './pages/Course';
+import QuizPage from './pages/Quiz';
+import ResultsPage from './pages/Results';
+import ProgressPage from './pages/Progress';
+
+export default function App() {
+  const route = useRoute();
+  const parts = route.split('/').filter(Boolean);
+  const slug = parts[0] === 'c' ? parts[1] : undefined;
+  const section = (parts[2] ?? 'lectures').toLowerCase();
+  const [subject, setSubject] = useState<Subject | null>(null);
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    let live = true;
+    if (!slug) {
+      setSubject(null);
+      return;
+    }
+    if (subject?.slug === slug) return;
+    if (!bySlug(slug)) {
+      setFailed(true);
+      return;
+    }
+    setFailed(false);
+    loadSubject(slug)
+      .then(s => live && setSubject(s))
+      .catch(() => live && setFailed(true));
+    return () => {
+      live = false;
+    };
+  }, [slug, subject?.slug]);
+
+  const active = parts[0] === 'courses' || slug ? 'courses' : parts[0] === 'progress' ? 'progress' : 'home';
+
+  let body: JSX.Element;
+  if (!parts.length) body = <HomePage />;
+  else if (parts[0] === 'courses') body = <CoursesPage />;
+  else if (parts[0] === 'progress') body = <ProgressPage />;
+  else if (slug) {
+    if (failed) body = <section className="page"><h1 className="page-title">Course not found.</h1><button className="primary" onClick={() => navigate('/courses')}>All courses</button></section>;
+    else if (!subject || subject.slug !== slug) body = <section className="page"><div className="empty">Loading course…</div></section>;
+    else if (section === 'quiz') body = <QuizPage subject={subject} />;
+    else if (section === 'results') body = <ResultsPage subject={subject} />;
+    else body = <CoursePage subject={subject} tab={section} />;
+  } else body = <section className="page"><h1 className="page-title">Page not found.</h1><button className="primary" onClick={() => navigate('/')}>Go home</button></section>;
+
+  return (
+    <div className="app">
+      <header className="topbar">
+        <button className="brand" onClick={() => navigate('/')} aria-label="ZANQA home">
+          <span className="brandmark">z.</span>
+          <span>ZANQA</span>
+        </button>
+        <nav aria-label="Main navigation">
+          <button className={active === 'home' ? 'active' : ''} onClick={() => navigate('/')}><HomeIcon size={17} />Home</button>
+          <button className={active === 'courses' ? 'active' : ''} onClick={() => navigate('/courses')}><Library size={17} />Courses</button>
+          <button className={active === 'progress' ? 'active' : ''} onClick={() => navigate('/progress')}><Target size={17} />Progress</button>
+        </nav>
+        <button className="today" onClick={() => navigate('/progress')}><span className="status-dot" />Your study space</button>
+      </header>
+      <main>{body}</main>
+      <footer>
+        <span className="brandmark mini">z.</span>
+        <span>ZANQA · A little more clarity, every day.</span>
+        <button onClick={() => navigate('/courses')}>Browse courses</button>
+      </footer>
+    </div>
+  );
 }
-export default App;

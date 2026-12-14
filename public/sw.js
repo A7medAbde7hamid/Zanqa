@@ -1,4 +1,4 @@
-const CACHE = 'zanqa-shell-v2';
+const CACHE = 'zanqa-shell-v3';
 const SHELL = ['./', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', event => {

@@ -1,0 +1,1187 @@
+{
+ "generatedAt": "2026-12-14T11:50:48.129Z",
+ "dropped": [
+  {
+   "subject": "Ai",
+   "mine": "ai-003",
+   "theirs": "L01-Q008",
+   "text": "During which stage of the AI project cycle is the data analyzed and patterns identified?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-004",
+   "theirs": "L01-Q009",
+   "text": "In which stage of the AI project cycle is a machine learning model created?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-005",
+   "theirs": "L01-Q010",
+   "text": "What is the purpose of the Evaluation stage in the AI project cycle?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-007",
+   "theirs": "L01-Q012",
+   "text": "In which field of AI is mathematical logic used to execute computer programs?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-008",
+   "theirs": "L01-Q013",
+   "text": "Which AI field is commonly applied in games like chess and tic-tac-toe to find the optimal solution?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-011",
+   "theirs": "L01-Q016",
+   "text": "Which of the following can be applications of Artificial Neural Networks?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-012",
+   "theirs": "L01-Q015",
+   "text": "What is the purpose of Knowledge Representation in AI?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-018",
+   "theirs": "L01-Q027",
+   "text": "Which of the following describes what a \"program\" or \"code\" is?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-021",
+   "theirs": "L01-Q024",
+   "text": "Which of the following is NOT an input device?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-022",
+   "theirs": "L01-Q025",
+   "text": "What is a key characteristic of Main Memory (RAM)?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-024",
+   "theirs": "L01-Q026",
+   "text": "What is Secondary Memory used for?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-031",
+   "theirs": "L02-Q001",
+   "text": "In traditional programming, what is used to produce the output?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-032",
+   "theirs": "L02-Q002",
+   "text": "In Machine Learning, what is used to create a program?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-034",
+   "theirs": "L02-Q010",
+   "text": "Which of the following is NOT a type of supervised machine learning algorithm?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-035",
+   "theirs": "L02-Q011",
+   "text": "When should you use a regression algorithm in machine learning?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-036",
+   "theirs": "L02-Q012",
+   "text": "Which of the following is a popular regression algorithm?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-037",
+   "theirs": "L02-Q007",
+   "text": "In unsupervised machine learning, which of the following techniques is commonly used?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-041",
+   "theirs": "L02-Q014",
+   "text": "What term is used to refer to the independent variable in linear regression?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-052",
+   "theirs": "L03-Q009",
+   "text": "What is the effect of a very small learning rate α in linear regression?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-053",
+   "theirs": "L03-Q001",
+   "text": "In the hypothesis function h(x) = θ0 + θ1x what does θ0 represent?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-054",
+   "theirs": "L03-Q002",
+   "text": "In the hypothesis function h(x) = θ0 + θ1x what does θ1 represent?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-072",
+   "theirs": "L03-Q015",
+   "text": "Why might the Normal Equation be slower than Gradient Descent?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-082",
+   "theirs": "L03-Q007",
+   "text": "What is the primary goal of gradient descent in machine learning?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-101",
+   "theirs": "L04-Q005",
+   "text": "Which of the following is NOT typically used in multi-label classification?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-108",
+   "theirs": "L04-Q015",
+   "text": "Which of the following is an example of a lazy learner algorithm?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-109",
+   "theirs": "L04-Q016",
+   "text": "What is the main characteristic of lazy learners in machine learning?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-110",
+   "theirs": "L04-Q017",
+   "text": "Which of the following is NOT an example of an eager learner?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-112",
+   "theirs": "L04-Q008",
+   "text": "Which of the following statements about logistic regression is true?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-115",
+   "theirs": "L04-Q018",
+   "text": "Which of the following techniques can be used to handle imbalanced classification problems?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-116",
+   "theirs": "L04-Q011",
+   "text": "The output of the sigmoid function for logistic regression ranges between:"
+  },
+  {
+   "subject": "Introduction to Technology",
+   "mine": "principles-002",
+   "theirs": "L01-Q023",
+   "text": "The binary equivalent of the decimal number 10 is __________"
+  },
+  {
+   "subject": "Introduction to Technology",
+   "mine": "principles-003",
+   "theirs": "L01-Q021",
+   "text": "What could be the maximum value of a single digit in an octal number system?"
+  },
+  {
+   "subject": "Introduction to Technology",
+   "mine": "principles-006",
+   "theirs": "L01-Q022",
+   "text": "What does the symbol D represent in a hexadecimal number system?"
+  },
+  {
+   "subject": "Introduction to Technology",
+   "mine": "principles-009",
+   "theirs": "L01-Q024",
+   "text": "The binary number 1110 in hexadecimal format is _____________"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-001",
+   "theirs": "JAVA-PDF-TF-001",
+   "text": "Computer programs are also known as software."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-002",
+   "theirs": "JAVA-PDF-TF-002",
+   "text": "Programs are instructions that tell the computer what to do."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-003",
+   "theirs": "JAVA-PDF-TF-003",
+   "text": "Programs are written using programming languages."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-004",
+   "theirs": "JAVA-PDF-TF-004",
+   "text": "An algorithm is an unordered set of ambiguous steps that describes a process."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-005",
+   "theirs": "JAVA-PDF-TF-005",
+   "text": "Algorithms can be designed using flowcharts or pseudocode."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-006",
+   "theirs": "JAVA-PDF-TF-006",
+   "text": "The flowline symbol is used to connect symbols and indicate the flow of logic."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-007",
+   "theirs": "JAVA-PDF-TF-007",
+   "text": "The terminal symbol is used to represent the beginning or the end of a task."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-008",
+   "theirs": "JAVA-PDF-TF-008",
+   "text": "The processing symbol is used for input and output operations."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-009",
+   "theirs": "JAVA-PDF-TF-009",
+   "text": "The decision symbol is used for any logic or comparison operations."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-010",
+   "theirs": "JAVA-PDF-TF-010",
+   "text": "The processing symbol is used for arithmetic and data-manipulation operations."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-011",
+   "theirs": "JAVA-PDF-TF-011",
+   "text": "In the sequence structure, instructions are followed from one line to the next without skipping any lines."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-012",
+   "theirs": "JAVA-PDF-TF-012",
+   "text": "In the decision structure, if the answer to a question is \"Yes\", one group of instructions is executed; if the answer is \"No\", another group is executed."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-013",
+   "theirs": "JAVA-PDF-TF-013",
+   "text": "In the looping structure, a series of instructions is executed over and over."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-014",
+   "theirs": "JAVA-PDF-TF-014",
+   "text": "In the algorithm for finding the average of six numbers, where the sum is given by the user, the average is calculated as Sum / 6."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-015",
+   "theirs": "JAVA-PDF-TF-015",
+   "text": "The algorithm that accepts two numbers and calculates their sum and product uses the variables sum, product, number1, and number2."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-016",
+   "theirs": "JAVA-PDF-TF-016",
+   "text": "In the algorithm that checks whether a number is positive or non-positive, the number 0 is displayed as \"Positive\"."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-017",
+   "theirs": "JAVA-PDF-TF-017",
+   "text": "In the pass/fail algorithm, a student passes if the score is 50 or more."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-018",
+   "theirs": "JAVA-PDF-TF-018",
+   "text": "In the algorithm that prints the numbers from 1 to 5, 1 is added to number in each repetition."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-019",
+   "theirs": "JAVA-PDF-TF-019",
+   "text": "In the algorithm that finds the sum of 6 test scores, the variable sum is initialized to 0."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-020",
+   "theirs": "JAVA-PDF-TF-020",
+   "text": "In the algorithm that finds the sum of 6 test scores, the loop continues while i <= 6."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-021",
+   "theirs": "JAVA-PDF-TF-021",
+   "text": "Java is an Object-Oriented programming language."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-022",
+   "theirs": "JAVA-PDF-TF-022",
+   "text": "A program written in a high-level language is called machine code."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-023",
+   "theirs": "JAVA-PDF-TF-023",
+   "text": "A computer can understand source code directly without any translation."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-024",
+   "theirs": "JAVA-PDF-TF-024",
+   "text": "The translation of Java programs is done using an interpreter or a compiler."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-025",
+   "theirs": "JAVA-PDF-TF-025",
+   "text": "An interpreter translates the entire source code into a machine-code file."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-026",
+   "theirs": "JAVA-PDF-TF-026",
+   "text": "A compiler reads one statement from the source code, translates it, and executes it right away."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-027",
+   "theirs": "JAVA-PDF-TF-027",
+   "text": "A Java source code file has the .java extension."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-028",
+   "theirs": "JAVA-PDF-TF-028",
+   "text": "A Java bytecode file has the .class extension."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-029",
+   "theirs": "JAVA-PDF-TF-029",
+   "text": "Java programs normally go through three steps: write the source code, compile-build, and run-execute."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-030",
+   "theirs": "JAVA-PDF-TF-030",
+   "text": "A single-line comment in Java begins with double slashes (//)."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-031",
+   "theirs": "JAVA-PDF-TF-031",
+   "text": "A multi-line comment in Java begins with /* and ends with */."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-032",
+   "theirs": "JAVA-PDF-TF-032",
+   "text": "Keywords are always spelled with all lowercase letters."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-033",
+   "theirs": "JAVA-PDF-TF-033",
+   "text": "\"Class\" (with a capital C) is a keyword in Java."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-034",
+   "theirs": "JAVA-PDF-TF-034",
+   "text": "A class name can start with a digit."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-035",
+   "theirs": "JAVA-PDF-TF-035",
+   "text": "A class name can contain spaces."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-036",
+   "theirs": "JAVA-PDF-TF-036",
+   "text": "$StudentClass is a valid class name."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-037",
+   "theirs": "JAVA-PDF-TF-037",
+   "text": "The word void can be used as a class name."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-038",
+   "theirs": "JAVA-PDF-TF-038",
+   "text": "In order to run a class, the class must contain a method named main."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-039",
+   "theirs": "JAVA-PDF-TF-039",
+   "text": "The program starts execution from the main method."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-040",
+   "theirs": "JAVA-PDF-TF-040",
+   "text": "The println() method prints and stays on the same line."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-041",
+   "theirs": "JAVA-PDF-TF-041",
+   "text": "The printf() method is used for formatted print."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-042",
+   "theirs": "JAVA-PDF-TF-042",
+   "text": "Every statement in Java ends with a semicolon (;)."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-043",
+   "theirs": "JAVA-PDF-TF-043",
+   "text": "A pair of braces in a program forms a block that groups components of the program."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-044",
+   "theirs": "JAVA-PDF-TF-044",
+   "text": "Parentheses () denote an array."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-045",
+   "theirs": "JAVA-PDF-TF-045",
+   "text": "Square brackets [] denote an array."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-046",
+   "theirs": "JAVA-PDF-TF-046",
+   "text": "Quotation marks (\" \") are used to enclose a string."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-047",
+   "theirs": "JAVA-PDF-TF-047",
+   "text": "IntelliJ is an example of a Java IDE."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-048",
+   "theirs": "JAVA-PDF-TF-048",
+   "text": "Using comments in the program code is not recommended as a programming style."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-049",
+   "theirs": "JAVA-PDF-TF-049",
+   "text": "The line public static Void main(String[] args) compiles without errors."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-050",
+   "theirs": "JAVA-PDF-TF-050",
+   "text": "The statements System.out.print(\"Java is a \"); and System.out.print(\"programming language\"); display the text on the same line."
+  },
+  {
+   "subject": "Java",
+   "mine": "java-051",
+   "theirs": "JAVA-PDF-MCQ-001",
+   "text": "Computer programs are known as:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-052",
+   "theirs": "JAVA-PDF-MCQ-002",
+   "text": "Which of the following is not a programming language?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-053",
+   "theirs": "JAVA-PDF-MCQ-003",
+   "text": "An algorithm is:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-055",
+   "theirs": "JAVA-PDF-MCQ-005",
+   "text": "Which symbol represents the beginning or the end of a task?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-056",
+   "theirs": "JAVA-PDF-MCQ-006",
+   "text": "Which symbol is used for input and output operations?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-057",
+   "theirs": "JAVA-PDF-MCQ-007",
+   "text": "Which symbol is used for arithmetic and data-manipulation operations?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-058",
+   "theirs": "JAVA-PDF-MCQ-008",
+   "text": "Which symbol is used for any logic or comparison operations?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-059",
+   "theirs": "JAVA-PDF-MCQ-009",
+   "text": "Which symbol is used to connect symbols and indicate the flow of logic?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-062",
+   "theirs": "JAVA-PDF-MCQ-012",
+   "text": "Which statement structure executes a series of instructions over and over?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-063",
+   "theirs": "JAVA-PDF-MCQ-013",
+   "text": "In the algorithm for finding the average of six numbers, the average is calculated as:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-065",
+   "theirs": "JAVA-PDF-MCQ-015",
+   "text": "The area of a rectangle is calculated as:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-066",
+   "theirs": "JAVA-PDF-MCQ-016",
+   "text": "The perimeter of a rectangle is calculated as:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-067",
+   "theirs": "JAVA-PDF-MCQ-017",
+   "text": "A student passes if the score is:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-068",
+   "theirs": "JAVA-PDF-MCQ-018",
+   "text": "To print all odd numbers from 1 to 100, the condition used is:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-069",
+   "theirs": "JAVA-PDF-MCQ-019",
+   "text": "In the algorithm that finds the sum of 6 test scores, the initial value of sum is:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-070",
+   "theirs": "JAVA-PDF-MCQ-020",
+   "text": "Java is:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-071",
+   "theirs": "JAVA-PDF-MCQ-021",
+   "text": "A program written in a high-level programming language is called:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-073",
+   "theirs": "JAVA-PDF-MCQ-023",
+   "text": "Which statement correctly displays the word Welcome?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-076",
+   "theirs": "JAVA-PDF-MCQ-026",
+   "text": "What is the file extension of a Java source code file?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-077",
+   "theirs": "JAVA-PDF-MCQ-027",
+   "text": "What is the file extension of a Java bytecode file?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-078",
+   "theirs": "JAVA-PDF-MCQ-028",
+   "text": "Which of the following shows the correct steps of a Java program?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-079",
+   "theirs": "JAVA-PDF-MCQ-029",
+   "text": "Which symbol precedes a single-line comment?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-080",
+   "theirs": "JAVA-PDF-MCQ-030",
+   "text": "Which symbol begins a multi-line comment?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-081",
+   "theirs": "JAVA-PDF-MCQ-031",
+   "text": "Keywords are always spelled with:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-082",
+   "theirs": "JAVA-PDF-MCQ-032",
+   "text": "Which of the following is a keyword?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-083",
+   "theirs": "JAVA-PDF-MCQ-033",
+   "text": "Which of the following is a valid class name?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-084",
+   "theirs": "JAVA-PDF-MCQ-034",
+   "text": "Which of the following is an invalid class name?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-085",
+   "theirs": "JAVA-PDF-MCQ-035",
+   "text": "A class name cannot:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-087",
+   "theirs": "JAVA-PDF-MCQ-037",
+   "text": "Which of the following is not a valid identifier in Java?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-088",
+   "theirs": "JAVA-PDF-MCQ-038",
+   "text": "Which of the following is a valid identifier in Java?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-089",
+   "theirs": "JAVA-PDF-MCQ-039",
+   "text": "In order to run a class in Java, the class must contain a method named:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-090",
+   "theirs": "JAVA-PDF-MCQ-040",
+   "text": "The program starts execution from:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-091",
+   "theirs": "JAVA-PDF-MCQ-041",
+   "text": "A statement in Java represents:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-092",
+   "theirs": "JAVA-PDF-MCQ-042",
+   "text": "Which print method prints and goes to the next line?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-093",
+   "theirs": "JAVA-PDF-MCQ-043",
+   "text": "Which print method prints and stays on the same line?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-094",
+   "theirs": "JAVA-PDF-MCQ-044",
+   "text": "Which print method is used for formatted print?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-095",
+   "theirs": "JAVA-PDF-MCQ-045",
+   "text": "Every statement in Java ends with a:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-096",
+   "theirs": "JAVA-PDF-MCQ-046",
+   "text": "A pair of braces in a program forms a:"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-097",
+   "theirs": "JAVA-PDF-MCQ-047",
+   "text": "Which symbol denotes an array?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-098",
+   "theirs": "JAVA-PDF-MCQ-048",
+   "text": "Which symbol is used with methods?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-100",
+   "theirs": "JAVA-PDF-MCQ-050",
+   "text": "Which of the following is a popular Java IDE?"
+  }
+ ],
+ "sameStem": [
+  {
+   "subject": "Ai",
+   "mine": "ai-014",
+   "theirs": [
+    "L01-Q020"
+   ],
+   "text": "How does a software agent typically interact with its environment?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-020",
+   "theirs": [
+    "L01-Q023"
+   ],
+   "text": "What is the main role of the Central Processing Unit (CPU)?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-033",
+   "theirs": [
+    "L02-Q005"
+   ],
+   "text": "What is the main purpose of supervised machine learning?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-049",
+   "theirs": [
+    "L03-Q003"
+   ],
+   "text": "What is the purpose of the cost function J in linear regression?"
+  },
+  {
+   "subject": "Ai",
+   "mine": "ai-071",
+   "theirs": [
+    "L03-Q014"
+   ],
+   "text": "Which method is preferred if the number of features (n) is large?"
+  },
+  {
+   "subject": "Introduction to Technology",
+   "mine": "principles-004",
+   "theirs": [
+    "L01-Q030"
+   ],
+   "text": "In a number system, each position of a digit represents a specific power of the base."
+  },
+  {
+   "subject": "Introduction to Technology",
+   "mine": "principles-007",
+   "theirs": [
+    "L01-Q031"
+   ],
+   "text": "ABC is a valid hexadecimal number."
+  },
+  {
+   "subject": "Introduction to Technology",
+   "mine": "principles-008",
+   "theirs": [
+    "L01-Q032"
+   ],
+   "text": "ABG is a valid hexadecimal number."
+  },
+  {
+   "subject": "Introduction to Technology",
+   "mine": "principles-027",
+   "theirs": [
+    "L01-Q025"
+   ],
+   "text": "(41)₁₀ = (?)₂"
+  },
+  {
+   "subject": "Introduction to Technology",
+   "mine": "principles-028",
+   "theirs": [
+    "L01-Q026"
+   ],
+   "text": "(0.6875)₁₀ = (?)₂"
+  },
+  {
+   "subject": "Introduction to Technology",
+   "mine": "principles-029",
+   "theirs": [
+    "L01-Q027"
+   ],
+   "text": "(153)₁₀ = (?)₈"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-086",
+   "theirs": [
+    "JAVA-PDF-MCQ-036",
+    "JAVA-PDF-MCQ-038"
+   ],
+   "text": "Which of the following is a valid identifier in Java?"
+  },
+  {
+   "subject": "Java",
+   "mine": "java-099",
+   "theirs": [
+    "JAVA-PDF-MCQ-049"
+   ],
+   "text": "Quotation marks are used to enclose:"
+  }
+ ],
+ "cleaned": [
+  {
+   "bank": "Java",
+   "id": "L01-Q028",
+   "field": "option C",
+   "before": "Java is a \nprogramming language",
+   "after": "Java is a\nprogramming language"
+  },
+  {
+   "bank": "Java",
+   "id": "L01-Q028",
+   "field": "option D",
+   "before": "Java is a programming language\n",
+   "after": "Java is a programming language"
+  },
+  {
+   "bank": "Java",
+   "id": "L01-Q029",
+   "field": "option C",
+   "before": "Java is a \nprogramming language",
+   "after": "Java is a\nprogramming language"
+  },
+  {
+   "bank": "Java",
+   "id": "L01-Q029",
+   "field": "option D",
+   "before": "Java is a programming language\n",
+   "after": "Java is a programming language"
+  },
+  {
+   "bank": "Java",
+   "id": "JAVA-PDF-TF-014",
+   "field": "question_text",
+   "before": "In the algorithm for finding the average of six numbers, where the sum is given by the user, the average is calculated as Sum / 6. Question Bank – Introduction to Computer Programming (Java)",
+   "after": "In the algorithm for finding the average of six numbers, where the sum is given by the user, the average is calculated as Sum / 6."
+  },
+  {
+   "bank": "Java",
+   "id": "JAVA-PDF-TF-030",
+   "field": "question_text",
+   "before": "A single-line comment in Java begins with double slashes (//). Question Bank – Introduction to Computer Programming (Java)",
+   "after": "A single-line comment in Java begins with double slashes (//)."
+  },
+  {
+   "bank": "Java",
+   "id": "JAVA-PDF-TF-048",
+   "field": "question_text",
+   "before": "Using comments in the program code is not recommended as a programming style. Question Bank – Introduction to Computer Programming (Java)",
+   "after": "Using comments in the program code is not recommended as a programming style."
+  },
+  {
+   "bank": "Java",
+   "id": "JAVA-PDF-MCQ-036",
+   "field": "option B",
+   "before": "static Question Bank – Introduction to Computer Programming (Java)",
+   "after": "static"
+  },
+  {
+   "bank": "Java",
+   "id": "JAVA-PDF-MCQ-049",
+   "field": "option B",
+   "before": "A block Question Bank – Introduction to Computer Programming (Java)",
+   "after": "A block"
+  },
+  {
+   "bank": "exam-banks",
+   "id": "ai-017",
+   "before": {
+    "q": "What is one of the main reasons to become a programmer?",
+    "options": [
+     "To only use existing program adeem Badr urse Name: Artificial Inte",
+     "To create tools and solutions for various tasks lligence",
+     "To avoid working with code 3 ‫ظا ِل ِم ا‬ ‫ين‬ ‫س ْ",
+     "To eliminate the need for computers ُ ‫اَل ِإلاها ِإ اَل أ ا ْنتا‬ ب احاناكا ِإ ِِّني ُك ْنتُ ِم ان ال ا‬"
+    ],
+    "answer": "To create tools and solutions for various tasks lligence"
+   },
+   "after": {
+    "q": "What is one of the main reasons to become a programmer?",
+    "options": [
+     "To only use existing program",
+     "To create tools and solutions for various tasks",
+     "To avoid working with code",
+     "To eliminate the need for computers"
+    ],
+    "answer": "To create tools and solutions for various tasks"
+   }
+  },
+  {
+   "bank": "exam-banks",
+   "id": "ai-030",
+   "before": {
+    "q": "Which feature of Python helps reduce the amount of coding required in AI projects?",
+    "options": [
+     "Its complex syntax Badr Name: Artificial Intell",
+     "Built-in libraries such as NumPy and SciPy 5 igence Lecture Two",
+     "Requirement for extensive compilation ‫ظا ِل ِم ا‬ ‫ين‬ ‫س ْب احاناكا",
+     "Lack of community support ُ ‫اَل ِإلاها ِإ اَل أ ا ْنتا‬ ِإ ِِّني ُك ْنتُ ِم ان ال ا‬"
+    ],
+    "answer": "Built-in libraries such as NumPy and SciPy 5 igence Lecture Two"
+   },
+   "after": {
+    "q": "Which feature of Python helps reduce the amount of coding required in AI projects?",
+    "options": [
+     "Its complex syntax",
+     "Built-in libraries such as NumPy and SciPy",
+     "Requirement for extensive compilation",
+     "Lack of community support"
+    ],
+    "answer": "Built-in libraries such as NumPy and SciPy"
+   }
+  },
+  {
+   "bank": "exam-banks",
+   "id": "ai-049",
+   "before": {
+    "q": "What is the purpose of the cost function J in linear regression?",
+    "options": [
+     "To maximize the difference between the real and predicted values Badr Name: Artificial Intelli",
+     "To calculate the slope of the regression line 8 gence",
+     "To minimize the error between the real output y and the predicted output y^ ‫ظا ِل ِم ا‬ ‫ين‬ ‫س ْب احاناكا",
+     "To measure the total number of points on the line ُ ‫اَل ِإلاها ِإ اَل أ ا ْنتا‬ ِإ ِِّني ُك ْنتُ ِم ان ال ا‬"
+    ],
+    "answer": "To minimize the error between the real output y and the predicted output y^ ‫ظا ِل ِم ا‬ ‫ين‬ ‫س ْب احاناكا"
+   },
+   "after": {
+    "q": "What is the purpose of the cost function J in linear regression?",
+    "options": [
+     "To maximize the difference between the real and predicted values",
+     "To calculate the slope of the regression line",
+     "To minimize the error between the real output y and the predicted output y^",
+     "To measure the total number of points on the line"
+    ],
+    "answer": "To minimize the error between the real output y and the predicted output y^"
+   }
+  },
+  {
+   "bank": "exam-banks",
+   "id": "ai-121",
+   "before": {
+    "q": "What is the goal in logistic regression when applying the gradient descent algorithm to the",
+    "options": [
+     "To minimize the sigmoid function Badr Name: Artificial Intellig 5",
+     "To maximize the log-likelihood function j(θ) ence",
+     "To minimize the sum of squared errors 22 ‫ظا ِل ِم ا‬ ‫ين‬ ‫س ْب احاناكا",
+     "To maximize the linear function ُ ‫اَل ِإلاها ِإ اَل أ ا ْنتا‬ ِإ ِِّني ُك ْنتُ ِم ان ال ا‬"
+    ],
+    "answer": "To maximize the log-likelihood function j(θ) ence"
+   },
+   "after": {
+    "q": "What is the goal in logistic regression when applying the gradient descent algorithm to the",
+    "options": [
+     "To minimize the sigmoid function",
+     "To maximize the log-likelihood function j(θ)",
+     "To minimize the sum of squared errors",
+     "To maximize the linear function"
+    ],
+    "answer": "To maximize the log-likelihood function j(θ)"
+   }
+  },
+  {
+   "bank": "exam-banks",
+   "id": "ai-127",
+   "before": {
+    "q": "In logistic regression, what does the weight wi represent?",
+    "options": [
+     "The total probability of a feature. Badr Name: Artificial Intell",
+     "The importance of an input feature for classification. igence",
+     "The bias term used in the decision- making process. 23 ‫ظا ِل ِم ا‬ ‫ين‬ ‫س ْب احاناكا",
+     "The range of possible output values. ُ ‫اَل ِإلاها ِإ اَل أ ا ْنتا‬ ِإ ِِّني ُك ْنتُ ِم ان ال ا‬"
+    ],
+    "answer": "The importance of an input feature for classification. igence"
+   },
+   "after": {
+    "q": "In logistic regression, what does the weight wi represent?",
+    "options": [
+     "The total probability of a feature.",
+     "The importance of an input feature for classification.",
+     "The bias term used in the decision- making process.",
+     "The range of possible output values."
+    ],
+    "answer": "The importance of an input feature for classification."
+   }
+  },
+  {
+   "bank": "exam-banks",
+   "id": "ai-141",
+   "before": {
+    "q": "What does the variable hθ(x) represent in logistic regression?",
+    "options": [
+     "The actual output value Badr Name: Artificial Intellig",
+     "The hypothesis or predicted probability 2 ence",
+     "The cost of prediction 6 ‫ظا ِل ِم ا‬ ‫ين‬ ‫س ْب احاناكا",
+     "The bias term in the model ُ ‫اَل ِإلاها ِإ اَل أ ا ْنتا‬ ِإ ِِّني ُك ْنتُ ِم ان ال ا‬"
+    ],
+    "answer": "The hypothesis or predicted probability 2 ence"
+   },
+   "after": {
+    "q": "What does the variable hθ(x) represent in logistic regression?",
+    "options": [
+     "The actual output value",
+     "The hypothesis or predicted probability",
+     "The cost of prediction",
+     "The bias term in the model"
+    ],
+    "answer": "The hypothesis or predicted probability"
+   }
+  },
+  {
+   "bank": "exam-banks",
+   "id": "ai-152",
+   "before": {
+    "q": "If the learning rate is set very high in the logistic regression training, what is a possible",
+    "options": [
+     "The model will converge more accurately Badr",
+     "The model may not converge and oscillate around the minimum 3",
+     "The model will only predict zeros 0 ‫ظا ِل ِم ا‬ ‫ين‬ ‫س ْب احاناكا",
+     "The training data will be reshaped differently ُ ‫اَل ِإلاها ِإ اَل أ ا ْنتا‬ ِإ ِِّني ُك ْنتُ ِم ان ال ا‬"
+    ],
+    "answer": "The model may not converge and oscillate around the minimum 3"
+   },
+   "after": {
+    "q": "If the learning rate is set very high in the logistic regression training, what is a possible",
+    "options": [
+     "The model will converge more accurately",
+     "The model may not converge and oscillate around the minimum",
+     "The model will only predict zeros",
+     "The training data will be reshaped differently"
+    ],
+    "answer": "The model may not converge and oscillate around the minimum"
+   }
+  }
+ ],
+ "counts": {
+  "theirQuestions": 632,
+  "myQuestions": 628,
+  "merged": 1135,
+  "droppedDuplicates": 125,
+  "sameStemDifferentOptions": 13,
+  "cleanedTexts": 16,
+  "perSubject": [
+   {
+    "key": "Ai",
+    "total": 204,
+    "fromZanqa": 82,
+    "added": 122,
+    "tables": 0,
+    "langs": {
+     "en": 204
+    }
+   },
+   {
+    "key": "Ai App",
+    "total": 141,
+    "fromZanqa": 40,
+    "added": 101,
+    "tables": 0,
+    "langs": {
+     "en": 141
+    }
+   },
+   {
+    "key": "Data Science",
+    "total": 333,
+    "fromZanqa": 235,
+    "added": 98,
+    "tables": 0,
+    "langs": {
+     "en": 333
+    }
+   },
+   {
+    "key": "Expert Systems",
+    "total": 52,
+    "fromZanqa": 26,
+    "added": 26,
+    "tables": 4,
+    "langs": {
+     "en": 26,
+     "ar": 26
+    }
+   },
+   {
+    "key": "Health and Safety",
+    "total": 109,
+    "fromZanqa": 41,
+    "added": 68,
+    "tables": 0,
+    "langs": {
+     "en": 41,
+     "ar": 68
+    }
+   },
+   {
+    "key": "History of Technology",
+    "total": 68,
+    "fromZanqa": 36,
+    "added": 32,
+    "tables": 0,
+    "langs": {
+     "ar": 68
+    }
+   },
+   {
+    "key": "Introduction to Technology",
+    "total": 87,
+    "fromZanqa": 40,
+    "added": 47,
+    "tables": 0,
+    "langs": {
+     "en": 87
+    }
+   },
+   {
+    "key": "Java",
+    "total": 141,
+    "fromZanqa": 132,
+    "added": 9,
+    "tables": 0,
+    "langs": {
+     "en": 141
+    }
+   }
+  ]
+ }
+}

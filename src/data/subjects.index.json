@@ -1,0 +1,188 @@
+{
+ "generated": "2026-12-14T11:50:48.129Z",
+ "subjects": [
+  {
+   "slug": "ai",
+   "key": "Ai",
+   "name": "Artificial Intelligence",
+   "nameAr": "الذكاء الاصطناعي",
+   "when": "2026-12-17T09:00:00+02:00",
+   "room": "A305",
+   "past": false,
+   "primaryLang": "en",
+   "langs": {
+    "en": 204
+   },
+   "questions": 204,
+   "materials": "Ai",
+   "lectures": [
+    "Introduction to Artificial Intelligence",
+    "Machine Learning Fundamentals",
+    "Linear Regression and Gradient Descent",
+    "Classification and Logistic Regression",
+    "Added practice"
+   ],
+   "tables": 0,
+   "essays": 7
+  },
+  {
+   "slug": "ai-app",
+   "key": "Ai App",
+   "name": "AI Applications",
+   "nameAr": "تطبيقات الذكاء الاصطناعي",
+   "when": "2026-12-16T16:00:00+02:00",
+   "room": "A201",
+   "past": false,
+   "primaryLang": "en",
+   "langs": {
+    "en": 141
+   },
+   "questions": 141,
+   "materials": "Ai App",
+   "lectures": [
+    "Introduction to Artificial Intelligence",
+    "Intelligent Agents",
+    "Problem Solving by Search",
+    "Rule-Based Expert Systems",
+    "Fuzzy Logic",
+    "Added practice"
+   ],
+   "tables": 0,
+   "essays": 19
+  },
+  {
+   "slug": "data-science",
+   "key": "Data Science",
+   "name": "Data Science",
+   "nameAr": "أساسيات علم البيانات",
+   "when": "2026-12-12T12:00:00+02:00",
+   "room": "A201",
+   "past": true,
+   "primaryLang": "en",
+   "langs": {
+    "en": 333
+   },
+   "questions": 333,
+   "materials": "Data Science",
+   "lectures": [
+    "Introduction to Data Science",
+    "Comprehensive Assessment Bank",
+    "Added practice"
+   ],
+   "tables": 0,
+   "essays": 30
+  },
+  {
+   "slug": "expert-systems",
+   "key": "Expert Systems",
+   "name": "Expert Systems",
+   "nameAr": "الأنظمة الخبيرة",
+   "when": "2026-12-16T09:00:00+02:00",
+   "room": "G202",
+   "past": false,
+   "primaryLang": "en",
+   "langs": {
+    "en": 26,
+    "ar": 26
+   },
+   "questions": 52,
+   "materials": "Expert Systems",
+   "lectures": [
+    "Introduction to AI and Expert Systems",
+    "Knowledge Representation and Rule-Based Systems",
+    "Added practice"
+   ],
+   "tables": 4,
+   "essays": 24
+  },
+  {
+   "slug": "health-and-safety",
+   "key": "Health and Safety",
+   "name": "Health and Safety",
+   "nameAr": "السلامة والصحة المهنية",
+   "when": "2026-12-15T09:00:00+02:00",
+   "room": "A305",
+   "past": false,
+   "primaryLang": "ar",
+   "langs": {
+    "en": 41,
+    "ar": 68
+   },
+   "questions": 109,
+   "materials": "Health and Safety",
+   "lectures": [
+    "Introduction to Workplace Health and Safety",
+    "Hazard Identification, Risk Assessment and Management",
+    "Hierarchy of Controls",
+    "Personal Protective Equipment (PPE)",
+    "Added practice"
+   ],
+   "tables": 0,
+   "essays": 5
+  },
+  {
+   "slug": "history-of-technology",
+   "key": "History of Technology",
+   "name": "History of Technology",
+   "nameAr": "تاريخ التكنولوجيا",
+   "when": "2026-12-15T14:00:00+02:00",
+   "room": "A-New",
+   "past": false,
+   "primaryLang": "ar",
+   "langs": {
+    "ar": 68
+   },
+   "questions": 68,
+   "materials": "History of Technology",
+   "lectures": [
+    "الهندسة والتكنولوجيا: المفاهيم والتطور",
+    "Added practice"
+   ],
+   "tables": 0,
+   "essays": 13
+  },
+  {
+   "slug": "introduction-to-technology",
+   "key": "Introduction to Technology",
+   "name": "Introduction to Technology",
+   "nameAr": "مبادئ التكنولوجيا",
+   "when": "2026-12-16T15:00:00+02:00",
+   "room": "G205",
+   "past": false,
+   "primaryLang": "en",
+   "langs": {
+    "en": 87
+   },
+   "questions": 87,
+   "materials": "Introduction to Technology",
+   "lectures": [
+    "Introduction to Computers and Number Systems",
+    "Added practice"
+   ],
+   "tables": 0,
+   "essays": 33
+  },
+  {
+   "slug": "java",
+   "key": "Java",
+   "name": "Java Programming",
+   "nameAr": "جافا",
+   "when": "2026-12-17T12:00:00+02:00",
+   "room": "A-New",
+   "past": false,
+   "primaryLang": "en",
+   "langs": {
+    "en": 141
+   },
+   "questions": 141,
+   "materials": "Java",
+   "lectures": [
+    "Introduction to Computer Programming",
+    "Java Question Bank",
+    "Added practice"
+   ],
+   "tables": 0,
+   "essays": 5
+  }
+ ]
+}

@@ -1,0 +1,2526 @@
+{
+ "key": "Introduction to Technology",
+ "name": "Introduction to Technology",
+ "nameAr": "مبادئ التكنولوجيا",
+ "when": "2026-12-16T15:00:00+02:00",
+ "room": "G205",
+ "past": false,
+ "primaryLang": "en",
+ "langs": {
+  "en": 87
+ },
+ "lectures": [
+  {
+   "lecture_number": 1,
+   "lecture_title": "Introduction to Computers and Number Systems",
+   "topics": [
+    {
+     "topic_name": "Computer System Components and Data vs Information",
+     "questions": [
+      {
+       "question_id": "L01-Q001",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "A computer is an electronic device that operates under the control of instructions stored in its own memory and can:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Only accept data"
+        },
+        {
+         "option_id": "B",
+         "text": "Accept data, process it according to specified rules, produce results, and store the results for future use"
+        },
+        {
+         "option_id": "C",
+         "text": "Only produce results"
+        },
+        {
+         "option_id": "D",
+         "text": "Only store data"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture defines a computer as an electronic device operating under the control of instructions stored in its own memory that can accept data, process the data according to specified rules, produce results, and store the results for future use.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Computer System Components and Data vs Information",
+        "page": 4,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q002",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "Which CPU component performs arithmetic operations and comparisons?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Control Unit"
+        },
+        {
+         "option_id": "B",
+         "text": "ALU"
+        },
+        {
+         "option_id": "C",
+         "text": "System bus"
+        },
+        {
+         "option_id": "D",
+         "text": "Cache"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture diagram shows the Arithmetic-Logic Unit (ALU) performs arithmetic operations and comparisons.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Computer System Components and Data vs Information",
+        "page": 4,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q003",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "Which component interprets instructions and directs processing?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "ALU"
+        },
+        {
+         "option_id": "B",
+         "text": "Control Unit"
+        },
+        {
+         "option_id": "C",
+         "text": "Primary storage"
+        },
+        {
+         "option_id": "D",
+         "text": "Modem"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that the Control Unit interprets instructions and directs processing.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Computer System Components and Data vs Information",
+        "page": 4,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q004",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "Which is an input device?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Printer"
+        },
+        {
+         "option_id": "B",
+         "text": "Monitor"
+        },
+        {
+         "option_id": "C",
+         "text": "Optical scanner"
+        },
+        {
+         "option_id": "D",
+         "text": "Speaker"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "The lecture lists optical scanner as an input device. Printers, monitors, and speakers are output devices.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Computer System Components and Data vs Information",
+        "page": 5,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q005",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "A collection of unprocessed items such as text, numbers, images, audio, and video is called:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Information"
+        },
+        {
+         "option_id": "B",
+         "text": "Data"
+        },
+        {
+         "option_id": "C",
+         "text": "Program"
+        },
+        {
+         "option_id": "D",
+         "text": "Instruction"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture defines data as a collection of unprocessed items, which can include text, numbers, images, audio, and video.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Computer System Components and Data vs Information",
+        "page": 6,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q006",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "'Given the same input and processes, a computer will produce the same results' describes:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Speed"
+        },
+        {
+         "option_id": "B",
+         "text": "Reliability"
+        },
+        {
+         "option_id": "C",
+         "text": "Consistency"
+        },
+        {
+         "option_id": "D",
+         "text": "Accuracy"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "The lecture lists consistency as an advantage: given the same input and processes, a computer will produce the same results.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Computer System Components and Data vs Information",
+        "page": 9,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q007",
+       "type": "true_false",
+       "difficulty": "easy",
+       "question_text": "Information conveys meaning and is useful to people.",
+       "correct_answer": true,
+       "explanation": "The lecture states that information conveys meaning and is useful to people, distinguishing it from unprocessed data.",
+       "correction": null,
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Computer System Components and Data vs Information",
+        "page": 6,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q008",
+       "type": "true_false",
+       "difficulty": "easy",
+       "question_text": "A printer is an input device.",
+       "correct_answer": false,
+       "explanation": "The lecture classifies printers as output devices, not input devices.",
+       "correction": "A printer is an output device.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Computer System Components and Data vs Information",
+        "page": 5,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q009",
+       "type": "essay",
+       "difficulty": "medium",
+       "question_text": "Explain the difference between data and information, and describe how computers process data into information.",
+       "max_score": 10,
+       "model_answer": "Data is a collection of unprocessed items, which can include text, numbers, images, audio, and video. Information conveys meaning and is useful to people. Computers process data into information by performing operations such as computing totals, organizing data, and calculating results. For example, in a cash register, the computer processes data items (item prices, quantities) to compute each item's total price, sum all item total prices to determine the order total, and calculate change due. The result is information in the form of a receipt that is useful to the customer and cashier.",
+       "grading_rubric": [
+        {
+         "criterion": "Definition of data",
+         "description": "Defines data as unprocessed items such as text, numbers, images, audio, and video.",
+         "points": 3
+        },
+        {
+         "criterion": "Definition of information",
+         "description": "Defines information as processed data that conveys meaning and is useful.",
+         "points": 3
+        },
+        {
+         "criterion": "Processing explanation",
+         "description": "Explains how computers process data into information with an example.",
+         "points": 4
+        }
+       ],
+       "grading_notes": "Accept any valid example of data processing from the lecture or a reasonable application.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Computer System Components and Data vs Information",
+        "page": 6,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "topic_name": "Categories of Users and Types of Computers",
+     "questions": [
+      {
+       "question_id": "L01-Q010",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "Engineers, scientists, architects, desktop publishers, and graphic artists are examples of:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Home users"
+        },
+        {
+         "option_id": "B",
+         "text": "Power users"
+        },
+        {
+         "option_id": "C",
+         "text": "Mobile users"
+        },
+        {
+         "option_id": "D",
+         "text": "Enterprise users"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture lists engineers, scientists, architects, desktop publishers, and graphic artists as examples of power users.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Categories of Users and Types of Computers",
+        "page": 15,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q011",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "A server is a computer that:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Only plays multimedia"
+        },
+        {
+         "option_id": "B",
+         "text": "Controls access to hardware/software/resources on a network and provides centralized storage"
+        },
+        {
+         "option_id": "C",
+         "text": "Is always a smartphone"
+        },
+        {
+         "option_id": "D",
+         "text": "Is only used for games"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture defines a server as a computer that controls access to the hardware, software, and other resources on a network and provides a centralized storage area for programs, data, and information.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Categories of Users and Types of Computers",
+        "page": 19,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q012",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "A mainframe is:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "A small handheld computer"
+        },
+        {
+         "option_id": "B",
+         "text": "A large, expensive, powerful computer that can handle hundreds/thousands of connected users"
+        },
+        {
+         "option_id": "C",
+         "text": "The slowest computer"
+        },
+        {
+         "option_id": "D",
+         "text": "Only an input device"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture defines a mainframe as a large, expensive, powerful computer that can handle hundreds or thousands of connected users simultaneously.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Categories of Users and Types of Computers",
+        "page": 20,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q013",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "A supercomputer is:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "The fastest, most powerful, most expensive computer, used for complex mathematical calculations"
+        },
+        {
+         "option_id": "B",
+         "text": "A small office computer"
+        },
+        {
+         "option_id": "C",
+         "text": "A type of printer"
+        },
+        {
+         "option_id": "D",
+         "text": "A storage media"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture defines a supercomputer as the fastest, most powerful computer—and the most expensive—used for applications requiring complex, sophisticated mathematical calculations.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Categories of Users and Types of Computers",
+        "page": 21,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q014",
+       "type": "true_false",
+       "difficulty": "easy",
+       "question_text": "A computer can be embedded in other systems such as airplanes, space shuttles, and cars.",
+       "correct_answer": true,
+       "explanation": "The lecture lists airplanes, space shuttles, cars, robotics, and other systems as examples of computers embedded in other systems.",
+       "correction": null,
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Categories of Users and Types of Computers",
+        "page": 24,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "topic_name": "Computer Memory and Storage",
+     "questions": [
+      {
+       "question_id": "L01-Q015",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "Which memory is read-only?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "RAM"
+        },
+        {
+         "option_id": "B",
+         "text": "ROM"
+        },
+        {
+         "option_id": "C",
+         "text": "Cache"
+        },
+        {
+         "option_id": "D",
+         "text": "Register"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture lists Read Only Memory (ROM) as a type of computer memory, distinguishing it from RAM.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Computer Memory and Storage",
+        "page": 27,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q016",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "A byte consists of:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "2 bits"
+        },
+        {
+         "option_id": "B",
+         "text": "4 bits"
+        },
+        {
+         "option_id": "C",
+         "text": "8 bits"
+        },
+        {
+         "option_id": "D",
+         "text": "16 bits"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "The lecture defines a byte as 8 bits.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Computer Memory and Storage",
+        "page": 28,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q017",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "A bit is:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "0 or 1"
+        },
+        {
+         "option_id": "B",
+         "text": "8 bits"
+        },
+        {
+         "option_id": "C",
+         "text": "16 bits"
+        },
+        {
+         "option_id": "D",
+         "text": "A word"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture defines a bit as a digit that is 0 or 1, used in binary systems.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Computer Memory and Storage",
+        "page": 28,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q018",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "A DVD drive accepts a DVD. In this example, the DVD is the:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Storage device"
+        },
+        {
+         "option_id": "B",
+         "text": "Storage media"
+        },
+        {
+         "option_id": "C",
+         "text": "Input device"
+        },
+        {
+         "option_id": "D",
+         "text": "Output device"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that a DVD drive (storage device) accepts a DVD (storage media).",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Computer Memory and Storage",
+        "page": 25,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q019",
+       "type": "true_false",
+       "difficulty": "easy",
+       "question_text": "Primary storage (memory) stores data and program instructions during processing.",
+       "correct_answer": true,
+       "explanation": "The lecture diagram shows primary storage (memory) stores data and program instructions during processing.",
+       "correction": null,
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Computer Memory and Storage",
+        "page": 4,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "topic_name": "Number Systems and Conversions",
+     "questions": [
+      {
+       "question_id": "L01-Q020",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "The value of radix in the binary number system is:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "2"
+        },
+        {
+         "option_id": "B",
+         "text": "8"
+        },
+        {
+         "option_id": "C",
+         "text": "10"
+        },
+        {
+         "option_id": "D",
+         "text": "1"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture states that binary has a radix or base of 2, with digits 0 and 1.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Number Systems and Conversions",
+        "page": 33,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q021",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "What could be the maximum value of a single digit in an octal number system?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "8"
+        },
+        {
+         "option_id": "B",
+         "text": "7"
+        },
+        {
+         "option_id": "C",
+         "text": "6"
+        },
+        {
+         "option_id": "D",
+         "text": "5"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that octal uses digits 0, 1, 2, 3, 4, 5, 6, 7, so the maximum single digit is 7.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Number Systems and Conversions",
+        "page": 33,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q022",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "What does the symbol D represent in a hexadecimal number system?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "8"
+        },
+        {
+         "option_id": "B",
+         "text": "16"
+        },
+        {
+         "option_id": "C",
+         "text": "13"
+        },
+        {
+         "option_id": "D",
+         "text": "14"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "The lecture states that in hexadecimal, A=10, B=11, C=12, D=13, E=14, F=15.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Number Systems and Conversions",
+        "page": 33,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q023",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "The binary equivalent of the decimal number 10 is:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "0010"
+        },
+        {
+         "option_id": "B",
+         "text": "10"
+        },
+        {
+         "option_id": "C",
+         "text": "1010"
+        },
+        {
+         "option_id": "D",
+         "text": "010"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "The lecture conversion table shows decimal 10 = binary 1010.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Number Systems and Conversions",
+        "page": 34,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q024",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "The binary number 1110 in hexadecimal format is:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "6"
+        },
+        {
+         "option_id": "B",
+         "text": "E"
+        },
+        {
+         "option_id": "C",
+         "text": "14"
+        },
+        {
+         "option_id": "D",
+         "text": "15"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture conversion table shows decimal 14 = binary 1110 = hexadecimal E.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Number Systems and Conversions",
+        "page": 34,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q025",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "(41)₁₀ = (?)₂",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "101001"
+        },
+        {
+         "option_id": "B",
+         "text": "100101"
+        },
+        {
+         "option_id": "C",
+         "text": "110001"
+        },
+        {
+         "option_id": "D",
+         "text": "101101"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture shows the conversion of (41)₁₀ to binary as (101001)₂ using repeated division by 2.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Number Systems and Conversions",
+        "page": 43,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q026",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "(0.6875)₁₀ = (?)₂",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "0.1011"
+        },
+        {
+         "option_id": "B",
+         "text": "0.1101"
+        },
+        {
+         "option_id": "C",
+         "text": "0.1110"
+        },
+        {
+         "option_id": "D",
+         "text": "0.1001"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture shows the conversion of (0.6875)₁₀ to binary as (0.1011)₂ using repeated multiplication by 2.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Number Systems and Conversions",
+        "page": 42,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q027",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "(153)₁₀ = (?)₈",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "231"
+        },
+        {
+         "option_id": "B",
+         "text": "213"
+        },
+        {
+         "option_id": "C",
+         "text": "132"
+        },
+        {
+         "option_id": "D",
+         "text": "321"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture shows the conversion of (153)₁₀ to octal as (231)₈ using repeated division by 8.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Number Systems and Conversions",
+        "page": 44,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q028",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "To convert binary to octal, group binary digits into groups of:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "2"
+        },
+        {
+         "option_id": "B",
+         "text": "3"
+        },
+        {
+         "option_id": "C",
+         "text": "4"
+        },
+        {
+         "option_id": "D",
+         "text": "8"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that to convert binary to octal, group binary digits into groups of three.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Number Systems and Conversions",
+        "page": 46,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q029",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "To convert binary to hexadecimal, group binary digits into groups of:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "2"
+        },
+        {
+         "option_id": "B",
+         "text": "3"
+        },
+        {
+         "option_id": "C",
+         "text": "4"
+        },
+        {
+         "option_id": "D",
+         "text": "8"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "The lecture states that to convert binary to hexadecimal, group binary digits into groups of four.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Number Systems and Conversions",
+        "page": 46,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q030",
+       "type": "true_false",
+       "difficulty": "easy",
+       "question_text": "In a number system, each position of a digit represents a specific power of the base.",
+       "correct_answer": true,
+       "explanation": "The lecture states that each position of a digit represents a specific power of the base.",
+       "correction": null,
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Number Systems and Conversions",
+        "page": 35,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q031",
+       "type": "true_false",
+       "difficulty": "medium",
+       "question_text": "ABC is a valid hexadecimal number.",
+       "correct_answer": true,
+       "explanation": "Hexadecimal uses digits 0-9 and letters A-F, so ABC is valid.",
+       "correction": null,
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Number Systems and Conversions",
+        "page": 33,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q032",
+       "type": "true_false",
+       "difficulty": "medium",
+       "question_text": "ABG is a valid hexadecimal number.",
+       "correct_answer": false,
+       "explanation": "Hexadecimal uses digits 0-9 and letters A-F. The letter G is not valid in hexadecimal.",
+       "correction": "ABG is not a valid hexadecimal number because G is not a valid hexadecimal digit (valid letters are A-F).",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Number Systems and Conversions",
+        "page": 33,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q033",
+       "type": "essay",
+       "difficulty": "hard",
+       "question_text": "Explain the process of converting a decimal integer to binary, and convert (41)₁₀ to binary showing each step.",
+       "max_score": 10,
+       "model_answer": "To convert a decimal integer to binary, perform a sequence of divisions by 2 and record the remainders. For (41)₁₀: 41 ÷ 2 = 20 remainder 1; 20 ÷ 2 = 10 remainder 0; 10 ÷ 2 = 5 remainder 0; 5 ÷ 2 = 2 remainder 1; 2 ÷ 2 = 1 remainder 0; 1 ÷ 2 = 0 remainder 1. Reading the remainders from bottom to top gives (101001)₂.",
+       "grading_rubric": [
+        {
+         "criterion": "Method explanation",
+         "description": "Explains division by 2 and recording remainders.",
+         "points": 3
+        },
+        {
+         "criterion": "Step-by-step division",
+         "description": "Shows each division step with quotient and remainder.",
+         "points": 4
+        },
+        {
+         "criterion": "Correct final answer",
+         "description": "States (41)₁₀ = (101001)₂.",
+         "points": 3
+        }
+       ],
+       "grading_notes": "Accept any correct demonstration of the division method.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Number Systems and Conversions",
+        "page": 43,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "topic_name": "Binary Operations and Boolean Algebra",
+     "questions": [
+      {
+       "question_id": "L01-Q034",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "In binary addition, 1 + 1 gives:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Sum 0, carry 0"
+        },
+        {
+         "option_id": "B",
+         "text": "Sum 1, carry 0"
+        },
+        {
+         "option_id": "C",
+         "text": "Sum 0, carry 1"
+        },
+        {
+         "option_id": "D",
+         "text": "Sum 1, carry 1"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "The lecture states that 1 + 1 = 10, which is a sum of 0 with a carry of 1.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Binary Operations and Boolean Algebra",
+        "page": 47,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q035",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "(101)₂ + (1010)₂ = (?)₂",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "1111"
+        },
+        {
+         "option_id": "B",
+         "text": "1101"
+        },
+        {
+         "option_id": "C",
+         "text": "1010"
+        },
+        {
+         "option_id": "D",
+         "text": "1001"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture shows (101)₂ (5 in decimal) + (1010)₂ (10 in decimal) = (1111)₂ (15 in decimal).",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Binary Operations and Boolean Algebra",
+        "page": 49,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q036",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "(110)₂ + (111)₂ = (?)₂",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "1100"
+        },
+        {
+         "option_id": "B",
+         "text": "1101"
+        },
+        {
+         "option_id": "C",
+         "text": "1110"
+        },
+        {
+         "option_id": "D",
+         "text": "1111"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture shows (110)₂ (6 in decimal) + (111)₂ (7 in decimal) = (1101)₂ (13 in decimal).",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Binary Operations and Boolean Algebra",
+        "page": 49,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q037",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "The AND operator performs logical multiplication and is denoted by:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Dot (·)"
+        },
+        {
+         "option_id": "B",
+         "text": "Plus (+)"
+        },
+        {
+         "option_id": "C",
+         "text": "Bar (-)"
+        },
+        {
+         "option_id": "D",
+         "text": "⊕"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The question bank states that the AND operator performs logical multiplication and is denoted by a dot (·).",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Binary Operations and Boolean Algebra",
+        "page": 12,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q038",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "The OR operator performs logical addition and is denoted by:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Dot (·)"
+        },
+        {
+         "option_id": "B",
+         "text": "Plus (+)"
+        },
+        {
+         "option_id": "C",
+         "text": "Bar (-)"
+        },
+        {
+         "option_id": "D",
+         "text": "⊕"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The question bank states that the OR operator performs logical addition and is denoted by a plus sign (+).",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Binary Operations and Boolean Algebra",
+        "page": 12,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q039",
+       "type": "true_false",
+       "difficulty": "easy",
+       "question_text": "The NOT operator operates on a single variable and performs logical negation.",
+       "correct_answer": true,
+       "explanation": "The question bank states that the NOT operator operates on a single variable and performs logical negation.",
+       "correction": null,
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Binary Operations and Boolean Algebra",
+        "page": 12,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q040",
+       "type": "true_false",
+       "difficulty": "medium",
+       "question_text": "An AND gate gives a high output (1) when at least one input is high.",
+       "correct_answer": false,
+       "explanation": "An AND gate gives a high output only when all inputs are high. An OR gate gives a high output when at least one input is high.",
+       "correction": "An AND gate gives a high output only when all inputs are high.",
+       "source": {
+        "lecture": "Introduction to Computers and Number Systems",
+        "topic": "Binary Operations and Boolean Algebra",
+        "page": 12,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture_number": 2,
+   "lecture_title": "Added practice",
+   "topics": [
+    {
+     "topic_name": "Added practice",
+     "questions": [
+      {
+       "question_id": "principles-001",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "The value of radix in binary number system is _____________",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "2"
+        },
+        {
+         "option_id": "B",
+         "text": "8"
+        },
+        {
+         "option_id": "C",
+         "text": "10"
+        },
+        {
+         "option_id": "D",
+         "text": "1"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "الأساس (radix) في النظام الثنائي = 2 ، لأن الرموز المسموحة 0 و1 بس.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-004",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "In a number system, each position of a digit represents a specific power of the base.",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "True"
+        },
+        {
+         "option_id": "B",
+         "text": "False"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "ده تعريف النظام الموضعي: كل خانة ليها وزن = أساس النظام مرفوع لرقم الخانة.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-005",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Convert (22)8 into its corresponding decimal number.",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "28"
+        },
+        {
+         "option_id": "B",
+         "text": "18"
+        },
+        {
+         "option_id": "C",
+         "text": "81"
+        },
+        {
+         "option_id": "D",
+         "text": "82"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "(22)₈ = 2×8 + 2 = 18 .",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-007",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "ABC is a valid hexadecimal number.",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "True"
+        },
+        {
+         "option_id": "B",
+         "text": "False"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "ABC كله من رموز الست عشري المسموحة (A وB وC).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-008",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "ABG is a valid hexadecimal number.",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "True"
+        },
+        {
+         "option_id": "B",
+         "text": "False"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الحرف G مش من رموز الست عشري (الرموز لحد F بس).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-010",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "The hexadecimal equivalent of the binary number (0010010100)2 is :",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "(094)16"
+        },
+        {
+         "option_id": "B",
+         "text": "(0A4)16"
+        },
+        {
+         "option_id": "C",
+         "text": "224"
+        },
+        {
+         "option_id": "D",
+         "text": "0114"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "نجمّع رباعيات: 0010 0101 00 ← نكمّل: 0000 1001 0100 = 0 9 4 = 094₁₆ .",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-011",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "The 2’s complement of 15 is ____________",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "0000"
+        },
+        {
+         "option_id": "B",
+         "text": "0001"
+        },
+        {
+         "option_id": "C",
+         "text": "0010"
+        },
+        {
+         "option_id": "D",
+         "text": "0100"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "15 = 1111₂ في ٤ بتات ← المكمّل الأول 0000 ← نضيف 1 = 0001 .",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-012",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "The decimal equivalent of (0.101)2 will be ____________",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "0.5"
+        },
+        {
+         "option_id": "B",
+         "text": "0.625"
+        },
+        {
+         "option_id": "C",
+         "text": "0.25"
+        },
+        {
+         "option_id": "D",
+         "text": "0.875"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "0.101₂ = 1×½ + 0×¼ + 1×⅛ = 0.5 + 0.125 = 0.625 .",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-013",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "The LSB and MSB of 1243247 are ____ and ____",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "1, 7"
+        },
+        {
+         "option_id": "B",
+         "text": "4, 7"
+        },
+        {
+         "option_id": "C",
+         "text": "7, 1"
+        },
+        {
+         "option_id": "D",
+         "text": "4, 1"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "LSB هو الرقم الوحدات (أقصى اليمين ) = 7 ، وMSB هو أقصى اليسار = 1 .",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-014",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "The 2’s complement of 5 is ______________",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "1011"
+        },
+        {
+         "option_id": "B",
+         "text": "0101"
+        },
+        {
+         "option_id": "C",
+         "text": "1010"
+        },
+        {
+         "option_id": "D",
+         "text": "0011"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "5 = 0101 ← المكمّل الأول 1010 ← +1 = 1011 .",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-015",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What is the 1’s complement of 11010?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "11010"
+        },
+        {
+         "option_id": "B",
+         "text": "11011"
+        },
+        {
+         "option_id": "C",
+         "text": "00110"
+        },
+        {
+         "option_id": "D",
+         "text": "00101"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "المكمّل الأول بيقلب كل بت: 11010 ← 00101.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-016",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "2’s complement is obtained by adding 1 to 1’s complement of a number.",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "True"
+        },
+        {
+         "option_id": "B",
+         "text": "False"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "ده تعريف المكمّل الثاني: مكمّل أول + 1 .",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-017",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Perform binary addition of 1101 + 0010 is ________",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "1110"
+        },
+        {
+         "option_id": "B",
+         "text": "1111"
+        },
+        {
+         "option_id": "C",
+         "text": "0111"
+        },
+        {
+         "option_id": "D",
+         "text": "1,1101"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "1101 + 0010 = 1111 (13 + 2 = 15) .",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-018",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "The addition 1+1 gives 0 as a result.",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "True"
+        },
+        {
+         "option_id": "B",
+         "text": "False"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "1+1 = 0 مع حمل 1، فالنتيجة في خانة الجمع 0.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-019",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "The result of 0*1 in binary is ____________",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "0"
+        },
+        {
+         "option_id": "B",
+         "text": "1"
+        },
+        {
+         "option_id": "C",
+         "text": "invalid"
+        },
+        {
+         "option_id": "D",
+         "text": "10"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "أي حاجة × 0 = 0 في الثنائي زي العشري.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-020",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "The result obtained on binary multiplication of 1010 * 1100 is _____________",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "0001111"
+        },
+        {
+         "option_id": "B",
+         "text": "0011111"
+        },
+        {
+         "option_id": "C",
+         "text": "1111100"
+        },
+        {
+         "option_id": "D",
+         "text": "1111000"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "1010₂ = 10 و1100₂ = 12، والضرب 10 × 12 = 120، و120₁₀ = 1111000₂ (64+32+16+8 = 120). الخيار الصح هو 1111000. (السؤال ده كان ملزوق فيه بنك أسئلة كامل من الـPDF؛ اتصلّح لخياراته الأربعة الأصلية.)",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-021",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "(1011)₂ = (?)₁₀",
+       "model_answer": "11 — 8 + 2 + 1 = 11 .",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-022",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "(01101110)₂ = (?)₁₀",
+       "model_answer": "110 — 64 + 32 + 8 + 4 + 2 = 110 (البتات: 0 1 1 0 1 1 1 0).",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-023",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "(11010.11)₂ = (?)₁₀",
+       "model_answer": "26.75 — الجزء الصحيح (11010): 16 + 8 + 2 = 26 الكسر (0.11): ½ + ¼ = 0.75 26.75₁₀",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-024",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "2⁻² equals",
+       "model_answer": "0.25 — 2⁻² = 1/2² = ¼ = 0.25 .",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-025",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "1965 expanded as",
+       "model_answer": "A — 1×10³ + 9×10² + 6×10¹ + 5×10⁰ — كل رقم مضروب في وزن خانته.",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-026",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "In 567.24 the digit 4 has place value",
+       "model_answer": "10⁻² — 4 في خانة أجزاء المية = 10⁻² .",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-027",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "(41)₁₀ = (?)₂",
+       "model_answer": "101001 — قسمة متكررة على 2 (r = الباقي): 41 ÷ 2 = 20 r1 · 20 ÷ 2 = 10 r0 · 10 ÷ 2 = 5 r0 5 ÷ 2 = 2 r1 · 2 ÷ 2 = 1 r0 · 1 ÷ 2 = 0 r1 نقرأ البواقي من تحت لفوق: 101001 التأكيد بالرجوع: 32 + 8 + 1 = 41 ✔",
+       "explanation": "اقسم على الأساس بالتبادل حتى الصفر واقرأ البواقي بالعكس.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-028",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "(0.6875)₁₀ = (?)₂",
+       "model_answer": "0.1011 — ضرب متكرر في 2، والجزء الصحيح هو البت: 0.6875 × 2 = 1.375 → 1 0.375 × 2 = 0.75 → 0 0.75 × 2 = 1.5 → 1 0.5 × 2 = 1.0 → 1 نقرأ البتات من فوق لتحت: 0.1011 التأكيد بالرجوع: 0.5 + 0.125 + 0.0625 = 0.6875 ✔",
+       "explanation": "القسمة المتكررة على الأساس وجمع البواقي من الآخر للاول.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-029",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "(153)₁₀ = (?)₈",
+       "model_answer": "231 — قسمة متكررة على 8 (r = الباقي): 153 ÷ 8 = 19 r1 · 19 ÷ 8 = 2 r3 · 2 ÷ 8 = 0 r2 من تحت لفوق: 231 التأكيد بالرجوع: 2×64 + 3×8 + 1 = 128 + 24 + 1 = 153 ✔",
+       "explanation": "اقسم على الأساس بالتبادل حتى الصفر واقرأ البواقي بالعكس.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-030",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "(011110101001.1100110101)₂ = (?)₈",
+       "model_answer": "3651.6324 — ثلاثات من اليمين للجزء الصحيح، وثلاثات من الشمال للكسر: 011 110 101 001 → 3 6 5 1 110 011 010 100 → 6 3 2 4 3651.6324₈",
+       "explanation": "القسمة المتكررة على الأساس وجمع البواقي من الآخر للاول.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-031",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "same number = (?)₁₆",
+       "model_answer": "7A9.CD4 — رباعيات من اليمين للجزء الصحيح، ورباعيات من الشمال للكسر: 0111 1010 1001 → 7 A 9 1100 1101 0100 → C D 4 7A9.CD4₁₆",
+       "explanation": "القسمة المتكررة على الأساس وجمع البواقي من الآخر للاول.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-032",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "binary → octal groups of",
+       "model_answer": "3 — كل ٣ بتات = رقم ثماني واحد (2³ = 8) .",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-033",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "binary → hex groups of",
+       "model_answer": "4 — كل ٤ بتات = رقم ست عشري واحد (2⁴ = 16) .",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-034",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "0 + 1 in binary gives",
+       "model_answer": "Sum 1, carry 0 — 0+1 = 1 من غير حمل.",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-035",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "1 + 1 in binary gives",
+       "model_answer": "Sum 0, carry 1 — 1+1 = 10₂ يعني خانة 0 وحمل 1.",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-036",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "(101)₂ + (1010)₂",
+       "model_answer": "1111 — 5 + 10 = 15 = 1111₂ .",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-037",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "(110)₂ + (111)₂",
+       "model_answer": "1101 — 6 + 7 = 13 = 1101₂ .",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-038",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "13 − 6 in binary",
+       "model_answer": "0111 — 13 = 1101 و 6 = 0110 ← الطرح = 0111 = 7 ✔.",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-039",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "1's complement of 101100",
+       "model_answer": "010011 — نقلب كل بت: 0↔1.",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-040",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "2's complement of 101100",
+       "model_answer": "010100 — المكمّل الأول 010011 + 1 = 010100 .",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-041",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Negative number in sign representation",
+       "model_answer": "1 in the MSB — بت الإشارة في أقصى اليسار: 0 موجب و1 سالب.",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-042",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Boolean algebra is an algebra of",
+       "model_answer": "Two values — قيمتين: صح/خطأ أو 1/0 .",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-043",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "NOT a fundamental logical operator",
+       "model_answer": "ADD — العمليات المنطقية الأساسية: AND وOR وNOT (والـ XOR مشتقة).",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-044",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "AND is denoted by",
+       "model_answer": "Dot (·) — AND = ضرب منطقي برمز النقطة.",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-045",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "OR is denoted by",
+       "model_answer": "Plus (+) — OR = جمع منطقي برمز الزائد.",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-046",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "The NOT operator",
+       "model_answer": "B — بيشتغل على متغير واحد وبيعمل نفي منطقي.",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-047",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "XOR: same values give",
+       "model_answer": "0 — XOR بيدي 1 لو المدخلين مختلفين، و0 لو متساويين.",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-048",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "AND gate high when",
+       "model_answer": "All inputs are high — بوابة AND لازم كل المدخلات 1.",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-049",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "OR gate high when",
+       "model_answer": "One or more inputs are high — بوابة OR تكفيها مدخل واحد 1.",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-050",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "NAND = complement of",
+       "model_answer": "AND gate — NAND = NOT(AND).",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "principles-051",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "NOR = complement of",
+       "model_answer": "OR gate — NOR = NOT(OR).",
+       "explanation": "اجمع أوزان المواضع للبتات أو الأرقام اللي قيمتها 1.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "slug": "introduction-to-technology"
+}

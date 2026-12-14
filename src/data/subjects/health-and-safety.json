@@ -1,0 +1,4030 @@
+{
+ "key": "Health and Safety",
+ "name": "Health and Safety",
+ "nameAr": "السلامة والصحة المهنية",
+ "when": "2026-12-15T09:00:00+02:00",
+ "room": "A305",
+ "past": false,
+ "primaryLang": "ar",
+ "langs": {
+  "en": 41,
+  "ar": 68
+ },
+ "lectures": [
+  {
+   "lecture_number": 1,
+   "lecture_title": "Introduction to Workplace Health and Safety",
+   "topics": [
+    {
+     "topic_name": "Definitions and Importance of Workplace Health and Safety",
+     "questions": [
+      {
+       "question_id": "L01-Q001",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "Workplace Health and Safety (WHS) is primarily about:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Increasing company profits"
+        },
+        {
+         "option_id": "B",
+         "text": "Preventing injuries, illnesses, and accidents"
+        },
+        {
+         "option_id": "C",
+         "text": "Improving customer satisfaction"
+        },
+        {
+         "option_id": "D",
+         "text": "Reducing working hours"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that workplace health and safety is designed to protect workers and at its core is about preventing injury, illness, and accidents.",
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Definitions and Importance of Workplace Health and Safety",
+        "page": 4,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q002",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "The 2013 Rana Plaza factory collapse in Bangladesh highlighted:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Overproduction issues"
+        },
+        {
+         "option_id": "B",
+         "text": "Neglect of workplace safety standards"
+        },
+        {
+         "option_id": "C",
+         "text": "Global trade competition"
+        },
+        {
+         "option_id": "D",
+         "text": "Lack of worker training"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture uses Rana Plaza as an example of poor safety standards that killed over 1,100 workers.",
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Definitions and Importance of Workplace Health and Safety",
+        "page": 5,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q003",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "According to the ILO, how many people die annually from work-related accidents and diseases?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "About 100,000"
+        },
+        {
+         "option_id": "B",
+         "text": "About 1 million"
+        },
+        {
+         "option_id": "C",
+         "text": "About 2.78 million"
+        },
+        {
+         "option_id": "D",
+         "text": "About 10 million"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "The lecture states that the International Labour Organization reports more than 2.78 million deaths each year due to work-related accidents and diseases.",
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Definitions and Importance of Workplace Health and Safety",
+        "page": 6,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q004",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "OSHA is an agency in:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "United Kingdom"
+        },
+        {
+         "option_id": "B",
+         "text": "United States"
+        },
+        {
+         "option_id": "C",
+         "text": "Egypt"
+        },
+        {
+         "option_id": "D",
+         "text": "European Union"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture identifies OSHA as the Occupational Safety and Health Administration in the USA.",
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Definitions and Importance of Workplace Health and Safety",
+        "page": 7,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q005",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "ISO 45001:2018 is an international standard specifying requirements for:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "An Occupational Health and Safety Management System"
+        },
+        {
+         "option_id": "B",
+         "text": "Electrical installation design"
+        },
+        {
+         "option_id": "C",
+         "text": "Fire extinguisher maintenance"
+        },
+        {
+         "option_id": "D",
+         "text": "PPE color coding"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture defines ISO 45001:2018 as an international standard for an Occupational Health and Safety Management System.",
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Definitions and Importance of Workplace Health and Safety",
+        "page": 9,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "topic_name": "Hazards, Risks, Incidents, and Accidents",
+     "questions": [
+      {
+       "question_id": "L01-Q006",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "A hazard is best defined as:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "A source or situation with the potential to cause harm"
+        },
+        {
+         "option_id": "B",
+         "text": "The cost of an accident"
+        },
+        {
+         "option_id": "C",
+         "text": "A safety inspection report"
+        },
+        {
+         "option_id": "D",
+         "text": "A workplace rule"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture defines a hazard as something with the potential to cause injury, ill health, damage, or loss.",
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Hazards, Risks, Incidents, and Accidents",
+        "page": 13,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q007",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "In occupational safety, risk refers to:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "The number of employees in a workplace"
+        },
+        {
+         "option_id": "B",
+         "text": "The combination of the likelihood of harm and its severity"
+        },
+        {
+         "option_id": "C",
+         "text": "The cost of safety equipment"
+        },
+        {
+         "option_id": "D",
+         "text": "The number of safety signs"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "Risk is the possibility that a hazard will cause harm, considering how serious that harm could be.",
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Hazards, Risks, Incidents, and Accidents",
+        "page": 17,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q008",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "A student trips over a computer cable but does not fall or become injured. This is best classified as:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "An accident"
+        },
+        {
+         "option_id": "B",
+         "text": "An incident or near miss"
+        },
+        {
+         "option_id": "C",
+         "text": "A chronic illness"
+        },
+        {
+         "option_id": "D",
+         "text": "Hazard elimination"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "An incident does not necessarily result in injury; this example is a near miss because it had the potential to cause injury.",
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Hazards, Risks, Incidents, and Accidents",
+        "page": 18,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q009",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "An accident is generally defined as:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "A planned workplace activity"
+        },
+        {
+         "option_id": "B",
+         "text": "An unplanned event that results in injury, damage, or loss"
+        },
+        {
+         "option_id": "C",
+         "text": "A routine safety inspection"
+        },
+        {
+         "option_id": "D",
+         "text": "A training session"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture defines an accident as an unplanned event arising out of or during work that results in injury, illness, or other harmful consequences.",
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Hazards, Risks, Incidents, and Accidents",
+        "page": 19,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q014",
+       "type": "true_false",
+       "difficulty": "medium",
+       "question_text": "An incident always results in injury.",
+       "correct_answer": false,
+       "explanation": "The lecture states that an incident does not necessarily result in injury; a near miss is an incident with potential to cause harm.",
+       "correction": "An incident does not always result in injury; it may be a near miss.",
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Hazards, Risks, Incidents, and Accidents",
+        "page": 18,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q018",
+       "type": "essay",
+       "difficulty": "hard",
+       "question_text": "Explain the relationship among hazard, risk, incident including near miss, and accident as presented in the lecture. Use an example to illustrate the sequence.",
+       "max_score": 10,
+       "model_answer": "A hazard is a source or situation with the potential to cause harm. Risk is the possibility that a hazard will cause harm, together with the seriousness of that harm. An incident is an undesired or unsafe event related to work that may cause or has the potential to cause injury, illness, damage, or loss; an incident does not necessarily result in injury and may be a near miss. An accident is an unplanned event arising out of or during work that results in injury, illness, or other harmful consequences. The lecture summarizes the relationship as Hazard → Risk → Incident → Accident. For example, a cable across a walkway is a hazard; the risk is that a student may trip and fall; if the student trips but is not injured, this is an incident or near miss; if the student falls and is injured, it is an accident. Reporting near misses allows the hazard to be corrected before injury occurs.",
+       "grading_rubric": [
+        {
+         "criterion": "Hazard definition",
+         "description": "Defines hazard as a source or situation with potential to cause harm.",
+         "points": 2
+        },
+        {
+         "criterion": "Risk definition",
+         "description": "Defines risk as likelihood of harm and its severity.",
+         "points": 2
+        },
+        {
+         "criterion": "Incident and near miss",
+         "description": "Explains that an incident may or may not cause injury and that a near miss is an incident with potential harm.",
+         "points": 2
+        },
+        {
+         "criterion": "Accident definition",
+         "description": "Defines accident as an unplanned event resulting in injury, illness, or harmful consequences.",
+         "points": 2
+        },
+        {
+         "criterion": "Relationship and example",
+         "description": "States the sequence Hazard → Risk → Incident → Accident and applies it to a valid example.",
+         "points": 2
+        }
+       ],
+       "grading_notes": "Award full credit for a correct sequence and a relevant example even if the example differs from the cable example, provided it is supported by the lecture concepts.",
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Hazards, Risks, Incidents, and Accidents",
+        "page": 20,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "topic_name": "Common Hazards and Computer Laboratory Examples",
+     "questions": [
+      {
+       "question_id": "L01-Q010",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "A damaged electrical cable in a computer laboratory is an example of which hazard type?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Electrical hazard"
+        },
+        {
+         "option_id": "B",
+         "text": "Ergonomic hazard"
+        },
+        {
+         "option_id": "C",
+         "text": "Psychological hazard"
+        },
+        {
+         "option_id": "D",
+         "text": "Noise hazard"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture lists damaged power cable as an example of an electrical hazard.",
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Common Hazards and Computer Laboratory Examples",
+        "page": 14,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "topic_name": "Roles, Responsibilities, and Safety Culture",
+     "questions": [
+      {
+       "question_id": "L01-Q011",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "A safety culture means:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "A collection of computer software"
+        },
+        {
+         "option_id": "B",
+         "text": "Shared attitudes, values, behaviors, and practices concerning safety"
+        },
+        {
+         "option_id": "C",
+         "text": "A type of emergency alarm"
+        },
+        {
+         "option_id": "D",
+         "text": "A method of calculating salary"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture explains safety culture as integrating safety into decisions, leadership example, speaking up about risks, and continuous training and awareness.",
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Roles, Responsibilities, and Safety Culture",
+        "page": 28,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q015",
+       "type": "true_false",
+       "difficulty": "easy",
+       "question_text": "Employees are expected to report unsafe conditions.",
+       "correct_answer": true,
+       "explanation": "The lecture lists reporting unsafe conditions as an employee responsibility.",
+       "correction": null,
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Roles, Responsibilities, and Safety Culture",
+        "page": 27,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q019",
+       "type": "essay",
+       "difficulty": "medium",
+       "question_text": "Describe the main roles and responsibilities of employers, employees, and supervisors or safety officers in workplace health and safety.",
+       "max_score": 10,
+       "model_answer": "Health and safety is a shared responsibility. Employers must identify hazards and assess risks, provide training and personal protective equipment, and maintain equipment and safe systems of work. Employees must follow safety procedures and use PPE correctly, report unsafe conditions, and participate in safety training. Supervisors and safety officers must monitor compliance, conduct risk assessments and inspections, and update policies as new risks emerge.",
+       "grading_rubric": [
+        {
+         "criterion": "Employer responsibilities",
+         "description": "Includes identifying hazards, assessing risks, providing training and PPE, and maintaining equipment and safe systems.",
+         "points": 4
+        },
+        {
+         "criterion": "Employee responsibilities",
+         "description": "Includes following procedures, using PPE correctly, reporting unsafe conditions, and participating in training.",
+         "points": 3
+        },
+        {
+         "criterion": "Supervisor and safety officer responsibilities",
+         "description": "Includes monitoring compliance, conducting risk assessments and inspections, and updating policies.",
+         "points": 3
+        }
+       ],
+       "grading_notes": "Accept equivalent wording that reflects shared responsibility and the role-specific duties listed in the lecture.",
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Roles, Responsibilities, and Safety Culture",
+        "page": 27,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "topic_name": "Safety Signs, Symbols, Colors, and Warning Labels",
+     "questions": [
+      {
+       "question_id": "L01-Q012",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "Which color is commonly associated with mandatory safety instructions?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Green"
+        },
+        {
+         "option_id": "B",
+         "text": "Blue"
+        },
+        {
+         "option_id": "C",
+         "text": "Yellow"
+        },
+        {
+         "option_id": "D",
+         "text": "Red"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that mandatory signs tell people what they must do and typically use blue.",
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Safety Signs, Symbols, Colors, and Warning Labels",
+        "page": 33,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q016",
+       "type": "true_false",
+       "difficulty": "easy",
+       "question_text": "Warning signs are typically triangular and yellow.",
+       "correct_answer": true,
+       "explanation": "The lecture states that warning signs warn about potential hazards and usually use a yellow triangular shape.",
+       "correction": null,
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Safety Signs, Symbols, Colors, and Warning Labels",
+        "page": 32,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q017",
+       "type": "true_false",
+       "difficulty": "easy",
+       "question_text": "Fire equipment signs are typically red.",
+       "correct_answer": true,
+       "explanation": "The lecture states that fire equipment signs identify fire-fighting equipment and facilities and typically use red.",
+       "correction": null,
+       "source": {
+        "lecture": "Introduction to Workplace Health and Safety",
+        "topic": "Safety Signs, Symbols, Colors, and Warning Labels",
+        "page": 35,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture_number": 2,
+   "lecture_title": "Hazard Identification, Risk Assessment and Management",
+   "topics": [
+    {
+     "topic_name": "Hazard Identification and Risk Assessment Process",
+     "questions": [
+      {
+       "question_id": "L02-Q001",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "What is the first step in a typical risk assessment process?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Selecting personal protective equipment"
+        },
+        {
+         "option_id": "B",
+         "text": "Identifying hazards"
+        },
+        {
+         "option_id": "C",
+         "text": "Investigating an accident"
+        },
+        {
+         "option_id": "D",
+         "text": "Purchasing new equipment"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that before an organization can control a hazard, it must first recognize that the hazard exists.",
+       "source": {
+        "lecture": "Hazard Identification, Risk Assessment and Management",
+        "topic": "Hazard Identification and Risk Assessment Process",
+        "page": 52,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L02-Q002",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "Which sequence represents the basic safety process described in the lecture?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Identify Hazard → Assess Risk → Control Risk → Monitor → Review → Improve"
+        },
+        {
+         "option_id": "B",
+         "text": "Assess Risk → Identify Hazard → Control Risk → PPE → Review"
+        },
+        {
+         "option_id": "C",
+         "text": "Control Risk → Identify Hazard → Assess Risk → Monitor"
+        },
+        {
+         "option_id": "D",
+         "text": "Monitor → Review → Identify Hazard → Control Risk"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture presents the basic safety process as Identify Hazard → Assess Risk → Control Risk → Monitor → Review → Improve.",
+       "source": {
+        "lecture": "Hazard Identification, Risk Assessment and Management",
+        "topic": "Hazard Identification and Risk Assessment Process",
+        "page": 52,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L02-Q008",
+       "type": "true_false",
+       "difficulty": "medium",
+       "question_text": "Hazard and risk mean exactly the same thing in occupational safety.",
+       "correct_answer": false,
+       "explanation": "The lecture distinguishes hazard as the source of potential harm from risk as the likelihood and severity of harm.",
+       "correction": "Hazard is the source of potential harm, while risk is the likelihood and severity of harm.",
+       "source": {
+        "lecture": "Hazard Identification, Risk Assessment and Management",
+        "topic": "Hazard Identification and Risk Assessment Process",
+        "page": 67,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "topic_name": "Types of Hazards in Technology Workplaces",
+     "questions": [
+      {
+       "question_id": "L02-Q003",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "An exposed electrical wire is an example of which hazard type?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Electrical hazard"
+        },
+        {
+         "option_id": "B",
+         "text": "Ergonomic hazard"
+        },
+        {
+         "option_id": "C",
+         "text": "Psychological hazard"
+        },
+        {
+         "option_id": "D",
+         "text": "Information-security hazard"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture explicitly gives an exposed electrical wire as an example of an electrical hazard.",
+       "source": {
+        "lecture": "Hazard Identification, Risk Assessment and Management",
+        "topic": "Types of Hazards in Technology Workplaces",
+        "page": 54,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L02-Q004",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "A cable across a walkway is an example of which hazard type?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Chemical hazard"
+        },
+        {
+         "option_id": "B",
+         "text": "Physical hazard"
+        },
+        {
+         "option_id": "C",
+         "text": "Biological hazard"
+        },
+        {
+         "option_id": "D",
+         "text": "Psychological hazard"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture identifies a cable across a walkway as a physical hazard because it can cause trips and falls.",
+       "source": {
+        "lecture": "Hazard Identification, Risk Assessment and Management",
+        "topic": "Types of Hazards in Technology Workplaces",
+        "page": 54,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L02-Q005",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "Excessive workload may be classified as which type of hazard?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Psychological hazard"
+        },
+        {
+         "option_id": "B",
+         "text": "Electrical hazard"
+        },
+        {
+         "option_id": "C",
+         "text": "Chemical hazard"
+        },
+        {
+         "option_id": "D",
+         "text": "Noise hazard"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture states that excessive workload may be a psychological hazard.",
+       "source": {
+        "lecture": "Hazard Identification, Risk Assessment and Management",
+        "topic": "Types of Hazards in Technology Workplaces",
+        "page": 54,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L02-Q009",
+       "type": "true_false",
+       "difficulty": "medium",
+       "question_text": "Chemical hazards cannot occur in Cybersecurity, AI, or Data Science programs.",
+       "correct_answer": false,
+       "explanation": "The lecture states that although these programs generally involve fewer chemicals, chemical hazards may still occur from cleaning chemicals, batteries, battery electrolytes, printer toner, laboratory chemicals, and solvents.",
+       "correction": "Chemical hazards can still occur in Cybersecurity, AI, or Data Science programs from sources such as cleaning chemicals, batteries, printer toner, and solvents.",
+       "source": {
+        "lecture": "Hazard Identification, Risk Assessment and Management",
+        "topic": "Types of Hazards in Technology Workplaces",
+        "page": 59,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "topic_name": "Risk Rating and Risk Register",
+     "questions": [
+      {
+       "question_id": "L02-Q006",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "In a simple risk assessment matrix, risk is often calculated as:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Risk = Likelihood × Severity"
+        },
+        {
+         "option_id": "B",
+         "text": "Risk = Cost × Time"
+        },
+        {
+         "option_id": "C",
+         "text": "Risk = Training ÷ Employees"
+        },
+        {
+         "option_id": "D",
+         "text": "Risk = Equipment - Maintenance"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture states that Risk Rating = Likelihood × Severity.",
+       "source": {
+        "lecture": "Hazard Identification, Risk Assessment and Management",
+        "topic": "Risk Rating and Risk Register",
+        "page": 70,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L02-Q007",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "A risk register is:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "A documented list of identified risks and the actions required to control them"
+        },
+        {
+         "option_id": "B",
+         "text": "A list of employee salaries"
+        },
+        {
+         "option_id": "C",
+         "text": "A software installation record"
+        },
+        {
+         "option_id": "D",
+         "text": "A fire extinguisher maintenance log only"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture defines a risk register as a documented list of identified risks and the actions required to control them, reviewed regularly.",
+       "source": {
+        "lecture": "Hazard Identification, Risk Assessment and Management",
+        "topic": "Risk Rating and Risk Register",
+        "page": 73,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L02-Q010",
+       "type": "true_false",
+       "difficulty": "easy",
+       "question_text": "A risk rating of 6-10 is generally interpreted as medium risk, requiring controls.",
+       "correct_answer": true,
+       "explanation": "The lecture interprets 6-10 as medium risk, where controls are needed.",
+       "correction": null,
+       "source": {
+        "lecture": "Hazard Identification, Risk Assessment and Management",
+        "topic": "Risk Rating and Risk Register",
+        "page": 70,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L02-Q011",
+       "type": "essay",
+       "difficulty": "hard",
+       "question_text": "Describe the hazard identification and risk assessment process and explain how a risk rating is calculated and interpreted. Include the likelihood and severity scales and one example.",
+       "max_score": 10,
+       "model_answer": "The basic safety process is Identify Hazard → Assess Risk → Control Risk → Monitor → Review → Improve. A hazard is a source of potential harm, while risk is the likelihood and severity of harm. Risk rating is calculated as Likelihood × Severity. Likelihood is rated 1-5 from rare to almost certain. Severity is rated 1-5 from insignificant to catastrophic. The rating is interpreted as 1-5 low risk and monitor, 6-10 medium and controls needed, 11-15 high and urgent action, and 16-25 very high and stop work until controlled. For example, an overloaded electrical extension board may have likelihood 3 and severity 5, giving a risk score of 15, which is high and requires urgent action.",
+       "grading_rubric": [
+        {
+         "criterion": "Safety process",
+         "description": "Lists the steps Identify Hazard, Assess Risk, Control Risk, Monitor, Review, and Improve.",
+         "points": 3
+        },
+        {
+         "criterion": "Likelihood and severity scales",
+         "description": "Explains the 1-5 likelihood scale and the 1-5 severity scale.",
+         "points": 3
+        },
+        {
+         "criterion": "Calculation and interpretation",
+         "description": "States Risk = Likelihood × Severity and correctly interprets the score ranges.",
+         "points": 2
+        },
+        {
+         "criterion": "Example",
+         "description": "Provides a valid example with likelihood, severity, calculated score, and interpretation.",
+         "points": 2
+        }
+       ],
+       "grading_notes": "Accept any example supported by the lecture, such as the overloaded extension board or working at height without guardrails, provided the calculation and interpretation are correct.",
+       "source": {
+        "lecture": "Hazard Identification, Risk Assessment and Management",
+        "topic": "Risk Rating and Risk Register",
+        "page": 70,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture_number": 3,
+   "lecture_title": "Hierarchy of Controls",
+   "topics": [
+    {
+     "topic_name": "Hierarchy of Controls Overview",
+     "questions": [
+      {
+       "question_id": "L03-Q001",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "Which level provides the highest level of protection in the hierarchy of controls?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Elimination or substitution"
+        },
+        {
+         "option_id": "B",
+         "text": "Engineering controls"
+        },
+        {
+         "option_id": "C",
+         "text": "Administrative controls"
+        },
+        {
+         "option_id": "D",
+         "text": "Personal protective equipment"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The hierarchy of controls ranks elimination and substitution at the top as the most effective controls.",
+       "source": {
+        "lecture": "Hierarchy of Controls",
+        "topic": "Hierarchy of Controls Overview",
+        "page": 79,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L03-Q006",
+       "type": "essay",
+       "difficulty": "hard",
+       "question_text": "Explain the hierarchy of controls from most effective to least effective, and give one workplace example for each level.",
+       "max_score": 10,
+       "model_answer": "The hierarchy of controls ranks hazard controls from most effective to least effective: elimination and substitution, engineering controls, administrative and work practice controls, and personal protective equipment. Elimination completely removes the hazard, such as removing unnecessary electrical cables from a laboratory floor. Substitution replaces a hazardous material, process, or equipment with a less hazardous alternative, such as replacing a corrosive cleaning agent with a milder solution or a noisy machine with a quieter one. Engineering controls make physical changes to the workplace or equipment to reduce or isolate hazards, such as cable trays, ventilation, machine guards, or server-room cooling systems. Administrative controls change work practices, policies, or procedures, such as training, job rotation, rest breaks, access control, alarms, signs, and warnings. PPE is wearable equipment that acts as a barrier between the worker and the hazard, such as hard hats, safety goggles, gloves, and respirators; it is the least effective level because it depends heavily on human behavior and proper use.",
+       "grading_rubric": [
+        {
+         "criterion": "Order of hierarchy",
+         "description": "States the order from elimination/substitution to engineering, administrative, and PPE.",
+         "points": 2
+        },
+        {
+         "criterion": "Elimination and substitution examples",
+         "description": "Gives a valid example of elimination and a valid example of substitution.",
+         "points": 2
+        },
+        {
+         "criterion": "Engineering controls",
+         "description": "Defines engineering controls and gives a valid workplace example.",
+         "points": 2
+        },
+        {
+         "criterion": "Administrative controls",
+         "description": "Defines administrative controls and gives a valid workplace example.",
+         "points": 2
+        },
+        {
+         "criterion": "PPE",
+         "description": "Defines PPE as the lowest level and gives a valid example.",
+         "points": 2
+        }
+       ],
+       "grading_notes": "Accept any examples supported by the lecture. The key requirement is correct ranking and correct association of examples with levels.",
+       "source": {
+        "lecture": "Hierarchy of Controls",
+        "topic": "Hierarchy of Controls Overview",
+        "page": 79,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "topic_name": "Elimination and Substitution",
+     "questions": [
+      {
+       "question_id": "L03-Q004",
+       "type": "true_false",
+       "difficulty": "medium",
+       "question_text": "Substitution completely eliminates a hazard.",
+       "correct_answer": false,
+       "explanation": "Substitution replaces a hazardous material, process, or equipment with a less hazardous alternative; it reduces risk significantly but does not eliminate the hazard completely.",
+       "correction": "Substitution replaces a hazard with a less hazardous alternative but does not completely eliminate it.",
+       "source": {
+        "lecture": "Hierarchy of Controls",
+        "topic": "Elimination and Substitution",
+        "page": 82,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L03-Q005",
+       "type": "true_false",
+       "difficulty": "easy",
+       "question_text": "Elimination means completely removing the hazard and is generally the preferred control.",
+       "correct_answer": true,
+       "explanation": "The lecture states that elimination completely removes the hazard and is generally preferred because the hazard no longer exists.",
+       "correction": null,
+       "source": {
+        "lecture": "Hierarchy of Controls",
+        "topic": "Elimination and Substitution",
+        "page": 80,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "topic_name": "Engineering and Administrative Controls",
+     "questions": [
+      {
+       "question_id": "L03-Q002",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "Engineering controls are best described as:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Wearable equipment that depends on worker behavior"
+        },
+        {
+         "option_id": "B",
+         "text": "Physical modifications to the workplace, equipment, or process that reduce or isolate hazards, often at the source"
+        },
+        {
+         "option_id": "C",
+         "text": "Changes only to work schedules and training"
+        },
+        {
+         "option_id": "D",
+         "text": "A method of calculating risk ratings"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "Engineering controls involve physical modifications and typically do not rely on worker behavior to be effective.",
+       "source": {
+        "lecture": "Hierarchy of Controls",
+        "topic": "Engineering and Administrative Controls",
+        "page": 83,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "topic_name": "Personal Protective Equipment in the Hierarchy",
+     "questions": [
+      {
+       "question_id": "L03-Q003",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "In the hierarchy of controls, personal protective equipment (PPE) is considered:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "The highest level of protection"
+        },
+        {
+         "option_id": "B",
+         "text": "More effective than elimination"
+        },
+        {
+         "option_id": "C",
+         "text": "A type of engineering control"
+        },
+        {
+         "option_id": "D",
+         "text": "The lowest level and least effective control"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "The lecture states that PPE is the lowest level of the hierarchy and is considered least effective because it depends heavily on human behavior and proper usage.",
+       "source": {
+        "lecture": "Hierarchy of Controls",
+        "topic": "Personal Protective Equipment in the Hierarchy",
+        "page": 89,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture_number": 4,
+   "lecture_title": "Personal Protective Equipment (PPE)",
+   "topics": [
+    {
+     "topic_name": "Head Protection",
+     "questions": [
+      {
+       "question_id": "L04-Q001",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "Type I hard hats are designed to protect from:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Blows to the top of the head"
+        },
+        {
+         "option_id": "B",
+         "text": "Blows to the top and sides of the head"
+        },
+        {
+         "option_id": "C",
+         "text": "Electrical hazards only"
+        },
+        {
+         "option_id": "D",
+         "text": "Face and eye hazards only"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture states that Type I hard hats protect from impacts to the top of the head, such as from falling objects.",
+       "source": {
+        "lecture": "Personal Protective Equipment (PPE)",
+        "topic": "Head Protection",
+        "page": 99,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L04-Q002",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "Class E hard hats provide electrical protection up to:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "2,200 volts"
+        },
+        {
+         "option_id": "B",
+         "text": "20,000 volts"
+        },
+        {
+         "option_id": "C",
+         "text": "No electrical protection"
+        },
+        {
+         "option_id": "D",
+         "text": "220 volts"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that Class E hard hats are rated for up to 20,000 volts and are used in high-voltage environments.",
+       "source": {
+        "lecture": "Personal Protective Equipment (PPE)",
+        "topic": "Head Protection",
+        "page": 101,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "topic_name": "Eye and Face Protection",
+     "questions": [
+      {
+       "question_id": "L04-Q003",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "Safety goggles differ from safety glasses mainly because safety goggles:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Form a protective seal around the eyes and surrounding facial area"
+        },
+        {
+         "option_id": "B",
+         "text": "Protect only against moderate impact"
+        },
+        {
+         "option_id": "C",
+         "text": "Are identical to safety glasses"
+        },
+        {
+         "option_id": "D",
+         "text": "Are used only for face protection, not eye protection"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture states that safety goggles form a protective seal around the eyes and surrounding facial area, protecting against chemical splashes, fine dust, and airborne particles.",
+       "source": {
+        "lecture": "Personal Protective Equipment (PPE)",
+        "topic": "Eye and Face Protection",
+        "page": 106,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "topic_name": "Hearing Protection",
+     "questions": [
+      {
+       "question_id": "L04-Q004",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "According to the lecture, hearing protection protects workers in environments exceeding which noise level?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "85 dB"
+        },
+        {
+         "option_id": "B",
+         "text": "50 dB"
+        },
+        {
+         "option_id": "C",
+         "text": "65 dB"
+        },
+        {
+         "option_id": "D",
+         "text": "140 dB"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture states that hearing protection protects workers in environments exceeding 85 dB noise levels per OSHA.",
+       "source": {
+        "lecture": "Personal Protective Equipment (PPE)",
+        "topic": "Hearing Protection",
+        "page": 116,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "topic_name": "PPE Limitations and When Necessary",
+     "questions": [
+      {
+       "question_id": "L04-Q005",
+       "type": "true_false",
+       "difficulty": "medium",
+       "question_text": "PPE is considered the most effective control in the hierarchy because it relies on human behavior.",
+       "correct_answer": false,
+       "explanation": "The lecture states that PPE is the least effective control because it depends heavily on human behavior and proper usage.",
+       "correction": "PPE is considered the least effective control because it depends heavily on human behavior and proper usage.",
+       "source": {
+        "lecture": "Personal Protective Equipment (PPE)",
+        "topic": "PPE Limitations and When Necessary",
+        "page": 89,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L04-Q006",
+       "type": "essay",
+       "difficulty": "medium",
+       "question_text": "Discuss the limitations of PPE and the situations in which PPE is necessary according to the lecture.",
+       "max_score": 10,
+       "model_answer": "PPE limitations include the need for correct selection to match the specific hazard and task, proper fit, consistent and correct use at all times during exposure, regular maintenance and inspection, and training so workers know how to use and care for PPE and understand its limitations. PPE serves as the final line of defense in the hierarchy of controls. PPE is necessary as interim protection while higher-level controls are being developed or installed, when other controls cannot fully reduce exposure, and when PPE is the only feasible option due to the nature of the hazard.",
+       "grading_rubric": [
+        {
+         "criterion": "Correct selection and fit",
+         "description": "Explains that PPE must match the hazard and task and must fit properly.",
+         "points": 2
+        },
+        {
+         "criterion": "Consistent and correct use",
+         "description": "Explains that PPE must be worn properly at all times during exposure.",
+         "points": 2
+        },
+        {
+         "criterion": "Maintenance, inspection, and training",
+         "description": "Explains the need for cleaning, checking, replacement, and training on use and limitations.",
+         "points": 2
+        },
+        {
+         "criterion": "Final line of defense",
+         "description": "States that PPE is the final line of defense in the hierarchy of controls.",
+         "points": 2
+        },
+        {
+         "criterion": "When PPE is necessary",
+         "description": "Lists interim protection, when other controls cannot fully reduce exposure, and when PPE is the only feasible option.",
+         "points": 2
+        }
+       ],
+       "grading_notes": "Accept any answer that accurately reflects the lecture's limitations and situations of necessity.",
+       "source": {
+        "lecture": "Personal Protective Equipment (PPE)",
+        "topic": "PPE Limitations and When Necessary",
+        "page": 93,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture_number": 5,
+   "lecture_title": "Added practice",
+   "topics": [
+    {
+     "topic_name": "Added practice",
+     "questions": [
+      {
+       "question_id": "safety-001",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "حادثة سقوط مصنع رنا بلازا سنة ٢٠١٣ كشفت عن إيه؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "مشاكل الإفراط في الإنتاج"
+        },
+        {
+         "option_id": "B",
+         "text": "إهمال معايير السلامة في مكان العمل"
+        },
+        {
+         "option_id": "C",
+         "text": "المنافسة التجارية العالمية"
+        },
+        {
+         "option_id": "D",
+         "text": "نقص تدريب العمال"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "سقوط مصنع رنا بلازا في بنجلاديش ٢٠١٣ قتل أكتر من ١١٠٠ عامل بسبب ضعف معايير السلامة (محاضرة ١).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-002",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "وكالة OSHA تتبع أنهي دولة؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "المملكة المتحدة"
+        },
+        {
+         "option_id": "B",
+         "text": "الولايات المتحدة"
+        },
+        {
+         "option_id": "C",
+         "text": "مصر"
+        },
+        {
+         "option_id": "D",
+         "text": "الاتحاد الأوروبي"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "OSHA = Occupational Safety and Health Administration، جهة أمريكية بتطبّق لوائح السلامة (محاضرة ١ – Legal and Regulatory Frameworks).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-003",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "يعني إيه خطر (hazard)؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "مصدر أو موقف عنده القدرة على إحداث ضرر"
+        },
+        {
+         "option_id": "B",
+         "text": "تكلفة الحادث"
+        },
+        {
+         "option_id": "C",
+         "text": "تقرير تفتيش سلامة"
+        },
+        {
+         "option_id": "D",
+         "text": "قاعدة من قواعد مكان العمل"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "الخطر = مصدر أو موقف أو نشاط أو حالة ليها القدرة على إحداث ضرر (محاضرة ٣ – تعريف الخطر).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-004",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "الحادث (accident) بيتعرّف عمومًا إنه:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "نشاط مخطط في مكان العمل"
+        },
+        {
+         "option_id": "B",
+         "text": "حدث غير مخطط بينتج عنه إصابة أو تلف أو خسارة"
+        },
+        {
+         "option_id": "C",
+         "text": "تفتيش سلامة روتيني"
+        },
+        {
+         "option_id": "D",
+         "text": "جلسة تدريب"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الحادث حدث غير مخطط أثناء العمل بينتج عنه إصابة أو مرض أو ضرر (محاضرة ١).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-005",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "ليه لازم نبلّغ عن الحوادث الوشيكة (near misses)؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "لأنها دايمًا بتسبب خساير مالية"
+        },
+        {
+         "option_id": "B",
+         "text": "لأنها بتساعد نحدد المخاطر قبل ما يحصل حادث خطير"
+        },
+        {
+         "option_id": "C",
+         "text": "لأنها بتلغي الحاجة لتدريب السلامة"
+        },
+        {
+         "option_id": "D",
+         "text": "لأنها بديل عن إجراءات الطوارئ"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الحادث الوشيك إشارة خطر قبل وقوع الإصابة الفعلية، فبيتحوّل لتحذير (محاضرة ١).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-006",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أي واحد من دول مثال على خطر إرجونومي (ergonomic hazard)؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "الجلوس ببوضع غلط لفترات طويلة"
+        },
+        {
+         "option_id": "B",
+         "text": "سلك كهربا مكشوف"
+        },
+        {
+         "option_id": "C",
+         "text": "انسكاب مادة كيميائية"
+        },
+        {
+         "option_id": "D",
+         "text": "إصابة بفيروس برمجي"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "الجلوس الغلط لفترات طويلة؛ وفي المحاضرة مثال جلوس الطلبة غلط (محاضرة ٣ – Ergonomic Hazards).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-007",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أي واحد من دول مسؤولية مهمة على الطلبة في معمل الكمبيوتر؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "تجاهل المعدات التالفة"
+        },
+        {
+         "option_id": "B",
+         "text": "الإبلاغ عن الأوضاع غير الآمنة"
+        },
+        {
+         "option_id": "C",
+         "text": "إصلاح المعدات الكهربائية من غير تصريح"
+        },
+        {
+         "option_id": "D",
+         "text": "تعطيل أنظمة السلامة"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "من واجبات الطالب في المعمل الإبلاغ عن الأوضاع غير الآمنة (محاضرة ٢ – Review Questions).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-008",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "مين المسؤول عن السلامة في مكان العمل؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "مسؤول السلامة بس"
+        },
+        {
+         "option_id": "B",
+         "text": "المدير بس"
+        },
+        {
+         "option_id": "C",
+         "text": "الموظفين بس"
+        },
+        {
+         "option_id": "D",
+         "text": "كل واحد مسؤول بما يناسب دوره"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "المسؤولية مشتركة على الكل حسب دوره، مش على مسؤول السلامة بس (محاضرة ١).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-009",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أنهي سلوك بيدل على ثقافة سلامة كويسة؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "الإبلاغ عن المخاطر بسرعة"
+        },
+        {
+         "option_id": "B",
+         "text": "تجاهل لافتات التحذير"
+        },
+        {
+         "option_id": "C",
+         "text": "خلع معدات الحماية"
+        },
+        {
+         "option_id": "D",
+         "text": "إخفاء الحوادث"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "ثقافة السلامة = الناس بتتكلم عن المخاطر من غير خوف، وده اللي في سلايد Building a Safety Culture.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-010",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "ليه المسؤولية الشخصية مهمة في السلامة والصحة المهنية؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "السلامة بتعتمد على الإدارة بس"
+        },
+        {
+         "option_id": "B",
+         "text": "تصرفات الفرد ممكن تمنع الحوادث أو تساهم فيها"
+        },
+        {
+         "option_id": "C",
+         "text": "إنها بتلغي الحاجة لإجراءات السلامة"
+        },
+        {
+         "option_id": "D",
+         "text": "إنها بتخلي تدريب السلامة مش ضروري"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "سلوك الفرد ممكن يمنع الحادث أو يسببّه (محاضرة ١).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-011",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "اللافتات الخضرا في السلامة بتستخدم عادةً عشان تدل على:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "المنع"
+        },
+        {
+         "option_id": "B",
+         "text": "التحذير"
+        },
+        {
+         "option_id": "C",
+         "text": "الأوضاع الآمنة أو معلومات مخارج الطوارئ"
+        },
+        {
+         "option_id": "D",
+         "text": "الأفعال الإجبارية"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "الأخضر للأوضاع الآمنة وتسهيلات الطوارئ ومخارجها (محاضرة ١ – Safe condition signs).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-012",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "إيه الهدف الأساسي من تدريب السلامة؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "إنه يعلّم العمال يتجاهلوا المخاطر"
+        },
+        {
+         "option_id": "B",
+         "text": "إنه يبني معرفة ومهارات الشغل الآمن"
+        },
+        {
+         "option_id": "C",
+         "text": "إنه يلغي الحاجة للإشراف"
+        },
+        {
+         "option_id": "D",
+         "text": "إنه يزوّد ضوضاء مكان العمل"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "التدريب بيبني معرفة ومهارة للشغل الآمن (محاضرة ١ – Responsibilities: train students and staff).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-013",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "ليه مخارج الطوارئ لازم تفضل من غير عوائق؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "عشان تحسّن شكل مكان العمل"
+        },
+        {
+         "option_id": "B",
+         "text": "عشان تسمح بإخلاء سريع وآمن وقت الطوارئ"
+        },
+        {
+         "option_id": "C",
+         "text": "عشان توفّر مساحة تخزين زيادة"
+        },
+        {
+         "option_id": "D",
+         "text": "عشان تقلّل التهوية"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "مخارج الطوارئ لازم تفضل فاضية للإخلاء السريع، وممنوع تخزين فيها (محاضرة ١ – علامات السلامة).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-014",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أي واحد من دول أفضل مثال على السلوك الآمن في مكان عمل تكنولوجي؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "الأكل جانب المعدات الإلكترونية"
+        },
+        {
+         "option_id": "B",
+         "text": "سدّ مخارج الطوارئ بالمعدات"
+        },
+        {
+         "option_id": "C",
+         "text": "الإبلاغ عن المخاطر واتّباع الإجراءات المعتمدة"
+        },
+        {
+         "option_id": "D",
+         "text": "استخدام كابلات كهربائية تالفة"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "الإبلاغ + اتباع الإجراءات = السلوك الآمن؛ الأكل جنب الأجهزة والكابلات التالفة عكسه (محاضرة ٢ – أسئلة المراجعة).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-015",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أي خطر ممكن ينتج عن تصميم سيء لمكان العمل (workstation)؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "خطر إرجونومي"
+        },
+        {
+         "option_id": "B",
+         "text": "خطر بيولوجي"
+        },
+        {
+         "option_id": "C",
+         "text": "خطر كيميائي"
+        },
+        {
+         "option_id": "D",
+         "text": "خطر إشعاعي"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "تصميم محطة العمل بيأثر على وضعية الجسم = أرغونومي (محاضرة ٣).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-016",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أي واحد من دول مثال على خطر مرتبط بالأمن السيبراني في مكان العمل؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "كمبيوتر غير مؤمّن فيه معلومات حساسة"
+        },
+        {
+         "option_id": "B",
+         "text": "كرسي مكتب مضبوط صح"
+        },
+        {
+         "option_id": "C",
+         "text": "مخرج طوارئ معلّم بوضوح"
+        },
+        {
+         "option_id": "D",
+         "text": "إضاءة كافية في المعمل"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "جهاز غير مؤمّن فيه بيانات حساسة (محاضرة ٣).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-017",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "كلمة الاحتمالية (likelihood) في تقييم المخاطر بتوصف إيه؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "مدى خطورة الإصابة"
+        },
+        {
+         "option_id": "B",
+         "text": "احتمال إن الحدث يحصل"
+        },
+        {
+         "option_id": "C",
+         "text": "تكلفة إصلاح المعدات"
+        },
+        {
+         "option_id": "D",
+         "text": "عدد العمال في المعمل"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الاحتمالية = احتمال وقوع الحدث الخطر (محاضرة ٣).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-018",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "والشدة (severity) بتوصف إيه؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "احتمال وقوع حادث"
+        },
+        {
+         "option_id": "B",
+         "text": "عدد لافتات السلامة"
+        },
+        {
+         "option_id": "C",
+         "text": "مدى خطورة الضرر المحتمل"
+        },
+        {
+         "option_id": "D",
+         "text": "الوقت اللازم للتدريب"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "الشدة = جسامة الضرر لو حصل (محاضرة ٣).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-019",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أنهي أسلوب معناه فحص مكان العمل بنفسك عشان تحدد المخاطر؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "تفتيش مكان العمل"
+        },
+        {
+         "option_id": "B",
+         "text": "تشفير كلمات المرور"
+        },
+        {
+         "option_id": "C",
+         "text": "نسخ احتياطي للبيانات"
+        },
+        {
+         "option_id": "D",
+         "text": "تثبيت برامج"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "التفتيش الميداني للمكان هو أداة تحديد المخاطر (محاضرة ٣ – أدوات التحديد).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-020",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أي واحد من دول مش مثال على معدات الحماية الشخصية (PPE)؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "خوذة صلبة"
+        },
+        {
+         "option_id": "B",
+         "text": "حذاء سلامة"
+        },
+        {
+         "option_id": "C",
+         "text": "تهوية موضعية (local exhaust ventilation)"
+        },
+        {
+         "option_id": "D",
+         "text": "قفازات"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "التهوية الموضعية ضابط هندسي (بتحط نظام شفط)، مش معدة على جسم العامل (محاضرة ٤ – Engineering Controls).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-021",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أنهي عامل مابيأثرش على فاعلية معدات الحماية الشخصية؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "المقاس المناسب"
+        },
+        {
+         "option_id": "B",
+         "text": "الاستخدام المستمر"
+        },
+        {
+         "option_id": "C",
+         "text": "الاختيار الصح"
+        },
+        {
+         "option_id": "D",
+         "text": "نوع إزالة الخطر (hazard elimination)"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "العوامل المؤثرة: الاختيار الصح، الملاءمة، الاستخدام المستمر، الصيانة. إزالة الخطر مش عامل في فعالية PPE — لو اتحقق الإزالة مش هتحتاج PPE أصلًا (محاضرة ٤).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-022",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أنهي مستوى في هرمية التحكم (Hierarchy of Controls) هو الأكثر فاعلية؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "معدات الحماية الشخصية"
+        },
+        {
+         "option_id": "B",
+         "text": "الضوابط الإدارية"
+        },
+        {
+         "option_id": "C",
+         "text": "الضوابط الهندسية"
+        },
+        {
+         "option_id": "D",
+         "text": "الإزالة (elimination)"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "الإزالة أعلى مستوى وأكترهم فعالية في الهرم (محاضرة ٤ – Elimination).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-023",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أنظمة التهوية اللي بتستخدم لالتقاط الملوّثات مثال على:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "معدات الحماية الشخصية"
+        },
+        {
+         "option_id": "B",
+         "text": "الاستبدال (substitution)"
+        },
+        {
+         "option_id": "C",
+         "text": "ضابط هندسي (engineering control)"
+        },
+        {
+         "option_id": "D",
+         "text": "ضابط إداري"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "تعديل فيزيائي في المكان بيعزل الخطر عن العامل = ضابط هندسي (محاضرة ٤ – المستوى الثالث).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-024",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أنهي قطعة حماية شخصية ضرورية للشغل على ارتفاع أكتر من ٦ أقدام؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "نضارة سلامة"
+        },
+        {
+         "option_id": "B",
+         "text": "خوذة صلبة"
+        },
+        {
+         "option_id": "C",
+         "text": "حزام حماية وحبل (harness and lanyard)"
+        },
+        {
+         "option_id": "D",
+         "text": "قفازات"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "حماية السقوط = حزام ولانيارد وخطوط أمان (محاضرة ٤ – Fall protection).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-025",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "ليه معدات الحماية الشخصية بتعتبر أقل ضابط فاعلية في الهرمية؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "لأنها غالية جدًا"
+        },
+        {
+         "option_id": "B",
+         "text": "لأنها بتعتمد على سلوك الإنسان ومش بتشيل الخطر"
+        },
+        {
+         "option_id": "C",
+         "text": "لأنها مش ممكن تطبيقها في معظم أماكن العمل"
+        },
+        {
+         "option_id": "D",
+         "text": "لأنها غير قانونية في معظم الصناعات"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "PPE مش بيشيل الخطر، وفعاليته معتمدة على سلوك العامل واستخدامه الصح (محاضرة ٤ – Limitations and Key Factors).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-026",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "جهاز التنفس المعزول (SCBA) بياخد الهوا من:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "البيئة اللي حواليه"
+        },
+        {
+         "option_id": "B",
+         "text": "أسطوانات هوا مضغوط"
+        },
+        {
+         "option_id": "C",
+         "text": "خراطيم هوا موصولة بمضخة"
+        },
+        {
+         "option_id": "D",
+         "text": "أنظمة تهوية طبيعية"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "SCBA = أسطوانة هوا مضغوط محمولة على الضهر (محاضرة ٥).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-027",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "قبل استخدام الكمامة (respirator) لازم تكون:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "معقّمة بالكحول بس"
+        },
+        {
+         "option_id": "B",
+         "text": "مدهونة عشان تتعرّف"
+        },
+        {
+         "option_id": "C",
+         "text": "اتعمل لها اختبار ملاءمة (fit test) عشان الإحكام"
+        },
+        {
+         "option_id": "D",
+         "text": "متخزنة ٢٤ ساعة"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "اختبار الملاءمة ضروري يضمن إحكام القناع على الوش (محاضرة ٥ – Fit testing).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-028",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "اختيار الكمامة لازم يكون على أساس:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "راحة اللي بيلبسها بس"
+        },
+        {
+         "option_id": "B",
+         "text": "نوع الخطر الموجود"
+        },
+        {
+         "option_id": "C",
+         "text": "لون الكمامة"
+        },
+        {
+         "option_id": "D",
+         "text": "سعر المعدة"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الاختيار حسب نوع الخطر وتركيزه، مش حسب السعر ولا اللون (محاضرة ٥).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-029",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أنهي نوع قفازات أنسب للتعامل مع حواف معدنية حادة؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "قفازات لاتكس"
+        },
+        {
+         "option_id": "B",
+         "text": "قفازات مقاومة للقطع"
+        },
+        {
+         "option_id": "C",
+         "text": "قفازات مقاومة للمواد الكيميائية"
+        },
+        {
+         "option_id": "D",
+         "text": "قفازات تستخدم مرة واحدة"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الحواف المعدنية الحادة = قفاز مقاوم للقطع (محاضرة ٤ – Hand protection: gloves against cuts).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-030",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أنهي نوع قفازات لازم تستخدمه مع الأحماض القوية؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "قفازات مقاومة للقطع"
+        },
+        {
+         "option_id": "B",
+         "text": "قفازات مقاومة للحرارة"
+        },
+        {
+         "option_id": "C",
+         "text": "قفازات مقاومة للمواد الكيميائية"
+        },
+        {
+         "option_id": "D",
+         "text": "قفازات عازلة للكهربا"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "الأحماض القوية = قفاز مقاوم كيميائي، مش حراري ولا كهربائي.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-031",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أنهي نوع قفازات شائع في الرعاية الصحية وتجهيز الأغذية؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "قفازات مقاومة للحرارة"
+        },
+        {
+         "option_id": "B",
+         "text": "قفازات تستخدم مرة واحدة"
+        },
+        {
+         "option_id": "C",
+         "text": "قفازات جلد"
+        },
+        {
+         "option_id": "D",
+         "text": "قفازات مقاومة للقطع"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "قفاز الاستخدام الواحد لمنع انتقال العدوى والتلوث.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-032",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أنهي نوع ملابس حماية شائع في المعامل؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "بدل المسابك (foundry suits)"
+        },
+        {
+         "option_id": "B",
+         "text": "بالطو ومعاطف المعمل (lab coats and gowns)"
+        },
+        {
+         "option_id": "C",
+         "text": "بدل مقاومة للمواد الكيميائية"
+        },
+        {
+         "option_id": "D",
+         "text": "ملابس مبطّنة بالألومنيوم"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "بالطو المعمل بيحمي الجسم والملابس من الرشاش والسوائل (محاضرة ٤ – Body protection).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-033",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أنهي قطعة حماية متخصصة بتستخدم في الأماكن اللي فيها إشعاع؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "قفازات كيفلار"
+        },
+        {
+         "option_id": "B",
+         "text": "بدل تايفيك"
+        },
+        {
+         "option_id": "C",
+         "text": "مرايل رصاص (lead aprons)"
+        },
+        {
+         "option_id": "D",
+         "text": "بدل مبطّنة بالألومنيوم"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "مرايل الرصاص بتحجب الإشعاع، ومش بدل Tyvek ولا كيفلار.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-034",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أي واحد من دول خطر كهربائي؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "الجلوس بوضع غلط"
+        },
+        {
+         "option_id": "B",
+         "text": "حجم شغل زيادة عن اللزوم"
+        },
+        {
+         "option_id": "C",
+         "text": "كابل كهربا تالف"
+        },
+        {
+         "option_id": "D",
+         "text": "كلام بصوت عالي"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "الكابل التالف خطر كهربائي مباشر (محاضرة ٣ – Electrical Hazards).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-035",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أي واحد من دول مثال على خطر كيميائي؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "الانزلاق والتعثّر"
+        },
+        {
+         "option_id": "B",
+         "text": "التعرض للمذيبات والأبخرة السامة"
+        },
+        {
+         "option_id": "C",
+         "text": "الإجهاد من كتر الشغل"
+        },
+        {
+         "option_id": "D",
+         "text": "تصميم سيء لمكان العمل"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "المذيبات والأبخرة السامة (محاضرة ٣ – Chemical Hazards).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-036",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "المخاطر البيولوجية بتشمل:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "رفع الأشياء الثقيلة"
+        },
+        {
+         "option_id": "B",
+         "text": "الفيروسات والبكتيريا"
+        },
+        {
+         "option_id": "C",
+         "text": "التعرض للإشعاع"
+        },
+        {
+         "option_id": "D",
+         "text": "الجلوس بوضع غلط"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الفيروسات والبكتيريا (محاضرة ٣ – Biological hazards).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-037",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أي واحد من دول مش من مسؤوليات صاحب العمل تحت WHS؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "توفير معدات الحماية الشخصية"
+        },
+        {
+         "option_id": "B",
+         "text": "تحديد المخاطر"
+        },
+        {
+         "option_id": "C",
+         "text": "الحفاظ على أنظمة شغل آمنة"
+        },
+        {
+         "option_id": "D",
+         "text": "الإبلاغ عن الممارسات غير الآمنة للمشرفين"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "ده واجب الموظف مش صاحب العمل؛ صاحب العمل بيوفّر PPE ويحدد المخاطر ويحافظ على أنظمة عمل آمنة (محاضرة ١ – المسؤوليات).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-038",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أي واحد من دول خطر نفسي (psychological hazard)؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "حافة معدن حادة"
+        },
+        {
+         "option_id": "B",
+         "text": "إجهاد مفرط مرتبط بالشغل"
+        },
+        {
+         "option_id": "C",
+         "text": "مخرج كهربا تالف"
+        },
+        {
+         "option_id": "D",
+         "text": "أرضية معمل مبلولة"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الضغط النفسي الزائد من الشغل (محاضرة ٣ – Psychological Hazards).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-039",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "إيه التصرف الصح لما طالب يلاحظ مخرج كهربا تالف؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "يكمل استخدامه بحرص"
+        },
+        {
+         "option_id": "B",
+         "text": "يغطيه بورق"
+        },
+        {
+         "option_id": "C",
+         "text": "يبلّغ عنه ويتجنّب استخدامه لحد ما يتصلح ويبقى آمن"
+        },
+        {
+         "option_id": "D",
+         "text": "يصلحه من غير تصريح"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "أي عطل كهربائي: بلّغ وابعد عنه؛ ممنوع الإصلاح من غير تصريح (محاضرة ٣ – المخاطر الكهربائية).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-040",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "ليه المنظمات لازم تحقّق في حوادث مكان العمل؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "عشان تحدد الأسباب وتمنع تكرار حوادث زيها"
+        },
+        {
+         "option_id": "B",
+         "text": "عشان تعاقب كل موظف اتورط"
+        },
+        {
+         "option_id": "C",
+         "text": "عشان تلغي تدريب السلامة"
+        },
+        {
+         "option_id": "D",
+         "text": "عشان تتجنّب الإبلاغ عن الحوادث"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "التحقيق هدفه السبب الحقيقي ومنع التكرار، مش معاقبة الناس (محاضرة ١).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-041",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "يعني إيه «ثقافة السلامة» (safety culture)؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "إن يكون عندك سياسات على الورق بس"
+        },
+        {
+         "option_id": "B",
+         "text": "إن الموظفين يتجاهلوا مخاطر السلامة"
+        },
+        {
+         "option_id": "C",
+         "text": "إن العمال يحددوا قواعدهم بنفسهم"
+        },
+        {
+         "option_id": "D",
+         "text": "إن السلامة تتدمج في كل قرار وكل تصرف"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "السياسة على الورق مش كفاية؛ ثقافة السلامة = السلامة جزء من كل قرار وسلوك (محاضرة ١ – Building a Safety Culture).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-042",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "إيه الهدف من لافتات السلامة؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "تزيين مكان العمل"
+        },
+        {
+         "option_id": "B",
+         "text": "توصيل المخاطر والتحذيرات والتعليمات ومعلومات الطوارئ"
+        },
+        {
+         "option_id": "C",
+         "text": "زيادة إنتاجية مكان العمل"
+        },
+        {
+         "option_id": "D",
+         "text": "إنها بديل كامل عن تدريب السلامة"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "العلامات بتوصل معلومات الخطر والتعليمات ومخارج الطوارئ (محاضرة ١ – أنواع العلامات).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-043",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أنهي لون بيرتبط عادةً بتعليمات السلامة الإجبارية؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "أخضر"
+        },
+        {
+         "option_id": "B",
+         "text": "أزرق"
+        },
+        {
+         "option_id": "C",
+         "text": "أصفر"
+        },
+        {
+         "option_id": "D",
+         "text": "أحمر"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الإلزامي أزرق وشكله دايرة، زي «البس واقي السمع» (محاضرة ١ – Mandatory signs).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-044",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "إيه الهدف الأساسي من تحديد المخاطر؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "زيادة تكاليف مكان العمل"
+        },
+        {
+         "option_id": "B",
+         "text": "تحديد المصادر المحتملة للضرر"
+        },
+        {
+         "option_id": "C",
+         "text": "إلغاء كل أنشطة مكان العمل"
+        },
+        {
+         "option_id": "D",
+         "text": "تقليل عدد الموظفين"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "تحديد مصادر الضرر المحتملة قبل ما تتحول لحادث (محاضرة ٣ – Hazard Identification).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-045",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "إيه أول خطوة في عملية تقييم المخاطر المعتادة؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "اختيار معدات الحماية الشخصية"
+        },
+        {
+         "option_id": "B",
+         "text": "تحديد المخاطر"
+        },
+        {
+         "option_id": "C",
+         "text": "التحقيق في حادث"
+        },
+        {
+         "option_id": "D",
+         "text": "شراء معدات جديدة"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الأول تحديد المخاطر، وبعدها التقييم ثم الضوابط (محاضرة ٣ – خطوات تقييم المخاطر).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-046",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أنهي عاملين أساسيين بيتستخدموا عادةً لتحديد الخطر؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "التكلفة والوقت"
+        },
+        {
+         "option_id": "B",
+         "text": "الاحتمالية والشدة"
+        },
+        {
+         "option_id": "C",
+         "text": "الحرارة والرطوبة"
+        },
+        {
+         "option_id": "D",
+         "text": "التدريب والخبرة"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الريسك = الاحتمالية × الشدة (محاضرة ٣ – Components of Risk Rating).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-047",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "في مصفوفة تقييم المخاطر البسيطة، الخطر بيتحسب غالبًا كده:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "الخطر = الاحتمالية × الشدة"
+        },
+        {
+         "option_id": "B",
+         "text": "الخطر = التكلفة × الوقت"
+        },
+        {
+         "option_id": "C",
+         "text": "الخطر = التدريب ÷ الموظفين"
+        },
+        {
+         "option_id": "D",
+         "text": "الخطر = المعدات − الصيانة"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "نفس المعادلة: تقييم الخطر = الاحتمالية × الشدة (محاضرة ٣ – Calculating Risk Rating).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-048",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "لو الخطر احتماليته عالية وشدته عالية، فعادةً بيحتاج:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "مفيش تصرف"
+        },
+        {
+         "option_id": "B",
+         "text": "تحكم فوري أو عاجل في الخطر"
+        },
+        {
+         "option_id": "C",
+         "text": "شيل كل لافتات السلامة"
+        },
+        {
+         "option_id": "D",
+         "text": "مستوى إشراف أقل"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "التقييم العالي = تحكم فوري؛ وفي مثال الحالة في المحاضرة تقييم ١٦ = خطر عالي جدًا فبيتفرض PPE إجباري (محاضرة ٣ – Case Example).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-049",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أي واحد من دول مثال على خطر أمن سيبراني؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "نظام كمبيوتر من غير تحديثات أمنية (unpatched)"
+        },
+        {
+         "option_id": "B",
+         "text": "كرسي مضبوط صح"
+        },
+        {
+         "option_id": "C",
+         "text": "مخرج طوارئ واضح"
+        },
+        {
+         "option_id": "D",
+         "text": "إضاءة كافية"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "نظام مش متحدّث = ثغرة (محاضرة ٣ – Information and Cybersecurity-Related Hazards).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-050",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "إيه الهدف الأساسي من تقييم الخطر (risk evaluation)؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "تحديد إذا كانت المخاطر محتاجة إجراءات تحكم"
+        },
+        {
+         "option_id": "B",
+         "text": "إلغاء كل مستندات مكان العمل"
+        },
+        {
+         "option_id": "C",
+         "text": "زيادة عدد المخاطر"
+        },
+        {
+         "option_id": "D",
+         "text": "إنه بديل عن تدريب السلامة"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "التقييم بيقول هل الخطر محتاج ضوابط ولا مقبول زي ما هو (محاضرة ٣).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-051",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "تبديل المهام وفترات الراحة أمثلة على:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "الاستبدال"
+        },
+        {
+         "option_id": "B",
+         "text": "الضوابط الإدارية"
+        },
+        {
+         "option_id": "C",
+         "text": "الإزالة"
+        },
+        {
+         "option_id": "D",
+         "text": "معدات الحماية الشخصية"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "تدوير العمل وفترات الراحة ضوابط إدارية (المستوى الرابع) (محاضرة ٤ – Administrative Controls).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-052",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "استبدال مادة كيميائية سامة ببديل أأمن مثال على:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "الإزالة"
+        },
+        {
+         "option_id": "B",
+         "text": "الاستبدال"
+        },
+        {
+         "option_id": "C",
+         "text": "ضابط هندسي"
+        },
+        {
+         "option_id": "D",
+         "text": "معدات الحماية الشخصية"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الاستبدال = استبدال مادة أو عملية أو معدة ببديل أقل خطرًا (محاضرة ٤ – المستوى الثاني).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-053",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أنهي جملة من دول عن معدات الحماية الشخصية صحيحة؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "معدات الحماية الشخصية بتشيل المخاطر تمامًا."
+        },
+        {
+         "option_id": "B",
+         "text": "فاعلية معدات الحماية الشخصية بتعتمد على سلوك العامل."
+        },
+        {
+         "option_id": "C",
+         "text": "معدات الحماية الشخصية أقوى من الضوابط الهندسية."
+        },
+        {
+         "option_id": "D",
+         "text": "معدات الحماية الشخصية مش محتاجة صيانة."
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الفاعلية معتمدة على الاختيار الصح والملاءمة والاستخدام المستمر، مش على PPE نفسه بس (محاضرة ٤ – Key Factors for Effectiveness).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-054",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "الحماية من السقوط زي الأحزمة والحبال بتتبع:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "ضابط إداري"
+        },
+        {
+         "option_id": "B",
+         "text": "معدات الحماية الشخصية"
+        },
+        {
+         "option_id": "C",
+         "text": "الاستبدال"
+        },
+        {
+         "option_id": "D",
+         "text": "ضابط هندسي"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "حماية السقوط متصنّفة PPE في أمثلة المحاضرة، رغم إنها في أعلى قائمة الـ PPE أهمية (محاضرة ٤).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-055",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "ملابس الوضوح العالي (high-visibility) بتستخدم أساسًا عشان:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "تمنع الانزلاق والتعثّر"
+        },
+        {
+         "option_id": "B",
+         "text": "تقلّل التعرض للمواد الكيميائية"
+        },
+        {
+         "option_id": "C",
+         "text": "تخلي العمال ظاهرين بسهولة للمشغلين والعربيات"
+        },
+        {
+         "option_id": "D",
+         "text": "تبقى بديل عن إجراءات الاستبدال"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "الهدف يبان العامل للمعدات والعربيات، مش يمنع الانزلاق ولا يحمي كيميائيًا.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-056",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "الهدف الأساسي من نضارة السلامة ضد الليزر إنها:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "تحسّن الرؤية تحت ضوء الليزر"
+        },
+        {
+         "option_id": "B",
+         "text": "تحمي العين من إشعاع الليزر الضار"
+        },
+        {
+         "option_id": "C",
+         "text": "تعكس الضوء المرئي بس"
+        },
+        {
+         "option_id": "D",
+         "text": "تخلي المستخدم يشوف شعاع الليزر بوضوح"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "نظارة الليزر فلتر مخصص لطول الموجة، مش لتحسين الرؤية (محاضرة ٥ – Laser safety goggles).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-057",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "ليه النضارة الشمسية العادية مش بديل لنضارة السلامة ضد الليزر؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "لأنها مش شكلها حلو"
+        },
+        {
+         "option_id": "B",
+         "text": "لأنها مش بتصد إشعاع الليزر بفاعلية"
+        },
+        {
+         "option_id": "C",
+         "text": "لأنها تقيلة"
+        },
+        {
+         "option_id": "D",
+         "text": "لأنها بتحجب الأشعة فوق البنفسجية بس"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "النظارة الشمسية بتحجب ضوء عادي، مش شعاع ليزر مركّز (محاضرة ٥).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-058",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "حماية الجهاز التنفسي مصممة أساسًا تحمي العامل من:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "الأجسام الساقطة"
+        },
+        {
+         "option_id": "B",
+         "text": "الحرارة العالية"
+        },
+        {
+         "option_id": "C",
+         "text": "استنشاق المواد الخطرة"
+        },
+        {
+         "option_id": "D",
+         "text": "التعرض للإشعاع"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "حماية الجهاز التنفسي من استنشاق الأتربة والأبخرة والغازات (محاضرة ٥ – Respiratory Protection).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-059",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "حماية السمع مطلوبة لما مستوى الضوضاء يعدّي:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "٦٥ ديسيبل (dB)"
+        },
+        {
+         "option_id": "B",
+         "text": "٧٥ ديسيبل (dB)"
+        },
+        {
+         "option_id": "C",
+         "text": "٨٥ ديسيبل (dB)"
+        },
+        {
+         "option_id": "D",
+         "text": "٩٥ ديسيبل (dB)"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "المحاضرة بتقول حماية السمع في الأماكن اللي بتعدي ٨٥ ديسيبل حسب OSHA (محاضرة ٥ – Hearing Protection).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-060",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "سدادات الودن بتحمي السمع عن طريق:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "تغطية الودن كلها"
+        },
+        {
+         "option_id": "B",
+         "text": "إنها بتتحط جوه قناة الودن"
+        },
+        {
+         "option_id": "C",
+         "text": "حجب الصوت إلكترونيًا"
+        },
+        {
+         "option_id": "D",
+         "text": "فلترة الترددات العالية بس"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الإيربلج بتتحط جوه قناة الأذن فبتقلل الصوت الواصل (محاضرة ٥).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-061",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "المقدمة الفولاذية في أحذية السلامة بتحمي من:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "التعرض للمواد الكيميائية"
+        },
+        {
+         "option_id": "B",
+         "text": "إصابات الصدم والضغط"
+        },
+        {
+         "option_id": "C",
+         "text": "الصعق الكهربائي"
+        },
+        {
+         "option_id": "D",
+         "text": "مخاطر الانزلاق"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "مقدمة الصلب بتحمي من سقوط الأجسام والضغط على القدم (محاضرة ٤ – Foot protection: reinforced toes).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-062",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أنهي نوع أحذية بيستخدم للمقاومة الكيميائية؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "بوت جلد"
+        },
+        {
+         "option_id": "B",
+         "text": "بوت PVC أو نيوبرين"
+        },
+        {
+         "option_id": "C",
+         "text": "بوت المسابك"
+        },
+        {
+         "option_id": "D",
+         "text": "حذاء بمقدمة مركّبة"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "خامات PVC والنيوبرين مقاومة للمواد الكيميائية؛ الجلد بيتأثر بيها.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-063",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "واقيات مشط القدم (metatarsal guards) بتحمي:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "الصوابع"
+        },
+        {
+         "option_id": "B",
+         "text": "الكعبين"
+        },
+        {
+         "option_id": "C",
+         "text": "الجزء العلوي من القدم (instep)"
+        },
+        {
+         "option_id": "D",
+         "text": "السمانة"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "واقي المشط بيحمي ظهر القدم فوق الصوابع، مش الصوابع نفسها.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-064",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "أنهي نوع أحذية مصمم يقلّل خطر الصعق الكهربائي؟",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "بوت المسابك"
+        },
+        {
+         "option_id": "B",
+         "text": "أحذية الأمان الكهربائي (EH)"
+        },
+        {
+         "option_id": "C",
+         "text": "أحذية مقاومة للمواد الكيميائية"
+        },
+        {
+         "option_id": "D",
+         "text": "واقيات مشط القدم"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "بوت EH عازل للكهرباء، وده غير المقاومة الكيميائية.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-065",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "الملابس المقاومة للهب (FRC) مصممة أساسًا عشان:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "تقاوم رشّ المواد الكيميائية"
+        },
+        {
+         "option_id": "B",
+         "text": "تطفّي نفسها لما تتعرض للنار"
+        },
+        {
+         "option_id": "C",
+         "text": "تخلي العمال برد"
+        },
+        {
+         "option_id": "D",
+         "text": "توفّر حماية من الإشعاع"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "القماش المقاوم للهب بيطفي نفسه بدل ما ينتشر فيه الحريق.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-066",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "مرايل الرصاص بتتلبس عشان تحمي من:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "العوامل البيولوجية"
+        },
+        {
+         "option_id": "B",
+         "text": "الإشعاع"
+        },
+        {
+         "option_id": "C",
+         "text": "الحرارة الشديدة"
+        },
+        {
+         "option_id": "D",
+         "text": "الأجسام الحادة"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الرصاص مادة عالية الكثافة بتمتص الإشعاع.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-067",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "البدل المقاومة للمواد الكيميائية بتتعمل غالبًا من:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "تايفيك أو PVC أو نيوبرين"
+        },
+        {
+         "option_id": "B",
+         "text": "قطن"
+        },
+        {
+         "option_id": "C",
+         "text": "جلد"
+        },
+        {
+         "option_id": "D",
+         "text": "كيفلار"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "خامات صناعية غير منفذة للسوائل الكيميائية؛ القطن والجلد بيشربوا.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "safety-068",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "الملابس المقاومة للهب (FRC) بتستخدم أساسًا في:",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "تجهيز الأغذية"
+        },
+        {
+         "option_id": "B",
+         "text": "صناعات البترول والغاز واللحام"
+        },
+        {
+         "option_id": "C",
+         "text": "التخزين المبرّد"
+        },
+        {
+         "option_id": "D",
+         "text": "المعامل"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "صناعات فيها شرار ولهب مباشر: بترول وغاز ولحام.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "ar",
+       "origin": "exam-banks",
+       "tags": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "slug": "health-and-safety"
+}

@@ -1,0 +1,5050 @@
+{
+ "key": "Ai App",
+ "name": "AI Applications",
+ "nameAr": "تطبيقات الذكاء الاصطناعي",
+ "when": "2026-12-16T16:00:00+02:00",
+ "room": "A201",
+ "past": false,
+ "primaryLang": "en",
+ "langs": {
+  "en": 141
+ },
+ "lectures": [
+  {
+   "lecture_number": 1,
+   "lecture_title": "Introduction to Artificial Intelligence",
+   "topics": [
+    {
+     "topic_name": "AI Fundamentals",
+     "questions": [
+      {
+       "question_id": "L01-Q001",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "What is Artificial Intelligence (AI)?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "The simulation of human intelligence by machines"
+        },
+        {
+         "option_id": "B",
+         "text": "The study of biological neural networks"
+        },
+        {
+         "option_id": "C",
+         "text": "A programming language for web development"
+        },
+        {
+         "option_id": "D",
+         "text": "The process of storing data in databases"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture defines Artificial Intelligence as the simulation of human intelligence by machines.",
+       "source": {
+        "lecture": "Introduction to Artificial Intelligence",
+        "topic": "AI Fundamentals",
+        "page": 6,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q002",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "Which of the following is NOT a capability required for a computer to pass the Turing Test?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Natural language processing"
+        },
+        {
+         "option_id": "B",
+         "text": "Knowledge representation"
+        },
+        {
+         "option_id": "C",
+         "text": "Computer vision"
+        },
+        {
+         "option_id": "D",
+         "text": "Automated reasoning"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "The lecture states that computer vision is required for the Total Turing Test, but not for the standard Turing Test. The standard test requires NLP, knowledge representation, automated reasoning, and machine learning.",
+       "source": {
+        "lecture": "Introduction to Artificial Intelligence",
+        "topic": "AI Fundamentals",
+        "page": 9,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q003",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "Who proposed the Turing Test?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "John McCarthy"
+        },
+        {
+         "option_id": "B",
+         "text": "Alan Turing"
+        },
+        {
+         "option_id": "C",
+         "text": "Marvin Minsky"
+        },
+        {
+         "option_id": "D",
+         "text": "Claude Shannon"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that the Turing Test was proposed by Alan Turing in 1950.",
+       "source": {
+        "lecture": "Introduction to Artificial Intelligence",
+        "topic": "AI Fundamentals",
+        "page": 9,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q004",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "What does the Total Turing Test require in addition to the standard Turing Test?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Computer vision and robotics"
+        },
+        {
+         "option_id": "B",
+         "text": "Natural language processing and machine learning"
+        },
+        {
+         "option_id": "C",
+         "text": "Knowledge representation and automated reasoning"
+        },
+        {
+         "option_id": "D",
+         "text": "Speech recognition and synthesis"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture states that the Total Turing Test needs more, specifically computer vision and robotics.",
+       "source": {
+        "lecture": "Introduction to Artificial Intelligence",
+        "topic": "AI Fundamentals",
+        "page": 9,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q005",
+       "type": "true_false",
+       "difficulty": "easy",
+       "question_text": "AI machines require sleep or breaks to function effectively.",
+       "correct_answer": false,
+       "explanation": "The lecture lists 'Machines do not require sleep or break and are able to function without stopping' as an advantage of AI.",
+       "correction": "AI machines do not require sleep or breaks and can function without stopping.",
+       "source": {
+        "lecture": "Introduction to Artificial Intelligence",
+        "topic": "AI Fundamentals",
+        "page": 16,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q006",
+       "type": "true_false",
+       "difficulty": "medium",
+       "question_text": "A disadvantage of AI is that it cannot improve with experience.",
+       "correct_answer": true,
+       "explanation": "The lecture lists 'No improvement with experience' as a disadvantage of AI.",
+       "correction": null,
+       "source": {
+        "lecture": "Introduction to Artificial Intelligence",
+        "topic": "AI Fundamentals",
+        "page": 17,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L01-Q007",
+       "type": "essay",
+       "difficulty": "hard",
+       "question_text": "Explain the Turing Test and the capabilities required for a computer to pass it.",
+       "max_score": 10,
+       "model_answer": "The Turing Test, proposed by Alan Turing in 1950, is an operational definition of intelligence. A computer passes the test if a human interrogator, after posing written questions, cannot tell whether the written responses come from a person or a computer. To pass the test, the computer needs: 1) Natural language processing to communicate successfully in English; 2) Knowledge representation to store what it knows or hears; 3) Automated reasoning to use the stored information to answer questions and draw new conclusions; 4) Machine learning to adapt to new circumstances and detect patterns. The Total Turing Test additionally requires computer vision and robotics.",
+       "grading_rubric": [
+        {
+         "criterion": "Definition of Turing Test",
+         "description": "Explains that a computer passes if a human interrogator cannot distinguish its responses from a human's.",
+         "points": 3
+        },
+        {
+         "criterion": "Natural language processing",
+         "description": "Mentions the need to communicate in English.",
+         "points": 1
+        },
+        {
+         "criterion": "Knowledge representation",
+         "description": "Mentions storing what it knows or hears.",
+         "points": 1
+        },
+        {
+         "criterion": "Automated reasoning",
+         "description": "Mentions using stored information to answer questions and draw conclusions.",
+         "points": 1
+        },
+        {
+         "criterion": "Machine learning",
+         "description": "Mentions adapting to new circumstances and detecting patterns.",
+         "points": 1
+        },
+        {
+         "criterion": "Total Turing Test",
+         "description": "Mentions computer vision and robotics as additional requirements.",
+         "points": 3
+        }
+       ],
+       "grading_notes": "Accept any accurate description of the Turing Test and its required capabilities from the lecture.",
+       "source": {
+        "lecture": "Introduction to Artificial Intelligence",
+        "topic": "AI Fundamentals",
+        "page": 9,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture_number": 2,
+   "lecture_title": "Intelligent Agents",
+   "topics": [
+    {
+     "topic_name": "Agent Fundamentals and Environments",
+     "questions": [
+      {
+       "question_id": "L02-Q001",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "What is an agent?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "A program that only stores data"
+        },
+        {
+         "option_id": "B",
+         "text": "Anything that can perceive its environment through sensors and act upon it through actuators"
+        },
+        {
+         "option_id": "C",
+         "text": "A type of hardware component"
+        },
+        {
+         "option_id": "D",
+         "text": "A database management system"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture defines an agent as anything that can be viewed as perceiving its environment through sensors and acting upon that environment through actuators.",
+       "source": {
+        "lecture": "Intelligent Agents",
+        "topic": "Agent Fundamentals and Environments",
+        "page": 3,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L02-Q002",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "What does PEAS stand for?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Perceptual Measure, Environment, Actuators, and Sensors"
+        },
+        {
+         "option_id": "B",
+         "text": "Performance Measure, Environment, Actuators, and Sensors"
+        },
+        {
+         "option_id": "C",
+         "text": "Performance Measure, Entity, Actuators, and Sensors"
+        },
+        {
+         "option_id": "D",
+         "text": "Performance Measure, Environment, Agent Function, and Sensors"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that PEAS stands for Performance measure, Environment, Actuators, Sensors.",
+       "source": {
+        "lecture": "Intelligent Agents",
+        "topic": "Agent Fundamentals and Environments",
+        "page": 11,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L02-Q003",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "Which of the following is an example of a partially observable environment?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Crossword puzzle"
+        },
+        {
+         "option_id": "B",
+         "text": "Part-picking robot"
+        },
+        {
+         "option_id": "C",
+         "text": "Poker"
+        },
+        {
+         "option_id": "D",
+         "text": "Image analysis"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "The lecture categorizes Poker as a partially observable environment because the agent does not know the cards of other players.",
+       "source": {
+        "lecture": "Intelligent Agents",
+        "topic": "Agent Fundamentals and Environments",
+        "page": 16,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L02-Q004",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "What type of agent maintains an internal state to track the world?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Simple reflex agent"
+        },
+        {
+         "option_id": "B",
+         "text": "Model-based reflex agent"
+        },
+        {
+         "option_id": "C",
+         "text": "Goal-based agent"
+        },
+        {
+         "option_id": "D",
+         "text": "Utility-based agent"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that model-based reflex agents maintain an internal state to track how the world evolves and how their actions affect the world.",
+       "source": {
+        "lecture": "Intelligent Agents",
+        "topic": "Agent Fundamentals and Environments",
+        "page": 29,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L02-Q005",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "What type of agent uses a utility function to measure success?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Simple reflex agent"
+        },
+        {
+         "option_id": "B",
+         "text": "Model-based reflex agent"
+        },
+        {
+         "option_id": "C",
+         "text": "Goal-based agent"
+        },
+        {
+         "option_id": "D",
+         "text": "Utility-based agent"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "The lecture states that utility-based agents use a utility function that maps a state onto a real number describing the associated degree of happiness, goodness, or success.",
+       "source": {
+        "lecture": "Intelligent Agents",
+        "topic": "Agent Fundamentals and Environments",
+        "page": 32,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L02-Q006",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "What is the main characteristic of a simple reflex agent?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "It maintains an internal state"
+        },
+        {
+         "option_id": "B",
+         "text": "It uses a utility function"
+        },
+        {
+         "option_id": "C",
+         "text": "It acts only on the current percept using condition-action rules"
+        },
+        {
+         "option_id": "D",
+         "text": "It can learn from experience"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "The lecture states that simple reflex agents select actions based only on the current percept, ignoring the rest of the percept history, using condition-action rules.",
+       "source": {
+        "lecture": "Intelligent Agents",
+        "topic": "Agent Fundamentals and Environments",
+        "page": 25,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L02-Q007",
+       "type": "true_false",
+       "difficulty": "medium",
+       "question_text": "A rational agent is the same as an omniscient agent.",
+       "correct_answer": false,
+       "explanation": "The lecture distinguishes rationality from omniscience. Rationality maximizes expected outcome while perfection maximizes actual outcome; omniscience is impossible in reality.",
+       "correction": "A rational agent is not the same as an omniscient agent because rationality maximizes expected outcome while omniscience maximizes actual outcome, which is impossible in reality.",
+       "source": {
+        "lecture": "Intelligent Agents",
+        "topic": "Agent Fundamentals and Environments",
+        "page": 9,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L02-Q008",
+       "type": "true_false",
+       "difficulty": "easy",
+       "question_text": "A learning agent has four components: performance element, critic, learning element, and problem generator.",
+       "correct_answer": true,
+       "explanation": "The lecture describes the learning agent with these four components.",
+       "correction": null,
+       "source": {
+        "lecture": "Intelligent Agents",
+        "topic": "Agent Fundamentals and Environments",
+        "page": 34,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L02-Q009",
+       "type": "essay",
+       "difficulty": "hard",
+       "question_text": "Compare simple reflex agents, model-based reflex agents, goal-based agents, and utility-based agents in order of increasing generality.",
+       "max_score": 10,
+       "model_answer": "1) Simple reflex agents act only on the current percept based on condition-action rules; they have no memory and are very limited. 2) Model-based reflex agents maintain an internal state that tracks how the world evolves and how their actions affect the world, allowing them to handle partially observable environments. 3) Goal-based agents use goal information to guide their actions, considering the future consequences of their actions to reach a destination. 4) Utility-based agents use a utility function to measure how happy or successful a state is, allowing them to make trade-offs between conflicting goals (e.g., speed vs. safety). All these can be turned into learning agents.",
+       "grading_rubric": [
+        {
+         "criterion": "Simple reflex agent",
+         "description": "Explains it acts on current percept using condition-action rules and has no memory.",
+         "points": 2
+        },
+        {
+         "criterion": "Model-based reflex agent",
+         "description": "Explains it maintains an internal state to track the world.",
+         "points": 3
+        },
+        {
+         "criterion": "Goal-based agent",
+         "description": "Explains it uses goal information to guide actions and considers future consequences.",
+         "points": 2
+        },
+        {
+         "criterion": "Utility-based agent",
+         "description": "Explains it uses a utility function to measure success and handle trade-offs.",
+         "points": 3
+        }
+       ],
+       "grading_notes": "Accept accurate comparisons based on the lecture's descriptions.",
+       "source": {
+        "lecture": "Intelligent Agents",
+        "topic": "Agent Fundamentals and Environments",
+        "page": 24,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture_number": 3,
+   "lecture_title": "Problem Solving by Search",
+   "topics": [
+    {
+     "topic_name": "Search Algorithms",
+     "questions": [
+      {
+       "question_id": "L03-Q001",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "What are the four components of a problem formulation?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Initial state, successor function, goal test, path cost"
+        },
+        {
+         "option_id": "B",
+         "text": "Input, output, processing, storage"
+        },
+        {
+         "option_id": "C",
+         "text": "Sensors, actuators, environment, agent"
+        },
+        {
+         "option_id": "D",
+         "text": "Data, information, knowledge, intelligence"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "The lecture defines a problem by four items: initial state, successor function, goal test, and path cost.",
+       "source": {
+        "lecture": "Problem Solving by Search",
+        "topic": "Search Algorithms",
+        "page": 10,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L03-Q002",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "Which search strategy expands the shallowest unexpanded node?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Depth-first search"
+        },
+        {
+         "option_id": "B",
+         "text": "Breadth-first search"
+        },
+        {
+         "option_id": "C",
+         "text": "Depth-limited search"
+        },
+        {
+         "option_id": "D",
+         "text": "Iterative deepening search"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that breadth-first search expands the shallowest unexpanded node.",
+       "source": {
+        "lecture": "Problem Solving by Search",
+        "topic": "Search Algorithms",
+        "page": 28,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L03-Q003",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "Which search strategy uses a LIFO queue?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Breadth-first search"
+        },
+        {
+         "option_id": "B",
+         "text": "Depth-first search"
+        },
+        {
+         "option_id": "C",
+         "text": "Uniform-cost search"
+        },
+        {
+         "option_id": "D",
+         "text": "A* search"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that depth-first search is implemented with a LIFO queue, i.e., put successors at front.",
+       "source": {
+        "lecture": "Problem Solving by Search",
+        "topic": "Search Algorithms",
+        "page": 33,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L03-Q004",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "What is the space complexity of Breadth-First Search?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "O(b)"
+        },
+        {
+         "option_id": "B",
+         "text": "O(b^d)"
+        },
+        {
+         "option_id": "C",
+         "text": "O(b^{d+1})"
+        },
+        {
+         "option_id": "D",
+         "text": "O(bm)"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "The lecture states that the space complexity of BFS is O(b^{d+1}) because it keeps every node in memory.",
+       "source": {
+        "lecture": "Problem Solving by Search",
+        "topic": "Search Algorithms",
+        "page": 32,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L03-Q005",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "What is the evaluation function for A* search?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "f(n) = h(n)"
+        },
+        {
+         "option_id": "B",
+         "text": "f(n) = g(n)"
+        },
+        {
+         "option_id": "C",
+         "text": "f(n) = g(n) + h(n)"
+        },
+        {
+         "option_id": "D",
+         "text": "f(n) = g(n) - h(n)"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "The lecture states that A* search uses the evaluation function f(n) = g(n) + h(n), where g(n) is the cost to reach n and h(n) is the estimated cost from n to goal.",
+       "source": {
+        "lecture": "Problem Solving by Search",
+        "topic": "Search Algorithms",
+        "page": 73,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L03-Q006",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "Which search algorithm is complete and optimal if step costs are equal?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Depth-first search"
+        },
+        {
+         "option_id": "B",
+         "text": "Breadth-first search"
+        },
+        {
+         "option_id": "C",
+         "text": "Greedy best-first search"
+        },
+        {
+         "option_id": "D",
+         "text": "Depth-limited search"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that breadth-first search is complete (if b is finite) and optimal (if cost = 1 per step).",
+       "source": {
+        "lecture": "Problem Solving by Search",
+        "topic": "Search Algorithms",
+        "page": 32,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L03-Q007",
+       "type": "true_false",
+       "difficulty": "easy",
+       "question_text": "Depth-first search is optimal.",
+       "correct_answer": false,
+       "explanation": "The lecture states that the optimality of depth-first search is 'No'.",
+       "correction": "Depth-first search is not optimal.",
+       "source": {
+        "lecture": "Problem Solving by Search",
+        "topic": "Search Algorithms",
+        "page": 45,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L03-Q008",
+       "type": "true_false",
+       "difficulty": "medium",
+       "question_text": "Greedy best-first search is complete and optimal.",
+       "correct_answer": false,
+       "explanation": "The lecture states that greedy best-first search is neither complete (can get stuck in loops) nor optimal.",
+       "correction": "Greedy best-first search is neither complete nor optimal.",
+       "source": {
+        "lecture": "Problem Solving by Search",
+        "topic": "Search Algorithms",
+        "page": 72,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L03-Q009",
+       "type": "essay",
+       "difficulty": "hard",
+       "question_text": "Compare Breadth-First Search and Depth-First Search in terms of completeness, optimality, time complexity, and space complexity.",
+       "max_score": 10,
+       "model_answer": "Breadth-First Search (BFS): Complete? Yes (if b is finite). Optimal? Yes (if cost = 1 per step). Time? O(b^{d+1}). Space? O(b^{d+1}) (keeps every node in memory). Depth-First Search (DFS): Complete? No (fails in infinite-depth spaces or spaces with loops, can be modified to be complete in finite spaces). Optimal? No. Time? O(b^m) (terrible if maximum depth m is much larger than solution depth d). Space? O(bm), linear space (stores single path with unexpanded siblings).",
+       "grading_rubric": [
+        {
+         "criterion": "BFS completeness and optimality",
+         "description": "States BFS is complete (if b finite) and optimal (if step cost = 1).",
+         "points": 2
+        },
+        {
+         "criterion": "BFS time and space",
+         "description": "States BFS time is O(b^{d+1}) and space is O(b^{d+1}).",
+         "points": 3
+        },
+        {
+         "criterion": "DFS completeness and optimality",
+         "description": "States DFS is not complete and not optimal.",
+         "points": 2
+        },
+        {
+         "criterion": "DFS time and space",
+         "description": "States DFS time is O(b^m) and space is O(bm).",
+         "points": 3
+        }
+       ],
+       "grading_notes": "Accept accurate descriptions from the lecture's summary table.",
+       "source": {
+        "lecture": "Problem Solving by Search",
+        "topic": "Search Algorithms",
+        "page": 54,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture_number": 4,
+   "lecture_title": "Rule-Based Expert Systems",
+   "topics": [
+    {
+     "topic_name": "Expert Systems and Inference",
+     "questions": [
+      {
+       "question_id": "L04-Q001",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "What is a rule in AI?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "A sequence of random instructions"
+        },
+        {
+         "option_id": "B",
+         "text": "An IF-THEN structure that relates given information to an action"
+        },
+        {
+         "option_id": "C",
+         "text": "A type of database query"
+        },
+        {
+         "option_id": "D",
+         "text": "A hardware component"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture defines a rule as an IF-THEN structure that relates given information or facts in the IF part to some action in the THEN part.",
+       "source": {
+        "lecture": "Rule-Based Expert Systems",
+        "topic": "Expert Systems and Inference",
+        "page": 4,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L04-Q002",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "What is the IF part of a rule called?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Consequent"
+        },
+        {
+         "option_id": "B",
+         "text": "Antecedent"
+        },
+        {
+         "option_id": "C",
+         "text": "Conclusion"
+        },
+        {
+         "option_id": "D",
+         "text": "Action"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that the IF part is called the antecedent (premise or condition) and the THEN part is called the consequent (conclusion or action).",
+       "source": {
+        "lecture": "Rule-Based Expert Systems",
+        "topic": "Expert Systems and Inference",
+        "page": 4,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L04-Q003",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "Which component of a rule-based expert system carries out the reasoning?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Knowledge base"
+        },
+        {
+         "option_id": "B",
+         "text": "Database"
+        },
+        {
+         "option_id": "C",
+         "text": "Inference engine"
+        },
+        {
+         "option_id": "D",
+         "text": "User interface"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "The lecture states that the inference engine carries out the reasoning whereby the expert system reaches a solution.",
+       "source": {
+        "lecture": "Rule-Based Expert Systems",
+        "topic": "Expert Systems and Inference",
+        "page": 19,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L04-Q004",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "What is forward chaining?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Goal-driven reasoning"
+        },
+        {
+         "option_id": "B",
+         "text": "Data-driven reasoning"
+        },
+        {
+         "option_id": "C",
+         "text": "Backward reasoning"
+        },
+        {
+         "option_id": "D",
+         "text": "Random reasoning"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that forward chaining is the data-driven reasoning. The reasoning starts from the known data and proceeds forward with that data.",
+       "source": {
+        "lecture": "Rule-Based Expert Systems",
+        "topic": "Expert Systems and Inference",
+        "page": 30,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L04-Q005",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "What is backward chaining?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Data-driven reasoning"
+        },
+        {
+         "option_id": "B",
+         "text": "Goal-driven reasoning"
+        },
+        {
+         "option_id": "C",
+         "text": "Forward reasoning"
+        },
+        {
+         "option_id": "D",
+         "text": "Random reasoning"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that backward chaining is the goal-driven reasoning. The inference engine has a goal and attempts to find the evidence to prove it.",
+       "source": {
+        "lecture": "Rule-Based Expert Systems",
+        "topic": "Expert Systems and Inference",
+        "page": 33,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L04-Q006",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "Which method of conflict resolution fires the rule that uses the data most recently entered in the database?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Fire the rule with the highest priority"
+        },
+        {
+         "option_id": "B",
+         "text": "Fire the most specific rule"
+        },
+        {
+         "option_id": "C",
+         "text": "Fire the rule that uses the most recently entered data"
+        },
+        {
+         "option_id": "D",
+         "text": "Fire the rule with the longest antecedent"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "The lecture states that one method for conflict resolution is to fire the rule that uses the data most recently entered in the database, relying on time tags attached to each fact.",
+       "source": {
+        "lecture": "Rule-Based Expert Systems",
+        "topic": "Expert Systems and Inference",
+        "page": 41,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L04-Q007",
+       "type": "true_false",
+       "difficulty": "easy",
+       "question_text": "Rule-based expert systems can learn from experience like human experts.",
+       "correct_answer": false,
+       "explanation": "The lecture lists 'Inability to learn' as a disadvantage of rule-based expert systems. They do not have the ability to learn from experience, unlike human experts.",
+       "correction": "Rule-based expert systems cannot learn from experience like human experts; the knowledge engineer is responsible for revising and maintaining the system.",
+       "source": {
+        "lecture": "Rule-Based Expert Systems",
+        "topic": "Expert Systems and Inference",
+        "page": 47,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L04-Q008",
+       "type": "true_false",
+       "difficulty": "medium",
+       "question_text": "In forward chaining, the inference engine starts with a goal and finds evidence to prove it.",
+       "correct_answer": false,
+       "explanation": "Forward chaining is data-driven; it starts from known data and proceeds forward. Backward chaining starts with a goal and finds evidence to prove it.",
+       "correction": "In backward chaining, the inference engine starts with a goal and finds evidence to prove it. Forward chaining starts from known data.",
+       "source": {
+        "lecture": "Rule-Based Expert Systems",
+        "topic": "Expert Systems and Inference",
+        "page": 30,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L04-Q009",
+       "type": "essay",
+       "difficulty": "hard",
+       "question_text": "Explain the difference between forward chaining and backward chaining, and when each should be used.",
+       "max_score": 10,
+       "model_answer": "Forward chaining is data-driven reasoning. The reasoning starts from the known data and proceeds forward with that data. Each time only the topmost rule is executed, adding a new fact to the database. The match-fire cycle stops when no further rules can be fired. It is used when an expert first needs to gather some information and then tries to infer from it whatever can be inferred. Backward chaining is goal-driven reasoning. The expert system has the goal (a hypothetical solution) and the inference engine attempts to find the evidence to prove it. The knowledge base is searched for rules that have the desired solution in their THEN parts, and subgoals are set up to prove the IF parts. It is used when an expert begins with a hypothetical solution and then attempts to find facts to prove it.",
+       "grading_rubric": [
+        {
+         "criterion": "Forward chaining definition",
+         "description": "Explains it is data-driven, starts from known data and infers forward.",
+         "points": 3
+        },
+        {
+         "criterion": "Backward chaining definition",
+         "description": "Explains it is goal-driven, starts with a goal and finds evidence to prove it.",
+         "points": 3
+        },
+        {
+         "criterion": "When to use forward chaining",
+         "description": "States it is used when gathering information and inferring from it.",
+         "points": 2
+        },
+        {
+         "criterion": "When to use backward chaining",
+         "description": "States it is used when starting with a hypothetical solution and finding facts to prove it.",
+         "points": 2
+        }
+       ],
+       "grading_notes": "Accept any accurate explanation based on the lecture's descriptions.",
+       "source": {
+        "lecture": "Rule-Based Expert Systems",
+        "topic": "Expert Systems and Inference",
+        "page": 36,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture_number": 5,
+   "lecture_title": "Fuzzy Logic",
+   "topics": [
+    {
+     "topic_name": "Fuzzy Sets and Logic",
+     "questions": [
+      {
+       "question_id": "L05-Q001",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "What is the form of fuzzy logic?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Two-valued logic"
+        },
+        {
+         "option_id": "B",
+         "text": "Crisp set logic"
+        },
+        {
+         "option_id": "C",
+         "text": "Many-valued logic"
+        },
+        {
+         "option_id": "D",
+         "text": "Binary set logic"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "The lecture states that fuzzy logic is a form of many-valued logic.",
+       "source": {
+        "lecture": "Fuzzy Logic",
+        "topic": "Fuzzy Sets and Logic",
+        "page": 31,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L05-Q002",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "What is the truth value of traditional set theory?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Between 0 and 1"
+        },
+        {
+         "option_id": "B",
+         "text": "Either 0 or 1"
+        },
+        {
+         "option_id": "C",
+         "text": "Any real number"
+        },
+        {
+         "option_id": "D",
+         "text": "Negative values"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that the truth values of traditional set theory are either 0 or 1, while fuzzy set theory is between 0 and 1.",
+       "source": {
+        "lecture": "Fuzzy Logic",
+        "topic": "Fuzzy Sets and Logic",
+        "page": 31,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L05-Q003",
+       "type": "mcq",
+       "difficulty": "medium",
+       "question_text": "What are hedges in fuzzy logic?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Mathematical operators like addition and subtraction"
+        },
+        {
+         "option_id": "B",
+         "text": "Linguistic operators like 'very' and 'somewhat'"
+        },
+        {
+         "option_id": "C",
+         "text": "Boolean operators like AND and OR"
+        },
+        {
+         "option_id": "D",
+         "text": "Logical operators like implication"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that there are other operators, more linguistic in nature, called hedges, that can be applied to fuzzy set theory.",
+       "source": {
+        "lecture": "Fuzzy Logic",
+        "topic": "Fuzzy Sets and Logic",
+        "page": 32,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L05-Q004",
+       "type": "mcq",
+       "difficulty": "easy",
+       "question_text": "How is fuzzy logic usually represented?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "IF-THEN-ELSE rules"
+        },
+        {
+         "option_id": "B",
+         "text": "IF-THEN rules"
+        },
+        {
+         "option_id": "C",
+         "text": "Both IF-THEN-ELSE rules and IF-THEN rules"
+        },
+        {
+         "option_id": "D",
+         "text": "None of the mentioned"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "The lecture states that fuzzy logic is usually represented as IF-THEN rules.",
+       "source": {
+        "lecture": "Fuzzy Logic",
+        "topic": "Fuzzy Sets and Logic",
+        "page": 33,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L05-Q005",
+       "type": "true_false",
+       "difficulty": "easy",
+       "question_text": "Fuzzy logic uses only binary values 0 and 1.",
+       "correct_answer": false,
+       "explanation": "Fuzzy logic uses values between 0 and 1, not just 0 and 1. Traditional set theory uses binary values.",
+       "correction": "Fuzzy logic uses values between 0 and 1, whereas traditional set theory uses binary values 0 and 1.",
+       "source": {
+        "lecture": "Fuzzy Logic",
+        "topic": "Fuzzy Sets and Logic",
+        "page": 31,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      },
+      {
+       "question_id": "L05-Q006",
+       "type": "essay",
+       "difficulty": "medium",
+       "question_text": "Explain fuzzy logic and its operators as presented in the lecture.",
+       "max_score": 10,
+       "model_answer": "Fuzzy logic is a form of many-valued logic where the truth values are between 0 and 1, unlike traditional set theory which uses either 0 or 1. The values of set membership are represented by the degree of truth. Fuzzy set theory defines fuzzy operators such as AND, OR, and NOT. There are also other operators, more linguistic in nature, called hedges, that can be applied to fuzzy set theory. Fuzzy logic is usually represented as IF-THEN rules.",
+       "grading_rubric": [
+        {
+         "criterion": "Definition of fuzzy logic",
+         "description": "Explains it is many-valued logic with truth values between 0 and 1.",
+         "points": 3
+        },
+        {
+         "criterion": "Fuzzy operators",
+         "description": "Lists AND, OR, and NOT as fuzzy operators.",
+         "points": 3
+        },
+        {
+         "criterion": "Hedges",
+         "description": "Explains hedges as linguistic operators.",
+         "points": 2
+        },
+        {
+         "criterion": "Representation",
+         "description": "States fuzzy logic is represented as IF-THEN rules.",
+         "points": 2
+        }
+       ],
+       "grading_notes": "Accept accurate descriptions based on the lecture.",
+       "source": {
+        "lecture": "Fuzzy Logic",
+        "topic": "Fuzzy Sets and Logic",
+        "page": 31,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture_number": 6,
+   "lecture_title": "Added practice",
+   "topics": [
+    {
+     "topic_name": "Added practice",
+     "questions": [
+      {
+       "question_id": "aiapps-001",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which agent deals with happy and unhappy states?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Simple reflex agent"
+        },
+        {
+         "option_id": "B",
+         "text": "Model based agent"
+        },
+        {
+         "option_id": "C",
+         "text": "Learning agent"
+        },
+        {
+         "option_id": "D",
+         "text": "Utility based agent"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "دالة المنفعة (Utility) بتحوّل الحالة لرقم يعبّر عن درجة «السعادة» أو النجاح.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-002",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which action sequences are used to achieve the agent’s goal?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Search"
+        },
+        {
+         "option_id": "B",
+         "text": "Plan"
+        },
+        {
+         "option_id": "C",
+         "text": "Retrieve"
+        },
+        {
+         "option_id": "D",
+         "text": "Both Search & Plan"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الوكيل الموجّه بالهدف بيستخدم البحث والتخطيط للوصول لهدفه.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-003",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Rational agent is the one who always does the right thing.",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "True"
+        },
+        {
+         "option_id": "B",
+         "text": "False"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "الوكيل الرشيد بيختار الفعل اللي بيعظّم مقياس الأداء على ضوء اللي عرفه.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-004",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What could possibly be the environment of a Satellite Image Analysis System?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Computers in space and earth"
+        },
+        {
+         "option_id": "B",
+         "text": "Image categorization techniques"
+        },
+        {
+         "option_id": "C",
+         "text": "Statistical data on image pixel intensity value and histograms"
+        },
+        {
+         "option_id": "D",
+         "text": "All of the mentioned"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "البيئة اللي بيحسها النظام هي بيانات الصورة نفسها (شدّة البيكسلات والهيستوجرام). لو دكتورك قال (a) امشي وراه — السؤال ده فيه لبس.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-005",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Categorize Crossword puzzle is",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Fully Observable"
+        },
+        {
+         "option_id": "B",
+         "text": "partially Observable"
+        },
+        {
+         "option_id": "C",
+         "text": "All of the mentioned"
+        },
+        {
+         "option_id": "D",
+         "text": "None of the mentioned"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "جدول الكلمات كله ظاهر قدامك، فمفيش معلومة مخفية.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-006",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "The game of Poker is a single agent.",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "True"
+        },
+        {
+         "option_id": "B",
+         "text": "False"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "البوكر فيه لاعبين تانيين ← بيئة متعددة الوكلاء (Multi-agent).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-007",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "An agent is composed of ________",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Architecture"
+        },
+        {
+         "option_id": "B",
+         "text": "Agent Function"
+        },
+        {
+         "option_id": "C",
+         "text": "Perception Sequence"
+        },
+        {
+         "option_id": "D",
+         "text": "Architecture and Program"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "السلايد: agent = architecture + program .",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-008",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "An AI system is composed of?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "agent"
+        },
+        {
+         "option_id": "B",
+         "text": "environment"
+        },
+        {
+         "option_id": "C",
+         "text": "Both A and B"
+        },
+        {
+         "option_id": "D",
+         "text": "None of the Above"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "النظام الذكي = وكيل + بيئة بيتفاعل معاها.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-009",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What is the full form of PEAS?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Perceptual Measure, Environment, Actuators, and Sensors"
+        },
+        {
+         "option_id": "B",
+         "text": "Performance Measure, Environment, Actuators, and Sensors"
+        },
+        {
+         "option_id": "C",
+         "text": "Performance Measure, Entity, Actuators, and Sensors"
+        },
+        {
+         "option_id": "D",
+         "text": "Performance Measure, Environment, Agent Function, and Sensors"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "دي الحاجات الأربعة اللي بنوصف بيها مهمة الوكيل.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-010",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which of the following is not Properties of Environment?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Discrete / Continuous"
+        },
+        {
+         "option_id": "B",
+         "text": "Static / Dynamic"
+        },
+        {
+         "option_id": "C",
+         "text": "Deterministic / Non-deterministic"
+        },
+        {
+         "option_id": "D",
+         "text": "No agent / Multiple agents"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "الخاصية الصح «Single agent / Multi-agent»، فصيغة «No agent» مش من خصائص البيئة.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-011",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Chess is example of which properties?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Discrete"
+        },
+        {
+         "option_id": "B",
+         "text": "Continuous"
+        },
+        {
+         "option_id": "C",
+         "text": "Episodic"
+        },
+        {
+         "option_id": "D",
+         "text": "Non-deterministic"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "الشطرنج: حركات محدودة ومعدودة ← منفصل (Discrete)، وكل السلايد بيصنّفه Discrete.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-012",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which is used to improve the agents performance?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Perceiving"
+        },
+        {
+         "option_id": "B",
+         "text": "Learning"
+        },
+        {
+         "option_id": "C",
+         "text": "Observing"
+        },
+        {
+         "option_id": "D",
+         "text": "None of the mentioned"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "التعلّم هو اللي بيعدّل عنصر الأداء ويحسّنه.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-013",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "External actions of the agent is selected by __________elements",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Perceive"
+        },
+        {
+         "option_id": "B",
+         "text": "Performance"
+        },
+        {
+         "option_id": "C",
+         "text": "Learning"
+        },
+        {
+         "option_id": "D",
+         "text": "Actuator"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "السلايد: الـ Performance element هو الوكيل نفسه اللي بيختار الأفعال الخارجية، والـ Learning element بيعدّله.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-014",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What is the main task of a problem-solving agent?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Solve the given problem and reach to goal"
+        },
+        {
+         "option_id": "B",
+         "text": "To find out which sequence of action will get it to the goal state"
+        },
+        {
+         "option_id": "C",
+         "text": "All of the mentioned"
+        },
+        {
+         "option_id": "D",
+         "text": "None of the mentioned"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "بيحل المشكلة ويوصل للهدف، وبيعرف تسلسل الأفعال اللي بيوصله.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-015",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "A search algorithm takes _________ as an input and returns ________ as an output.",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Input, output"
+        },
+        {
+         "option_id": "B",
+         "text": "Problem, solution"
+        },
+        {
+         "option_id": "C",
+         "text": "Solution, problem"
+        },
+        {
+         "option_id": "D",
+         "text": "Parameters, sequence of actions"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "مدخلاته المشكلة (حالة + أفعال + هدف + تكلفة) ومخرجاته الحل = مسار أفعال.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-016",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which of the following is considered as the most powerful AI agent?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Simple based reflex agent"
+        },
+        {
+         "option_id": "B",
+         "text": "Model based reflex agent"
+        },
+        {
+         "option_id": "C",
+         "text": "Goal based agent"
+        },
+        {
+         "option_id": "D",
+         "text": "Utility based agent"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "الأقوى في الترتيب لأنه بيقارن بدائل بمقياس منفعة.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-017",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which of the following is a valid AI agent type?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Simple based Reflex agent"
+        },
+        {
+         "option_id": "B",
+         "text": "Model Based Reflex Agent"
+        },
+        {
+         "option_id": "C",
+         "text": "Goal Based Agent"
+        },
+        {
+         "option_id": "D",
+         "text": "All of the above"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "الثلاثة كلهم أنواع صحيحة من الوكلاء.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-018",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Depth-First Search is implemented in recursion with _______ data structure.",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "LIFO"
+        },
+        {
+         "option_id": "B",
+         "text": "LILO"
+        },
+        {
+         "option_id": "C",
+         "text": "FIFO"
+        },
+        {
+         "option_id": "D",
+         "text": "FILO"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "DFS = LIFO (Stack)، وBFS = FIFO (Queue).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-019",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What is disadvantage of Greedy Best First Search?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "This algorithm is neither complete, nor optimal."
+        },
+        {
+         "option_id": "B",
+         "text": "It can get stuck in loops. It is not optimal."
+        },
+        {
+         "option_id": "C",
+         "text": "There can be multiple long paths with the cost ≤ C*"
+        },
+        {
+         "option_id": "D",
+         "text": "may not terminate and go on infinitely on one path"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "السلايد: غير مكتمل (مثال Iasi←Neamt←Iasi) وغير أمثل.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-020",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "The process of removing detail from a given state representation is called ______",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Extraction"
+        },
+        {
+         "option_id": "B",
+         "text": "Abstraction"
+        },
+        {
+         "option_id": "C",
+         "text": "Information Retrieval"
+        },
+        {
+         "option_id": "D",
+         "text": "Mining of data"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "التجريد: تمثيل أبسط للحالة الحقيقية عشان البحث يبقى ممكن.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-021",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What is the heuristic function of greedy best-first search?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "f(n) != h(n)"
+        },
+        {
+         "option_id": "B",
+         "text": "f(n) < h(n)"
+        },
+        {
+         "option_id": "C",
+         "text": "f(n) = h(n)"
+        },
+        {
+         "option_id": "D",
+         "text": "f(n) > h(n)"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "Greedy بيستخدم h بس، وA* بيستخدم g + h.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-022",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "A* algorithm is based on __________",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Breadth-First-Search"
+        },
+        {
+         "option_id": "B",
+         "text": "Depth-First-Search"
+        },
+        {
+         "option_id": "C",
+         "text": "Uniform Cost Search"
+        },
+        {
+         "option_id": "D",
+         "text": "Best-First-Search"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "السلايد: A* حالة خاصة من Best-first search بـ f = g + h.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-023",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What is the space complexity of Depth-first search?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "O(b)"
+        },
+        {
+         "option_id": "B",
+         "text": "O(bl)"
+        },
+        {
+         "option_id": "C",
+         "text": "O(m)"
+        },
+        {
+         "option_id": "D",
+         "text": "O(bm)"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "نفس السؤال ٨ بصيغة O الكبيرة — الإجابة O(bm).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-024",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which search algorithm imposes a fixed depth limit on nodes?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Depth-limited search"
+        },
+        {
+         "option_id": "B",
+         "text": "Depth-first search"
+        },
+        {
+         "option_id": "C",
+         "text": "Iterative deepening search"
+        },
+        {
+         "option_id": "D",
+         "text": "Bidirectional search"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "DFS بحد أقصى للعمق l، فبيحل مشكلة الحلقات اللانهائية.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-025",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which search implements stack operation for searching the states?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Depth-limited search"
+        },
+        {
+         "option_id": "B",
+         "text": "Depth-first search"
+        },
+        {
+         "option_id": "C",
+         "text": "Breadth-first search"
+        },
+        {
+         "option_id": "D",
+         "text": "None of the mentioned"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "DFS بيستخدم LIFO = Stack.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-026",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which is used to improve the performance of heuristic search?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Quality of nodes"
+        },
+        {
+         "option_id": "B",
+         "text": "Quality of heuristic function"
+        },
+        {
+         "option_id": "C",
+         "text": "Simple form of nodes"
+        },
+        {
+         "option_id": "D",
+         "text": "None of the mentioned"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "كل ما الـ h أدق، البحث أسرع.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-027",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Heuristic function h(n) is ________",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Lowest path cost"
+        },
+        {
+         "option_id": "B",
+         "text": "Cheapest path from root to goal node"
+        },
+        {
+         "option_id": "C",
+         "text": "Estimated cost of cheapest path from root to goal node"
+        },
+        {
+         "option_id": "D",
+         "text": "Average path cost"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "h(n) = التقدير المتوقع لأقل تكلفة من العقدة للهدف.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-028",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What is the evaluation function in A* approach?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Heuristic function"
+        },
+        {
+         "option_id": "B",
+         "text": "Path cost from start node to current node"
+        },
+        {
+         "option_id": "C",
+         "text": "Path cost from start node to current node + Heuristic cost"
+        },
+        {
+         "option_id": "D",
+         "text": "Average of Path cost from start node to current node and Heuristic cost Chapter 4"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "f(n) = g(n) + h(n).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-029",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "The values of the set membership is represented by ___________",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Discrete Set"
+        },
+        {
+         "option_id": "B",
+         "text": "Degree of truth"
+        },
+        {
+         "option_id": "C",
+         "text": "Probabilities"
+        },
+        {
+         "option_id": "D",
+         "text": "Both Degree of truth & Probabilities"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "عضوية العنصر بتتعبّر بدرجة صدق (Membership value) بين ٠ و١.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-030",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Fuzzy logic is usually represented as ___________",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "IF-THEN-ELSE rules"
+        },
+        {
+         "option_id": "B",
+         "text": "IF-THEN rules"
+        },
+        {
+         "option_id": "C",
+         "text": "Both IF-THEN-ELSE rules & IF-THEN rules"
+        },
+        {
+         "option_id": "D",
+         "text": "None of the mentioned"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "قواعد IF-THEN هي الشكل الأساسي للتمثيل.",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-031",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What action to take when IF (temperature=Warm) AND (target=Warm) THEN?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Heat"
+        },
+        {
+         "option_id": "B",
+         "text": "No_Change"
+        },
+        {
+         "option_id": "C",
+         "text": "Cool"
+        },
+        {
+         "option_id": "D",
+         "text": "None of the Above"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "الحرارة والهدف الاتنين دافيين ← مفيش حاجة تعملها (مش تسخين ومش تبريد).",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": []
+      },
+      {
+       "question_id": "aiapps-032",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "If Age is 25, what value does AgePlusTen contain for that row?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "35"
+        },
+        {
+         "option_id": "B",
+         "text": "15"
+        },
+        {
+         "option_id": "C",
+         "text": "10"
+        },
+        {
+         "option_id": "D",
+         "text": "25"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-033",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which NLP technique reduces words to their root forms?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Stemming"
+        },
+        {
+         "option_id": "B",
+         "text": "Parsing"
+        },
+        {
+         "option_id": "C",
+         "text": "POS Tagging"
+        },
+        {
+         "option_id": "D",
+         "text": "Tokenization"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-034",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What does GUI stand for?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Command-Line Interface"
+        },
+        {
+         "option_id": "B",
+         "text": "Graphical User Interface"
+        },
+        {
+         "option_id": "C",
+         "text": "Automatic Speech Recognition"
+        },
+        {
+         "option_id": "D",
+         "text": "Natural Language Toolkit"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-035",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which TTS application converts written stories into narration?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Automatic Captions"
+        },
+        {
+         "option_id": "B",
+         "text": "Call Centers"
+        },
+        {
+         "option_id": "C",
+         "text": "Audiobooks"
+        },
+        {
+         "option_id": "D",
+         "text": "Voice Search"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-036",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What does tts.save(\"speech.mp3\") do in gTTS?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Plays the audio automatically"
+        },
+        {
+         "option_id": "B",
+         "text": "Loads the Base model"
+        },
+        {
+         "option_id": "C",
+         "text": "Saves the generated speech"
+        },
+        {
+         "option_id": "D",
+         "text": "Records the user's voice"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-037",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What does the POS tag NNP represent?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Present participle"
+        },
+        {
+         "option_id": "B",
+         "text": "Proper noun, singular"
+        },
+        {
+         "option_id": "C",
+         "text": "Adjective"
+        },
+        {
+         "option_id": "D",
+         "text": "Sentence ending"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-038",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which technique predicts a numerical value?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Classification"
+        },
+        {
+         "option_id": "B",
+         "text": "Regression"
+        },
+        {
+         "option_id": "C",
+         "text": "Clustering"
+        },
+        {
+         "option_id": "D",
+         "text": "Dimension Reduction"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-039",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "A Slider has step=5 and value=0. What is the next higher value?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "10"
+        },
+        {
+         "option_id": "B",
+         "text": "50"
+        },
+        {
+         "option_id": "C",
+         "text": "1"
+        },
+        {
+         "option_id": "D",
+         "text": "5"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-040",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which argument sets the name displayed above the whole Gradio app?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "label"
+        },
+        {
+         "option_id": "B",
+         "text": "choices"
+        },
+        {
+         "option_id": "C",
+         "text": "step"
+        },
+        {
+         "option_id": "D",
+         "text": "title"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-041",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which library is used for microphone input in the advanced ASR code?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "gTTS"
+        },
+        {
+         "option_id": "B",
+         "text": "pandas"
+        },
+        {
+         "option_id": "C",
+         "text": "sounddevice"
+        },
+        {
+         "option_id": "D",
+         "text": "nltk"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-042",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "In the studied sentiment code, no word matches either word list. What is the result?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Positive"
+        },
+        {
+         "option_id": "B",
+         "text": "Neutral"
+        },
+        {
+         "option_id": "C",
+         "text": "Negative"
+        },
+        {
+         "option_id": "D",
+         "text": "NNP"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ],
+       "note": "الترجيح على فرع «ولا كلمة اتطابقت» في كود المشاعر بيرجّع محايد؛ لو الكود في اللاب مفيهوش فرع تالت الإجابة تتغير."
+      },
+      {
+       "question_id": "aiapps-043",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "The Studio receives only spaces as text. What happens?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "An error message appears"
+        },
+        {
+         "option_id": "B",
+         "text": "A blank MP3 is generated"
+        },
+        {
+         "option_id": "C",
+         "text": "The voice changes"
+        },
+        {
+         "option_id": "D",
+         "text": "The pitch increases"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-044",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which approach learns features automatically from raw data?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Deep Learning"
+        },
+        {
+         "option_id": "B",
+         "text": "Manual feature selection"
+        },
+        {
+         "option_id": "C",
+         "text": "Data sorting"
+        },
+        {
+         "option_id": "D",
+         "text": "Data cleaning"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-045",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Whisper can translate speech into which language?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Arabic"
+        },
+        {
+         "option_id": "B",
+         "text": "No language"
+        },
+        {
+         "option_id": "C",
+         "text": "English"
+        },
+        {
+         "option_id": "D",
+         "text": "Both Arabic and English as target languages"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-046",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "An Edge-TTS user wants a louder voice. Which setting should increase?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "rate"
+        },
+        {
+         "option_id": "B",
+         "text": "pitch"
+        },
+        {
+         "option_id": "C",
+         "text": "volume"
+        },
+        {
+         "option_id": "D",
+         "text": "voice"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-047",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What does choices specify in the Studio Dropdown?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Audio volume"
+        },
+        {
+         "option_id": "B",
+         "text": "Application title"
+        },
+        {
+         "option_id": "C",
+         "text": "Available voice options"
+        },
+        {
+         "option_id": "D",
+         "text": "Number of text lines"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-048",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which button does gr.Interface() provide to run its function?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Flag"
+        },
+        {
+         "option_id": "B",
+         "text": "Clear"
+        },
+        {
+         "option_id": "C",
+         "text": "Download"
+        },
+        {
+         "option_id": "D",
+         "text": "Submit"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-049",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which expression displays the last five rows?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "dataset.shape"
+        },
+        {
+         "option_id": "B",
+         "text": "dataset.head(5)"
+        },
+        {
+         "option_id": "C",
+         "text": "dataset.info()"
+        },
+        {
+         "option_id": "D",
+         "text": "dataset.tail()"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ],
+       "note": "head(5) بتعرض أول خمس صفوف، وtail() بتعرض آخر خمسة."
+      },
+      {
+       "question_id": "aiapps-050",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which method removes rows containing missing values?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "drop_duplicates()"
+        },
+        {
+         "option_id": "B",
+         "text": "value_counts()"
+        },
+        {
+         "option_id": "C",
+         "text": "fillna()"
+        },
+        {
+         "option_id": "D",
+         "text": "dropna()"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-051",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which online service does gTTS use?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "OpenAI Whisper"
+        },
+        {
+         "option_id": "B",
+         "text": "Google Translate TTS"
+        },
+        {
+         "option_id": "C",
+         "text": "Teachable Machine"
+        },
+        {
+         "option_id": "D",
+         "text": "Microsoft Edge TTS"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-052",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which Interface argument collects user values?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "fn"
+        },
+        {
+         "option_id": "B",
+         "text": "inputs"
+        },
+        {
+         "option_id": "C",
+         "text": "title"
+        },
+        {
+         "option_id": "D",
+         "text": "outputs"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-053",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "The greeting function returns \"Welcome \" + name. What appears for name=\"Ali\"?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Ali"
+        },
+        {
+         "option_id": "B",
+         "text": "Ali Welcome"
+        },
+        {
+         "option_id": "C",
+         "text": "Welcome Ali"
+        },
+        {
+         "option_id": "D",
+         "text": "Welcome name"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-054",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "In the studied Dropdown, what does value specify?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "The output label"
+        },
+        {
+         "option_id": "B",
+         "text": "All voice choices"
+        },
+        {
+         "option_id": "C",
+         "text": "The slider step"
+        },
+        {
+         "option_id": "D",
+         "text": "Initially selected voice"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-055",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What does Deep Learning use to learn complex patterns?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "MP3 files only"
+        },
+        {
+         "option_id": "B",
+         "text": "Manual labels only"
+        },
+        {
+         "option_id": "C",
+         "text": "CSV files only"
+        },
+        {
+         "option_id": "D",
+         "text": "Multi-layer neural networks"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-056",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which ASR step records sound waves using a microphone?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Audio Capture"
+        },
+        {
+         "option_id": "B",
+         "text": "Feature Extraction"
+        },
+        {
+         "option_id": "C",
+         "text": "Decoding & Output"
+        },
+        {
+         "option_id": "D",
+         "text": "Language Modeling"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-057",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What does tempfile.gettempdir() identify in the Studio function?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Temporary folder"
+        },
+        {
+         "option_id": "B",
+         "text": "Audio rate"
+        },
+        {
+         "option_id": "C",
+         "text": "Input text"
+        },
+        {
+         "option_id": "D",
+         "text": "Selected speaker"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-058",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Whisper returns a result. Which expression displays only the recognized text when printed?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "\"audio.mp3\""
+        },
+        {
+         "option_id": "B",
+         "text": "whisper.load_model(\"base\")"
+        },
+        {
+         "option_id": "C",
+         "text": "result[\"text\"]"
+        },
+        {
+         "option_id": "D",
+         "text": "model"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-059",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which attribute displays the names of the columns?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "dataset.shape"
+        },
+        {
+         "option_id": "B",
+         "text": "dataset.tail()"
+        },
+        {
+         "option_id": "C",
+         "text": "dataset.dtypes"
+        },
+        {
+         "option_id": "D",
+         "text": "dataset.columns"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-060",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What does ar-EG-ShakirNeural specify in Edge-TTS?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "The speaking rate"
+        },
+        {
+         "option_id": "B",
+         "text": "The selected speaker's voice"
+        },
+        {
+         "option_id": "C",
+         "text": "The output filename"
+        },
+        {
+         "option_id": "D",
+         "text": "The text to speak"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-061",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which TTS stage creates the spoken audio signal?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Synthesis"
+        },
+        {
+         "option_id": "B",
+         "text": "Audio Output"
+        },
+        {
+         "option_id": "C",
+         "text": "Text Input"
+        },
+        {
+         "option_id": "D",
+         "text": "Preprocessing"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-062",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which gTTS setting selects English?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "lang=\"ar\""
+        },
+        {
+         "option_id": "B",
+         "text": "lang=\"en\""
+        },
+        {
+         "option_id": "C",
+         "text": "slow=False"
+        },
+        {
+         "option_id": "D",
+         "text": "slow=True"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-063",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which ASR application transcribes customer conversations for review?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Navigation"
+        },
+        {
+         "option_id": "B",
+         "text": "Screen Readers"
+        },
+        {
+         "option_id": "C",
+         "text": "Call Centers"
+        },
+        {
+         "option_id": "D",
+         "text": "Audiobooks"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-064",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "In the basic Gradio speech generator, what does speak() return?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "A POS tag"
+        },
+        {
+         "option_id": "B",
+         "text": "The input text only"
+        },
+        {
+         "option_id": "C",
+         "text": "A list of voices"
+        },
+        {
+         "option_id": "D",
+         "text": "An MP3 file path"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-065",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which technique groups similar unlabeled data?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Classification"
+        },
+        {
+         "option_id": "B",
+         "text": "POS Tagging"
+        },
+        {
+         "option_id": "C",
+         "text": "Clustering"
+        },
+        {
+         "option_id": "D",
+         "text": "Regression"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-066",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which command counts the occurrences of each Country value?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "dataset.dropna()"
+        },
+        {
+         "option_id": "B",
+         "text": "dataset['Country'].mean()"
+        },
+        {
+         "option_id": "C",
+         "text": "dataset.shape"
+        },
+        {
+         "option_id": "D",
+         "text": "dataset['Country'].value_counts()"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-067",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which NLTK technique analyzes the grammatical structure of sentences?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Tokenization"
+        },
+        {
+         "option_id": "B",
+         "text": "Parsing"
+        },
+        {
+         "option_id": "C",
+         "text": "Sentiment Analysis"
+        },
+        {
+         "option_id": "D",
+         "text": "Stemming"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-068",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Where can users interact with a locally running Gradio app?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "An MP3 player only"
+        },
+        {
+         "option_id": "B",
+         "text": "A web browser"
+        },
+        {
+         "option_id": "C",
+         "text": "A CSV file"
+        },
+        {
+         "option_id": "D",
+         "text": "The training dataset"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-069",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which NLP application is associated with search engines?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Information Retrieval"
+        },
+        {
+         "option_id": "B",
+         "text": "Text Summarization"
+        },
+        {
+         "option_id": "C",
+         "text": "Machine Translation"
+        },
+        {
+         "option_id": "D",
+         "text": "POS Tagging"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-070",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What does pitch=\"-10Hz\" do in Edge-TTS?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Lowers the pitch by 10 Hz"
+        },
+        {
+         "option_id": "B",
+         "text": "Lowers the volume by 10%"
+        },
+        {
+         "option_id": "C",
+         "text": "Raises the pitch by 10 Hz"
+        },
+        {
+         "option_id": "D",
+         "text": "Slows speech by 10%"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-071",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "A user must choose one of two named voices. Which input fits this task?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "gr.Dropdown()"
+        },
+        {
+         "option_id": "B",
+         "text": "gr.Textbox()"
+        },
+        {
+         "option_id": "C",
+         "text": "gr.Slider()"
+        },
+        {
+         "option_id": "D",
+         "text": "gr.Audio()"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-072",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "For ages 59, 61 and 65, which produce True in the studied Senior column?",
+       "model_answer": null,
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "needs-code"
+       ],
+       "note": "محتاج سطر العمود Senior من اللاب: لو الشرط «أكبر من ٦٠» الإجابة ٦١ و٦٥ (ب)، ولو «أكبر من أو يساوي ٥٩» تبقى الثلاثة (د). مش بقدر أحددها من غير الكود."
+      },
+      {
+       "question_id": "aiapps-073",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "A user needs to adjust a numerical speaking speed. Which control is suitable?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "gr.Textbox()"
+        },
+        {
+         "option_id": "B",
+         "text": "gr.Slider()"
+        },
+        {
+         "option_id": "C",
+         "text": "gr.Audio()"
+        },
+        {
+         "option_id": "D",
+         "text": "gr.Dropdown()"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-074",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which TTS library offers direct pitch and volume controls?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "gTTS"
+        },
+        {
+         "option_id": "B",
+         "text": "Whisper"
+        },
+        {
+         "option_id": "C",
+         "text": "Edge-TTS"
+        },
+        {
+         "option_id": "D",
+         "text": "NLTK"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-075",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "What filename is used to save audio recorded in the advanced ASR example?",
+       "model_answer": null,
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "needs-code"
+       ],
+       "note": "اسم الملف بيتحدد في كود اللاب نفسه؛ المتوقع recording.wav لأن Whisper بيقرا wav، بس ده استنتاج مش نص."
+      },
+      {
+       "question_id": "aiapps-076",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What does dataset.to_excel(\"Modified_Data.xlsx\", index=False) do?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Deletes the first row"
+        },
+        {
+         "option_id": "B",
+         "text": "Reads an Excel file"
+        },
+        {
+         "option_id": "C",
+         "text": "Exports to Excel without the index"
+        },
+        {
+         "option_id": "D",
+         "text": "Displays the column types"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-077",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "A gTTS recording is too fast. Which setting produces slower speech?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "lang=\"en\""
+        },
+        {
+         "option_id": "B",
+         "text": "slow=False"
+        },
+        {
+         "option_id": "C",
+         "text": "lang=\"ar\""
+        },
+        {
+         "option_id": "D",
+         "text": "slow=True"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-078",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What is uuid.uuid4().hex used for in the Studio output path?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Generating a unique filename part"
+        },
+        {
+         "option_id": "B",
+         "text": "Choosing the voice"
+        },
+        {
+         "option_id": "C",
+         "text": "Displaying an error"
+        },
+        {
+         "option_id": "D",
+         "text": "Setting the audio format"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-079",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which field enables computers to learn patterns from data?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Machine Learning"
+        },
+        {
+         "option_id": "B",
+         "text": "Text-to-Speech"
+        },
+        {
+         "option_id": "C",
+         "text": "Data Sorting"
+        },
+        {
+         "option_id": "D",
+         "text": "Stop Words Removal"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-080",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "What are the lower and upper limits of the Studio volume slider?",
+       "model_answer": null,
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "needs-code"
+       ],
+       "note": "حدود السلايدر بتتحدد في كود الاستوديو؛ الحدود الشائعة ٠ و١٠٠ أو سالب ٥٠ و٥٠، ومش عندي الكود."
+      },
+      {
+       "question_id": "aiapps-081",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Which language is used to load stop words in the NLTK example?",
+       "model_answer": null,
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "needs-code"
+       ],
+       "note": "لغة كلمات التوقف بتتحدد في سطر stopwords.words(...) في اللاب؛ الإنجليزي هو الشائع بس ده استنتاج."
+      },
+      {
+       "question_id": "aiapps-082",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "If rate=\"+1%\" is used in Edge-TTS, what changes?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Volume increases by 1%"
+        },
+        {
+         "option_id": "B",
+         "text": "Pitch increases by 1 Hz"
+        },
+        {
+         "option_id": "C",
+         "text": "Speaking speed increases by 1%"
+        },
+        {
+         "option_id": "D",
+         "text": "Speech becomes slower by 1%"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-083",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Where is the local URL printed after running the first Gradio app?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "MP3 player"
+        },
+        {
+         "option_id": "B",
+         "text": "Terminal"
+        },
+        {
+         "option_id": "C",
+         "text": "CSV file"
+        },
+        {
+         "option_id": "D",
+         "text": "Text input box"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-084",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which expression sorts the dataset by Age?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "dataset['Age'].fillna(0)"
+        },
+        {
+         "option_id": "B",
+         "text": "dataset['Age'].mean()"
+        },
+        {
+         "option_id": "C",
+         "text": "dataset.sort_values(by='Age')"
+        },
+        {
+         "option_id": "D",
+         "text": "dataset.drop('Age', axis=1)"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-085",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which of these is listed as a traditional ML algorithm?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "CNN"
+        },
+        {
+         "option_id": "B",
+         "text": "Transformer"
+        },
+        {
+         "option_id": "C",
+         "text": "Deep Neural Network"
+        },
+        {
+         "option_id": "D",
+         "text": "Decision Tree"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-086",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What does NLTK stand for?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Automatic Speech Recognition"
+        },
+        {
+         "option_id": "B",
+         "text": "Named Entity Recognition"
+        },
+        {
+         "option_id": "C",
+         "text": "Natural Language Processing"
+        },
+        {
+         "option_id": "D",
+         "text": "Natural Language Toolkit"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-087",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Given smart (JJ) and student (NN), which word is an adjective?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Both words"
+        },
+        {
+         "option_id": "B",
+         "text": "smart"
+        },
+        {
+         "option_id": "C",
+         "text": "Neither word"
+        },
+        {
+         "option_id": "D",
+         "text": "student"
+        }
+       ],
+       "correct_answer": "B",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-088",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What is the sample_rate used in the advanced ASR example?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "50"
+        },
+        {
+         "option_id": "B",
+         "text": "100"
+        },
+        {
+         "option_id": "C",
+         "text": "16000"
+        },
+        {
+         "option_id": "D",
+         "text": "7860"
+        }
+       ],
+       "correct_answer": "C",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ],
+       "note": "١٦٠٠٠ هو المعدل القياسي في أمثلة sounddevice وWhisper، و٧٨٦٠ بورت جراديو مش معدل عينات."
+      },
+      {
+       "question_id": "aiapps-089",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which TTS application announces messages and alerts aloud?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Notifications"
+        },
+        {
+         "option_id": "B",
+         "text": "Information Retrieval"
+        },
+        {
+         "option_id": "C",
+         "text": "Voice Notes"
+        },
+        {
+         "option_id": "D",
+         "text": "Automatic Captions"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-090",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "Which command checks the FFmpeg installation?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "ffmpeg -version"
+        },
+        {
+         "option_id": "B",
+         "text": "import whisper"
+        },
+        {
+         "option_id": "C",
+         "text": "app.launch()"
+        },
+        {
+         "option_id": "D",
+         "text": "pip install gTTS"
+        }
+       ],
+       "correct_answer": "A",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-091",
+       "type": "mcq",
+       "difficulty": null,
+       "question_text": "What is the purpose of label=\"Voice\" in the Dropdown?",
+       "options": [
+        {
+         "option_id": "A",
+         "text": "Changes speaking speed"
+        },
+        {
+         "option_id": "B",
+         "text": "Sets the chosen speaker"
+        },
+        {
+         "option_id": "C",
+         "text": "Changes the app title"
+        },
+        {
+         "option_id": "D",
+         "text": "Displays its name to the user"
+        }
+       ],
+       "correct_answer": "D",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [
+        "inferred"
+       ]
+      },
+      {
+       "question_id": "aiapps-092",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "What is Gradio? Mention two benefits of using it for AI applications.",
+       "model_answer": "Gradio is a Python library for building interactive web interfaces for Python functions or AI models. Benefits: (1) no need to write HTML, CSS or JavaScript; (2) the app can run locally and be used in a web browser.",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [],
+       "note": "سليمة"
+      },
+      {
+       "question_id": "aiapps-093",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Define Text-to-Speech (TTS) and mention two real-life applications.",
+       "model_answer": "TTS converts written text into spoken audio. Examples: screen readers and GPS navigation.",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [],
+       "note": "ممكن يزود أمثلة تانية زي الكتب الصوتية والمساعد الصوتي، مش غلط بس ناقصة شوية."
+      },
+      {
+       "question_id": "aiapps-094",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Explain the purpose of fn and outputs in gr.Interface().",
+       "model_answer": "fn: specifies the Python function to execute. outputs: specifies the component(s) that receive and display the returned result.",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [],
+       "note": "سليمة"
+      },
+      {
+       "question_id": "aiapps-095",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Define Automatic Speech Recognition (ASR) and give two uses.",
+       "model_answer": "ASR converts spoken language into written text. Examples: voice search and automatic captions.",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [],
+       "note": "سليمة"
+      },
+      {
+       "question_id": "aiapps-096",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "State two differences between gTTS and Edge-TTS in voice selection and speaking speed.",
+       "model_answer": "Voice selection: gTTS selects a language with limited accent control; Edge-TTS selects a specific voice (language, locale and speaker). Speaking speed: gTTS offers normal or slow speech; Edge-TTS adjusts the rate as a percentage.",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [],
+       "note": "«limited accent control» مش دقيقة تمامًا: جي تي تي إس فيه باراميتر tld بيغيّر اللكنة (بريطاني/أمريكي/أسترالي)، فالأدق «اللكنة بتتظبط بباراميتر واحد مش بصوت محدد بالاسم»."
+      },
+      {
+       "question_id": "aiapps-097",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Describe the three main stages of a Gradio application.",
+       "model_answer": "1. Input: collects values from the user. 2. Processing: the Python function processes those values. 3. Output: displays the returned result.",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [],
+       "note": "سليمة"
+      },
+      {
+       "question_id": "aiapps-098",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Explain the purpose of the Preprocessing and Decoding stages in ASR.",
+       "model_answer": "Preprocessing: prepares the audio, handling its format and noise. Decoding: predicts the most likely sequence of words.",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [],
+       "note": "ممكن يزود إن المعالجة الأولية بتشمل تحويل لمعدل عينات ثابت وتطبيع الصوت، بس اللي مكتوب مش غلط."
+      },
+      {
+       "question_id": "aiapps-099",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Explain Named Entity Recognition and give an example of a person and a location.",
+       "model_answer": "Named Entity Recognition (NER) identifies and classifies named entities in text, such as people and locations. Example: in \"Ahmed lives in Cairo\", Ahmed is a person and Cairo is a location.",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [],
+       "note": "سليمة"
+      },
+      {
+       "question_id": "aiapps-100",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Explain the purpose of Textbox and Audio in a Gradio TTS application.",
+       "model_answer": "Textbox: collects the written text from the user. Audio: receives the generated audio and lets the user play the speech.",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [],
+       "note": "سليمة"
+      },
+      {
+       "question_id": "aiapps-101",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Explain the Pronunciation and Audio Output stages of a TTS system.",
+       "model_answer": "Pronunciation: determines phonemes, pauses and emphasis. Audio Output: saves the generated speech as an audio file (e.g., MP3) or plays it.",
+       "explanation": "",
+       "source": {
+        "lecture": "Added practice",
+        "topic": "Added practice",
+        "page": null,
+        "slide": null
+       },
+       "approval_status": "pending",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "exam-banks",
+       "tags": [],
+       "note": "سليمة"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tables": [],
+ "slug": "ai-app"
+}
