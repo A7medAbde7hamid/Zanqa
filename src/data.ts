@@ -18,13 +18,13 @@ export async function loadSubject(slug: string): Promise<Subject> {
 
 /** Lecture folder on disk -> subject key in the generated data. */
 const FOLDER: Record<string, string> = {
-  AI: 'Artificial Intelligence',
-  'Ai App': 'AI Applications',
+  AI: 'Ai',
+  'Ai App': 'Ai App',
   DS: 'Data Science',
   ES: 'Expert Systems',
   HaS: 'Health and Safety',
   HoT: 'History of Technology',
-  Java: 'Java Programming',
+  Java: 'Java',
   PoT: 'Introduction to Technology'
 };
 

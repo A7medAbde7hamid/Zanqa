@@ -9,6 +9,20 @@ type Props = { subject: Subject; tab: string };
 
 const iconFor = (ext: string) => (ext === 'mp4' ? Headphones : FileText);
 
+/** "2026-12-16T09:00:00+02:00" -> "WED 16 DEC · 09:00" (Cairo time). */
+const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
+
+const formatWhen = (when: string | null): string | null => {
+  if (!when) return null;
+  const date = new Date(when);
+  if (Number.isNaN(date.getTime())) return when;
+  const text = date.toLocaleString('en-GB', {
+    weekday: 'short', day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit',
+    hour12: false, timeZone: 'Africa/Cairo'
+  });
+  return text.replace(',', ' ·').toUpperCase();
+};
+
 export default function Course({ subject, tab }: Props) {
   const materials = materialsFor(subject.key);
   const questions = useMemo(
@@ -57,12 +71,12 @@ export default function Course({ subject, tab }: Props) {
       <div className="course-header">
         <div className="eyebrow">COURSE SPACE</div>
         <h1 className="page-title">{subject.name}</h1>
-        {subject.when && <p className="course-when">{subject.when}{subject.room ? ` · ${subject.room}` : ''}</p>}
+        {subject.when && <p className="course-when">{formatWhen(subject.when)}{subject.room ? ` · ${subject.room}` : ''}</p>}
         <p className="page-intro">Study materials and focused practice for your next session.</p>
         <div className="pills">
-          <span>{materials.length} materials</span>
-          <span>{questions.length} questions</span>
-          {subject.tables.length ? <span>{subject.tables.length} tables</span> : null}
+          <span>{plural(materials.length, 'material')}</span>
+          <span>{plural(questions.length, 'question')}</span>
+          {subject.tables.length ? <span>{plural(subject.tables.length, 'table')}</span> : null}
           {progress.seen ? <span>{progress.correct} correct · {progress.wrong} to review</span> : null}
         </div>
       </div>

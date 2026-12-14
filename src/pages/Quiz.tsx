@@ -92,7 +92,7 @@ export default function Quiz({ subject }: { subject: Subject }) {
         <span>{q.difficulty ? q.difficulty.toUpperCase() : q.type === 'essay' ? 'WRITTEN' : 'PRACTICE'}</span>
       </div>
       <h1 className="question" dir={dirOf(q.question_text)}>{q.question_text}</h1>
-      {q.source?.lecture && (
+      {q.source?.lecture && q.source.lecture !== 'Added practice' && (
         <p className="source-line" dir="auto">
           {q.source.lecture}{q.source.topic && q.source.topic !== q.source.lecture ? ` · ${q.source.topic}` : ''}
         </p>

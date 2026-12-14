@@ -3,6 +3,8 @@ import { ArrowRight, Search } from 'lucide-react';
 import { navigate } from '../router';
 import { materialsFor, subjects } from '../data';
 
+const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
+
 export default function Courses() {
   const [search, setSearch] = useState('');
   const list = subjects.filter(s => {
@@ -30,8 +32,8 @@ export default function Courses() {
             <div className={`course-index tone-${i % 4}`}>{String(i + 1).padStart(2, '0')}</div>
             <span className="course-name">{s.name}</span>
             <span className="course-meta">
-              {s.questions} questions <i>·</i> {materialsFor(s.key).length} materials
-              {s.tables ? <> <i>·</i> {s.tables} tables</> : null}
+              {plural(s.questions, 'question')} <i>·</i> {plural(materialsFor(s.key).length, 'material')}
+              {s.tables ? <> <i>·</i> {plural(s.tables, 'table')}</> : null}
             </span>
             <ArrowRight className="course-arrow" size={18} />
           </button>

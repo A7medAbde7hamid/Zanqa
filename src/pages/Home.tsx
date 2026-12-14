@@ -4,6 +4,8 @@ import { getHistory } from '../store';
 import { materialsFor, subjects, totals } from '../data';
 import { useStoreTick } from '../router';
 
+const plural = (n: number, word: string) => `${n} ${word}${n === 1 ? '' : 's'}`;
+
 export default function Home() {
   useStoreTick();
   const done = getHistory();
@@ -53,7 +55,7 @@ export default function Home() {
             <button className="course-card" key={s.slug} onClick={() => navigate(`/c/${s.slug}`)}>
               <div className={`course-index tone-${i % 4}`}>{String(i + 1).padStart(2, '0')}</div>
               <span className="course-name">{s.name}</span>
-              <span className="course-meta">{s.questions} questions <i>·</i> {materialsFor(s.key).length} materials</span>
+              <span className="course-meta">{plural(s.questions, 'question')} <i>·</i> {plural(materialsFor(s.key).length, 'material')}</span>
               <ArrowRight className="course-arrow" size={18} />
             </button>
           ))}
