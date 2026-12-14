@@ -3,9 +3,24 @@ import { ArrowLeft, ArrowRight, ChevronDown, FileText, Headphones, ListFilter } 
 import { navigate } from '../router';
 import { dirOf, lectureTitles, materialsFor } from '../data';
 import { getHistory, saveSession, subjectProgress, wrongIds } from '../store';
+import videosJson from '../data/videos.json';
 import type { Question, Subject } from '../types';
 
 type Props = { subject: Subject; tab: string };
+
+type Video = { title: string; driveId: string; duration: string; seconds: number; sizeMb: number; embed: string; open: string };
+const VIDEOS = (videosJson as { bySubject: Record<string, Video[]> }).bySubject;
+const VIDEO_KEY: Record<string, string> = {
+  'health-and-safety': 'safety',
+  'history-of-technology': 'history',
+  'expert-systems': 'expert',
+  'introduction-to-technology': 'principles',
+  'ai-app': 'aiapps',
+  ai: 'ai',
+  java: 'java',
+  'data-science': 'datasci'
+};
+const videosFor = (slug: string): Video[] => VIDEOS[VIDEO_KEY[slug]] ?? [];
 
 const iconFor = (ext: string) => (ext === 'mp4' ? Headphones : FileText);
 
@@ -36,6 +51,8 @@ export default function Course({ subject, tab }: Props) {
   const [lang, setLang] = useState<string>(hasBothLangs ? subject.primaryLang : 'all');
   const [limit, setLimit] = useState(10);
   const [fileFilter, setFileFilter] = useState('all');
+  const [openVideo, setOpenVideo] = useState<number | null>(null);
+  const videos = videosFor(subject.slug);
 
   const filtered = questions.filter(q => {
     if (kind !== 'mixed' && q.type !== kind) return false;
@@ -63,7 +80,7 @@ export default function Course({ subject, tab }: Props) {
     if (!w) window.location.href = url;
   };
 
-  const tabs = ['Lectures', 'Practice', ...(subject.tables.length ? ['Tables'] : []), 'Progress'];
+  const tabs = ['Lectures', 'Practice', ...(subject.tables.length ? ['Tables'] : []), ...(videos.length ? ['Videos'] : []), 'Progress'];
 
   return (
     <section className="page">
@@ -202,6 +219,45 @@ export default function Course({ subject, tab }: Props) {
             </article>
           ))}
           {subject.tables.length === 0 && <div className="empty">No comparison tables for this course.</div>}
+        </div>
+      )}
+
+      {tab === 'videos' && (
+        <div className="video-list">
+          <p className="page-intro" style={{ margin: '0 0 16px' }}>
+            {plural(videos.length, 'video')} · {Math.round(videos.reduce((n, v) => n + v.seconds, 0) / 60)} minutes in total.
+            They play here, in order.
+          </p>
+          {videos.map((v, i) => (
+            <article className="video-card" key={v.driveId}>
+              <div className="video-top">
+                <span className="video-num">{String(i + 1).padStart(2, '0')}</span>
+                <div className="video-text">
+                  <b dir="auto">{v.title}</b>
+                  <small>{v.duration} · {v.sizeMb} MB</small>
+                </div>
+                <button className="primary" onClick={() => setOpenVideo(openVideo === i ? null : i)}>
+                  {openVideo === i ? 'Hide' : 'Watch'}
+                </button>
+              </div>
+              {openVideo === i && (
+                <>
+                  <div className="video-frame">
+                    <iframe
+                      src={v.embed}
+                      title={v.title}
+                      loading="lazy"
+                      allow="autoplay; fullscreen"
+                      allowFullScreen
+                    />
+                  </div>
+                  <p className="video-note">
+                    Opens inside the page. <a href={v.open} target="_blank" rel="noopener">Open in Drive</a>
+                  </p>
+                </>
+              )}
+            </article>
+          ))}
         </div>
       )}
 

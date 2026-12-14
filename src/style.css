@@ -40,3 +40,21 @@ footer{border-top:2px solid var(--ink);font-size:9px;text-transform:uppercase;le
 .bar{display:block;width:100%;height:6px;border:1px solid var(--ink);margin-top:auto}
 .bar i{display:block;height:100%;background:var(--coral)}
 @media(max-width:800px){.progress-grid{grid-template-columns:repeat(2,1fr)}}
+/* --- explanation videos --- */
+.video-list{display:grid;gap:12px}
+.video-card{border:1px solid var(--ink);background:var(--white)}
+.video-top{display:flex;align-items:center;gap:12px;padding:12px 14px}
+.video-num{font-family:Impact,"Arial Narrow",Arial,sans-serif;font-size:15px;background:var(--gold);border:1px solid var(--ink);padding:3px 7px;flex:none}
+.video-text{flex:1;min-width:0}
+.video-text b{display:block;font-size:14px;line-height:1.35;overflow-wrap:anywhere}
+.video-text small{display:block;margin-top:4px;font-size:10px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.video-top .primary{flex:none;min-height:38px;padding:0 14px}
+.video-frame{position:relative;width:100%;aspect-ratio:16/9;background:#000}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-note{margin:8px 14px 12px;font-size:11px;color:var(--muted)}
+.video-note a{color:var(--green)}
+@media(max-width:560px){
+  .video-top{flex-wrap:wrap;gap:9px;padding:11px 12px}
+  .video-top .primary{width:100%;order:3}
+  .video-text b{font-size:13px}
+}
