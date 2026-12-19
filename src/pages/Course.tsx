@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { ArrowLeft, ArrowRight, ChevronDown, FileText, Headphones, ListFilter } from 'lucide-react';
 import { navigate } from '../router';
 import { dirOf, lectureTitles, materialsFor } from '../data';
-import { getHistory, saveSession, subjectProgress, wrongIds } from '../store';
+import { getHistory, saveSession, selfMarkCounts, subjectProgress, wrongIds } from '../store';
 import videosJson from '../data/videos.json';
 import type { Question, Subject } from '../types';
 
@@ -62,6 +62,7 @@ export default function Course({ subject, tab }: Props) {
   });
   const wrong = wrongIds(subject.slug);
   const progress = subjectProgress(subject.slug);
+  const marks = selfMarkCounts(subject.slug);
   const sessions = getHistory().filter(h => h.course === subject.name);
 
   const start = (ids?: string[]) => {
@@ -268,6 +269,9 @@ export default function Course({ subject, tab }: Props) {
             <span><b>{progress.correct}</b> correct</span>
             <span><b>{progress.wrong}</b> to review</span>
             <span><b>{questions.length - progress.seen}</b> not started</span>
+            {marks.got + marks.partly + marks.no > 0 && (
+              <span><b>{marks.got + marks.partly + marks.no}</b> written self-marked</span>
+            )}
           </div>
           {sessions.map((d, i) => (
             <div className="history-item" key={i}>
