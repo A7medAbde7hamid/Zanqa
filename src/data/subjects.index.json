@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T11:50:48.129Z",
+ "generated": "2026-12-19T16:20:00.000Z",
  "subjects": [
   {
    "slug": "ai",
@@ -11,19 +11,15 @@
    "past": false,
    "primaryLang": "en",
    "langs": {
-    "en": 204
+    "en": 68
    },
-   "questions": 204,
+   "questions": 68,
    "materials": "Ai",
    "lectures": [
-    "Introduction to Artificial Intelligence",
-    "Machine Learning Fundamentals",
-    "Linear Regression and Gradient Descent",
-    "Classification and Logistic Regression",
-    "Added practice"
+    "AIT301 Question Bank"
    ],
    "tables": 0,
-   "essays": 7
+   "essays": 0
   },
   {
    "slug": "ai-app",
