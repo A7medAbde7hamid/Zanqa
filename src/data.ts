@@ -28,7 +28,7 @@ const FOLDER: Record<string, string> = {
   PoT: 'Introduction to Technology'
 };
 
-const assetUrl = (p: string) =>
+export const assetUrl = (p: string) =>
   import.meta.env.BASE_URL + p.split('/').map(encodeURIComponent).join('/');
 
 export const materials: Material[] = (manifest as Omit<Material, 'url'>[]).map(item => ({

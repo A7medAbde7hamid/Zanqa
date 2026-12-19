@@ -1,14 +1,24 @@
-export type Option = { option_id: string; text: string };
+export type Option = { option_id: string; text?: string; image?: string };
+
+/** One line of a matching question: the item on the left and the letter it matches. */
+export type Pair = { left: string; answer: string };
+
+/** How the student judged their own written answer. */
+export type SelfMark = 'got' | 'partly' | 'no';
 
 export type Question = {
   question_id: string;
-  type: 'mcq' | 'true_false' | 'essay';
+  type: 'mcq' | 'true_false' | 'essay' | 'matching';
   difficulty?: string | null;
   question_text: string;
   options?: Option[];
+  pairs?: Pair[];
   correct_answer?: string | boolean;
   explanation?: string;
+  image?: string | null;
+  image_alt?: string;
   model_answer?: string | null;
+  mark_points?: string[];
   max_score?: number;
   source?: { lecture?: string; topic?: string; page?: number | null; slide?: number | null };
   approval_status?: string;
@@ -70,6 +80,10 @@ export type QuizSession = {
   slug: string;
   ids: string[];
   answers: Record<string, string>;
+  /** question id -> (left item -> chosen letter) for matching questions. */
+  matches?: Record<string, Record<string, string>>;
+  /** question id -> the student's own mark on a written answer. */
+  selfMarks?: Record<string, SelfMark>;
   index: number;
   startedAt: string;
 };
@@ -78,6 +92,8 @@ export type FinishedSession = {
   slug: string;
   ids: string[];
   answers: Record<string, string>;
+  matches?: Record<string, Record<string, string>>;
+  selfMarks?: Record<string, SelfMark>;
   score: number;
   total: number;
   finishedAt: string;

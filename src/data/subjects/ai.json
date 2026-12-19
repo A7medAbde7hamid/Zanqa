@@ -7,12 +7,12 @@
  "past": false,
  "primaryLang": "en",
  "langs": {
-  "en": 68
+  "en": 102
  },
  "lectures": [
   {
    "lecture_number": 1,
-   "lecture_title": "AIT301 Question Bank",
+   "lecture_title": "Question bank — multiple choice",
    "topics": [
     {
      "topic_name": "Multiple choice (68 questions)",
@@ -2532,6 +2532,1071 @@
        "lang": "en",
        "origin": "zanqa",
        "tags": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture_number": 2,
+   "lecture_title": "Question bank — matching",
+   "topics": [
+    {
+     "topic_name": "Matching (5 questions, 23 pairs)",
+     "questions": [
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-M01",
+       "type": "matching",
+       "difficulty": null,
+       "question_text": "Match every search strategy in Column List 1 with the picture that shows how it works in Column List 2.",
+       "options": [
+        {
+         "option_id": "A",
+         "image": "img/ait301/m01-a.png"
+        },
+        {
+         "option_id": "B",
+         "image": "img/ait301/m01-b.png"
+        },
+        {
+         "option_id": "C",
+         "image": "img/ait301/m01-c.png"
+        },
+        {
+         "option_id": "D",
+         "image": "img/ait301/m01-d.png"
+        },
+        {
+         "option_id": "E",
+         "image": "img/ait301/m01-e.png"
+        }
+       ],
+       "pairs": [
+        {
+         "left": "Greedy Best-First Search",
+         "answer": "D"
+        },
+        {
+         "left": "Depth-First Search",
+         "answer": "B"
+        },
+        {
+         "left": "A*",
+         "answer": "E"
+        },
+        {
+         "left": "Uniform Cost Search",
+         "answer": "A"
+        },
+        {
+         "left": "Breadth-First Search",
+         "answer": "C"
+        }
+       ],
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Matching",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-M02",
+       "type": "matching",
+       "difficulty": null,
+       "question_text": "Match every item in Column List 1 with the picture that shows it in Column List 2.",
+       "options": [
+        {
+         "option_id": "A",
+         "image": "img/ait301/m02-a.png"
+        },
+        {
+         "option_id": "B",
+         "image": "img/ait301/m02-b.png"
+        },
+        {
+         "option_id": "C",
+         "image": "img/ait301/m02-c.png"
+        },
+        {
+         "option_id": "D",
+         "image": "img/ait301/m02-d.png"
+        },
+        {
+         "option_id": "E",
+         "image": "img/ait301/m02-e.png"
+        }
+       ],
+       "pairs": [
+        {
+         "left": "fit()",
+         "answer": "E"
+        },
+        {
+         "left": "Overfitting",
+         "answer": "B"
+        },
+        {
+         "left": "Train / test split",
+         "answer": "C"
+        },
+        {
+         "left": "transform()",
+         "answer": "A"
+        },
+        {
+         "left": "predict()",
+         "answer": "D"
+        }
+       ],
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Matching",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-M03",
+       "type": "matching",
+       "difficulty": null,
+       "question_text": "Match every Python tool in Column List 1 with the picture that shows it in Column List 2.",
+       "options": [
+        {
+         "option_id": "A",
+         "image": "img/ait301/m03-a.png"
+        },
+        {
+         "option_id": "B",
+         "image": "img/ait301/m03-b.png"
+        },
+        {
+         "option_id": "C",
+         "image": "img/ait301/m03-c.png"
+        },
+        {
+         "option_id": "D",
+         "image": "img/ait301/m03-d.png"
+        },
+        {
+         "option_id": "E",
+         "image": "img/ait301/m03-e.png"
+        }
+       ],
+       "pairs": [
+        {
+         "left": "Pandas",
+         "answer": "D"
+        },
+        {
+         "left": "NumPy",
+         "answer": "C"
+        },
+        {
+         "left": "Series",
+         "answer": "E"
+        },
+        {
+         "left": "Matplotlib",
+         "answer": "A"
+        },
+        {
+         "left": "Scikit-learn",
+         "answer": "B"
+        }
+       ],
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Matching",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-M04",
+       "type": "matching",
+       "difficulty": null,
+       "question_text": "Match each term in Column List 1 with the picture that illustrates it in Column List 2.",
+       "options": [
+        {
+         "option_id": "A",
+         "image": "img/ait301/m04-a.jpg"
+        },
+        {
+         "option_id": "B",
+         "image": "img/ait301/m04-b.png"
+        },
+        {
+         "option_id": "C",
+         "image": "img/ait301/m04-c.jpg"
+        }
+       ],
+       "pairs": [
+        {
+         "left": "Depth first search",
+         "answer": "A"
+        },
+        {
+         "left": "Supervised ML",
+         "answer": "C"
+        },
+        {
+         "left": "Clustering",
+         "answer": "B"
+        }
+       ],
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Matching",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-M05",
+       "type": "matching",
+       "difficulty": null,
+       "question_text": "Match every term in Column List 1 with the picture that shows it in Column List 2.",
+       "options": [
+        {
+         "option_id": "A",
+         "image": "img/ait301/m05-a.png"
+        },
+        {
+         "option_id": "B",
+         "image": "img/ait301/m05-b.png"
+        },
+        {
+         "option_id": "C",
+         "image": "img/ait301/m05-c.png"
+        },
+        {
+         "option_id": "D",
+         "image": "img/ait301/m05-d.png"
+        },
+        {
+         "option_id": "E",
+         "image": "img/ait301/m05-e.png"
+        }
+       ],
+       "pairs": [
+        {
+         "left": "Unsupervised learning",
+         "answer": "E"
+        },
+        {
+         "left": "Reinforcement learning",
+         "answer": "A"
+        },
+        {
+         "left": "Regression",
+         "answer": "C"
+        },
+        {
+         "left": "Classification",
+         "answer": "D"
+        },
+        {
+         "left": "Supervised learning",
+         "answer": "B"
+        }
+       ],
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Matching",
+        "page": null,
+        "slide": null
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture_number": 3,
+   "lecture_title": "Question bank — search problems",
+   "topics": [
+    {
+     "topic_name": "Search problems (2)",
+     "questions": [
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E01",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "On vacation in Romania; currently in Arad, and the flight leaves tomorrow to Bucharest. Complete the six parts: initial state, actions, transition model, goal state, path cost, and the path.",
+       "image": "img/ait301/sp1.jpg",
+       "model_answer": "Initial state = Arad. Actions = go from one city to another. Transition model = if you go from city A to city B, you end up in city B. Goal state = Bucharest. Path cost = sum of the edge costs (total distance travelled). Path is = Arad, then Sibiu, then Fagaras, and finally Bucharest.",
+       "mark_points": [
+        "Initial state = Arad",
+        "Actions = go from one city to another",
+        "Transition model = if you go from city A to city B, you end up in city B",
+        "Goal state = Bucharest",
+        "Path cost = sum of the edge costs (total distance travelled)",
+        "Path is = Arad, then Sibiu, then Fagaras, and finally Bucharest"
+       ],
+       "max_score": 6,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E02",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "A courier company must send a parcel from the main station S to the customer at G in the city network below. Complete the six parts: initial state, actions, transition model, goal state, path cost, and the path.",
+       "image": "img/ait301/sp2.png",
+       "model_answer": "Initial state = S. Actions = moving from one node to an adjacent node in the network (e.g. S → A). Transition model = if you go from node X to node Y, you end up in node Y. Goal state = G. Path cost = sum of the edge costs along the path = 14. Path is = S → A → C → E → G.",
+       "mark_points": [
+        "Initial state = S",
+        "Actions = moving from one node to an adjacent node (e.g. S → A)",
+        "Transition model = if you go from node X to node Y, you end up in node Y",
+        "Goal state = G",
+        "Path cost = 14",
+        "Path is = S → A → C → E → G"
+       ],
+       "max_score": 6,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture_number": 4,
+   "lecture_title": "Question bank — BFS and DFS trees",
+   "topics": [
+    {
+     "topic_name": "BFS and DFS trees (2)",
+     "questions": [
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E03",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "In the tree drawn below, whenever several nodes are available, both BFS and DFS take the left-most one first. Start at the green node A. Give the order the nodes are visited by BFS, the order by DFS, and say which algorithm visits the fewest nodes before reaching the yellow goal node.",
+       "image": "img/ait301/tree1.jpg",
+       "model_answer": "BFS = A, B, C, D, E, F. DFS = A, B, D. Least nodes before the goal = Depth First Search (6 nodes against 3 nodes). Answers as in the model answer, where the goal node itself is not counted.",
+       "mark_points": [
+        "BFS = A, B, C, D, E, F",
+        "DFS = A, B, D",
+        "Least nodes before the goal = Depth First Search (6 against 3)"
+       ],
+       "max_score": 3,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E04",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "In the tree drawn below, whenever several nodes are available, both BFS and DFS take the left-most one first. Start at the green node A. Give the order the nodes are visited by BFS, the order by DFS, and say which algorithm visits the fewest nodes before reaching the yellow goal node.",
+       "image": "img/ait301/tree2.png",
+       "model_answer": "BFS = A, B, C, D, E, F. DFS = A, B, E, J, M, N, K, F. Least nodes before the goal = Breadth First Search (6 nodes against 8 nodes). Answers as in the model answer, where the goal node itself is not counted.",
+       "mark_points": [
+        "BFS = A, B, C, D, E, F",
+        "DFS = A, B, E, J, M, N, K, F",
+        "Least nodes before the goal = Breadth First Search (6 against 8)"
+       ],
+       "max_score": 3,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "lecture_number": 5,
+   "lecture_title": "Question bank — essay questions",
+   "topics": [
+    {
+     "topic_name": "Essay questions (25)",
+     "questions": [
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E05",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "In the network below, write the initial state, the goal state and the cheapest route from S to G with its total cost.",
+       "image": "img/ait301/e1.png",
+       "model_answer": "Initial state = S, goal state = G. The cheapest route is S → A → C → E → G, and its cost is 4 + 5 + 3 + 2 = 14.",
+       "mark_points": [
+        "Initial state = S, goal state = G.",
+        "The cheapest route is S → A → C → E → G, and its cost is 4 + 5 + 3 + 2 = 14."
+       ],
+       "max_score": 2,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E06",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "In the same network, a colleague suggests the route S → B → D → G. Compute its cost and compare it with the cheapest route.",
+       "image": "img/ait301/e2.png",
+       "model_answer": "The route S → B → D → G costs 2 + 7 + 9 = 18, which is 4 more than the cheapest route (14), so it is not optimal even though it uses fewer edges.",
+       "mark_points": [
+        "The route S → B → D → G costs 2 + 7 + 9 = 18, which is 4 more than the cheapest route (14), so it is not optimal even though it uses fewer edges."
+       ],
+       "max_score": 1,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E07",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Apply Uniform Cost Search on the network below from H to Z: give the route it settles and its total cost, and explain why it does not stop at the first route it meets.",
+       "image": "img/ait301/e3.png",
+       "model_answer": "UCS settles H → I → K → M → Z with total cost 3 + 2 + 5 + 4 = 14. It always expands the node with the smallest g(n), so Z is settled only when 14 is the cheapest value in the frontier; the routes through N cost 17 and 18, so they are rejected.",
+       "mark_points": [
+        "UCS settles H → I → K → M → Z with total cost 3 + 2 + 5 + 4 = 14.",
+        "It always expands the node with the smallest g(n), so Z is settled only when 14 is the cheapest value in the frontier;",
+        "the routes through N cost 17 and 18, so they are rejected."
+       ],
+       "max_score": 3,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E08",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "In the metro network below, how many links does the cheapest route from P to W use, and what is its total cost?",
+       "image": "img/ait301/e4.png",
+       "model_answer": "It uses 4 links: P → R → U → X → W, with a total cost of 3 + 2 + 4 + 2 = 11.",
+       "mark_points": [
+        "It uses 4 links: P → R → U → X → W, with a total cost of 3 + 2 + 4 + 2 = 11."
+       ],
+       "max_score": 1,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E09",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Compare the route through Q and T (P → Q → T → V → W) with the cheapest route in the network below.",
+       "image": "img/ait301/e5.png",
+       "model_answer": "The route through Q costs 5 + 4 + 5 + 6 = 20, while the cheapest route (P → R → U → X → W) costs 11. Both use four links, so the number of links says nothing about the cost; the edge weights decide.",
+       "mark_points": [
+        "The route through Q costs 5 + 4 + 5 + 6 = 20, while the cheapest route (P → R → U → X → W) costs 11.",
+        "Both use four links, so the number of links says nothing about the cost;",
+        "the edge weights decide."
+       ],
+       "max_score": 3,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E10",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "In the flight network below the numbers are ticket prices. Find the cheapest route from A to K and its total price.",
+       "image": "img/ait301/e6.png",
+       "model_answer": "The cheapest route is A → C → F → H → K, and its total price is 90 + 50 + 35 + 45 = 220.",
+       "mark_points": [
+        "The cheapest route is A → C → F → H → K, and its total price is 90 + 50 + 35 + 45 = 220."
+       ],
+       "max_score": 1,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E11",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Explain why the route A → B → D → G → K is not the cheapest one in the flight network below.",
+       "image": "img/ait301/e7.png",
+       "model_answer": "That route costs 120 + 70 + 65 + 55 = 310, while A → C → F → H → K costs 220. The first flight to B alone costs 120 against 90 to C, and the later links never make that difference back.",
+       "mark_points": [
+        "That route costs 120 + 70 + 65 + 55 = 310, while A → C → F → H → K costs 220.",
+        "The first flight to B alone costs 120 against 90 to C, and the later links never make that difference back."
+       ],
+       "max_score": 2,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E12",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Using the map below, write the initial state, the goal state and the cheapest route from Arad to Bucharest with its cost.",
+       "image": "img/ait301/e8.jpg",
+       "model_answer": "Initial state = Arad, goal state = Bucharest. The cheapest route is Arad → Sibiu → Rimnicu Vilcea → Pitesti → Bucharest, and its cost is 140 + 80 + 97 + 101 = 418.",
+       "mark_points": [
+        "Initial state = Arad, goal state = Bucharest.",
+        "The cheapest route is Arad → Sibiu → Rimnicu Vilcea → Pitesti → Bucharest, and its cost is 140 + 80 + 97 + 101 = 418."
+       ],
+       "max_score": 2,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E13",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "A classmate writes Arad → Sibiu → Fagaras → Bucharest as the answer. Compute the cost of this route and compare it with the cheapest route on the map.",
+       "image": "img/ait301/e9.jpg",
+       "model_answer": "Arad → Sibiu → Fagaras → Bucharest costs 140 + 99 + 211 = 450, which is 32 more than the cheapest route (418) through Rimnicu Vilcea and Pitesti. It has fewer cities but a more expensive last link.",
+       "mark_points": [
+        "Arad → Sibiu → Fagaras → Bucharest costs 140 + 99 + 211 = 450, which is 32 more than the cheapest route (418) through Rimnicu Vilcea and Pitesti.",
+        "It has fewer cities but a more expensive last link."
+       ],
+       "max_score": 2,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E14",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Which cities are directly connected to Sibiu on the map below, and what does each of those links cost?",
+       "image": "img/ait301/e10.jpg",
+       "model_answer": "Sibiu is joined to Arad (140), Oradea (151), Fagaras (99) and Rimnicu Vilcea (80).",
+       "mark_points": [
+        "Sibiu is joined to Arad (140), Oradea (151), Fagaras (99) and Rimnicu Vilcea (80)."
+       ],
+       "max_score": 1,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E15",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Explain what the numbers on the edges of the map mean, and why the path cost is not the number of cities on the route.",
+       "image": "img/ait301/e11.jpg",
+       "model_answer": "Each number is the distance between the two cities joined by that edge. The path cost is the sum of those distances, so a route with fewer cities can cost more: Arad → Sibiu → Fagaras → Bucharest has three edges and costs 450, while the four-edge route through Rimnicu Vilcea and Pitesti costs only 418.",
+       "mark_points": [
+        "Each number is the distance between the two cities joined by that edge.",
+        "The path cost is the sum of those distances, so a route with fewer cities can cost more: Arad → Sibiu → Fagaras → Bucharest has three edges and costs 450, while the four-edge route through Rimnicu Vilcea and Pitesti costs only 418."
+       ],
+       "max_score": 2,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E16",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Explain what the picture below shows and name the two inputs it needs.",
+       "image": "img/ait301/e12.png",
+       "model_answer": "It shows supervised learning: the historical data supply the features (the inputs) and the labels (the target outputs), and both are used to train a model that then predicts the label of a new input.",
+       "mark_points": [
+        "It shows supervised learning: the historical data supply the features (the inputs) and the labels (the target outputs), and both are used to train a model that then predicts the label of a new input."
+       ],
+       "max_score": 1,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E17",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "What does the picture below show? Name the agent, the action and the reward in it.",
+       "image": "img/ait301/e13.jpg",
+       "model_answer": "It shows reinforcement learning: the dog is the agent, 'walk' is the action it takes in the environment, and the biscuit is the reward it learns from.",
+       "mark_points": [
+        "It shows reinforcement learning: the dog is the agent, 'walk' is the action it takes in the environment, and the biscuit is the reward it learns from."
+       ],
+       "max_score": 1,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E18",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Explain what the picture below shows and why no labels are needed in it.",
+       "image": "img/ait301/e14.png",
+       "model_answer": "It shows unsupervised learning (clustering): raw unlabelled data are passed to an algorithm that divides them into groups of similar items. No labels are needed because the goal is to discover the groups, not to predict a known answer.",
+       "mark_points": [
+        "It shows unsupervised learning (clustering): raw unlabelled data are passed to an algorithm that divides them into groups of similar items.",
+        "No labels are needed because the goal is to discover the groups, not to predict a known answer."
+       ],
+       "max_score": 2,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E19",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Which search strategy does the picture below show, and how can you tell?",
+       "image": "img/ait301/e15.png",
+       "model_answer": "It shows Breadth First Search: the nodes are visited level by level, node 1 first, then 2 and 3, then 4, 5, 6 and 7. That level order is exactly what a FIFO queue produces.",
+       "mark_points": [
+        "It shows Breadth First Search: the nodes are visited level by level, node 1 first, then 2 and 3, then 4, 5, 6 and 7.",
+        "That level order is exactly what a FIFO queue produces."
+       ],
+       "max_score": 2,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E20",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Which search strategy does the picture below show, and what is its main risk?",
+       "image": "img/ait301/e16.png",
+       "model_answer": "It shows Depth First Search: the search goes as deep as possible along one branch (here the green path down to the left) before it backtracks. Its risk is following a very deep or infinite branch and so missing a goal that sits near the top.",
+       "mark_points": [
+        "It shows Depth First Search: the search goes as deep as possible along one branch (here the green path down to the left) before it backtracks.",
+        "Its risk is following a very deep or infinite branch and so missing a goal that sits near the top."
+       ],
+       "max_score": 2,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E21",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "What does the picture below show, and how does it differ from a model that is too simple?",
+       "image": "img/ait301/e17.png",
+       "model_answer": "It shows overfitting: the model bends to pass through the training points, so it fits them very well but fails on new points. A model that is too simple underfits instead, and it does badly on the training data and on the new data alike.",
+       "mark_points": [
+        "It shows overfitting: the model bends to pass through the training points, so it fits them very well but fails on new points.",
+        "A model that is too simple underfits instead, and it does badly on the training data and on the new data alike."
+       ],
+       "max_score": 2,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E22",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "What does the picture below represent, and when would you use it?",
+       "image": "img/ait301/e18.png",
+       "model_answer": "It represents a Pandas DataFrame: a table of rows and columns. It is used when the data need to be filtered, grouped, cleaned or summarized column by column.",
+       "mark_points": [
+        "It represents a Pandas DataFrame: a table of rows and columns.",
+        "It is used when the data need to be filtered, grouped, cleaned or summarized column by column."
+       ],
+       "max_score": 2,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E23",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "Look at the picture below: which search strategy does it illustrate, and in what order would the nodes be visited?",
+       "image": "img/ait301/e19.png",
+       "model_answer": "It illustrates Breadth First Search. The nodes are visited level by level: node 0 first (Layer 0), then 1, 2 and 3 (Layer 1), then 4, 5, 6 and 7 (Layer 2), so the visiting order is 0, 1, 2, 3, 4, 5, 6, 7.",
+       "mark_points": [
+        "It illustrates Breadth First Search.",
+        "The nodes are visited level by level: node 0 first (Layer 0), then 1, 2 and 3 (Layer 1), then 4, 5, 6 and 7 (Layer 2), so the visiting order is 0, 1, 2, 3, 4, 5, 6, 7."
+       ],
+       "max_score": 2,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E24",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "What does the picture below show, and how many classes are there?",
+       "image": "img/ait301/e20.png",
+       "model_answer": "It shows multi-class classification: the data are split into more than two classes (here class 1, class 2 and class 3), and each example belongs to exactly one of them.",
+       "mark_points": [
+        "It shows multi-class classification: the data are split into more than two classes (here class 1, class 2 and class 3), and each example belongs to exactly one of them."
+       ],
+       "max_score": 1,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E25",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "What does the picture below show, and what kind of output does the model give?",
+       "image": "img/ait301/e21.png",
+       "model_answer": "It shows regression: a straight line is fitted to the data points, and the output of the model is a continuous numeric value, not a class label.",
+       "mark_points": [
+        "It shows regression: a straight line is fitted to the data points, and the output of the model is a continuous numeric value, not a class label."
+       ],
+       "max_score": 1,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E26",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "What does the picture below represent, and in which library would you build it?",
+       "image": "img/ait301/e22.png",
+       "model_answer": "It represents a matrix, that is a two-dimensional array of numbers, and it is built with NumPy, the library used for numerical computation with arrays and matrices.",
+       "mark_points": [
+        "It represents a matrix, that is a two-dimensional array of numbers, and it is built with NumPy, the library used for numerical computation with arrays and matrices."
+       ],
+       "max_score": 1,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E27",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "What does the picture below show, and why is the data divided like that?",
+       "image": "img/ait301/e23.png",
+       "model_answer": "It shows the train / test split: most of the rows are used to train the model and a smaller part is held back as the test set, so the model can be measured on rows it never learned from.",
+       "mark_points": [
+        "It shows the train / test split: most of the rows are used to train the model and a smaller part is held back as the test set, so the model can be measured on rows it never learned from."
+       ],
+       "max_score": 1,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E28",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "What do the two steps in the picture below do, and in which order do they run?",
+       "image": "img/ait301/e24.png",
+       "model_answer": "The picture shows the workflow of scikit-learn: fit() trains the model on the data first, then predict() uses the ready model to give the output for new rows. So fit comes before predict, and the model must be trained before it predicts anything.",
+       "mark_points": [
+        "The picture shows the workflow of scikit-learn: fit() trains the model on the data first, then predict() uses the ready model to give the output for new rows.",
+        "So fit comes before predict, and the model must be trained before it predicts anything."
+       ],
+       "max_score": 2,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
+      },
+      {
+       "explanation": "",
+       "review_notes": [],
+       "lang": "en",
+       "origin": "zanqa",
+       "tags": [],
+       "approval_status": "approved",
+       "question_id": "AIT301-E29",
+       "type": "essay",
+       "difficulty": null,
+       "question_text": "What does the picture below show, and why is it done before training?",
+       "image": "img/ait301/e25.png",
+       "model_answer": "It shows feature scaling: the two features are put on the same scale (here the bars are rescaled to the same range). It is done before training so that a feature with a big range does not dominate a feature with a small range.",
+       "mark_points": [
+        "It shows feature scaling: the two features are put on the same scale (here the bars are rescaled to the same range).",
+        "It is done before training so that a feature with a big range does not dominate a feature with a small range."
+       ],
+       "max_score": 2,
+       "source": {
+        "lecture": "AIT301 Question Bank",
+        "topic": "Essay questions",
+        "page": null,
+        "slide": null
+       }
       }
      ]
     }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T16:20:00.000Z",
+ "generated": "2026-12-19T20:30:00.000Z",
  "subjects": [
   {
    "slug": "ai",
@@ -11,15 +11,19 @@
    "past": false,
    "primaryLang": "en",
    "langs": {
-    "en": 68
+    "en": 102
    },
-   "questions": 68,
+   "questions": 102,
    "materials": "Ai",
    "lectures": [
-    "AIT301 Question Bank"
+    "Question bank — multiple choice",
+    "Question bank — matching",
+    "Question bank — search problems",
+    "Question bank — BFS and DFS trees",
+    "Question bank — essay questions"
    ],
    "tables": 0,
-   "essays": 0
+   "essays": 29
   },
   {
    "slug": "ai-app",

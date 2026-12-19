@@ -1,4 +1,4 @@
-import type { FinishedSession, QStat, QuizSession, SessionRecord } from './types';
+import type { FinishedSession, QStat, QuizSession, SelfMark, SessionRecord } from './types';
 
 const HISTORY_KEY = 'zanqa-history'; // unchanged on purpose: existing sessions must survive
 const STATS_KEY = 'zanqa-qstats';
@@ -103,6 +103,31 @@ export function clearStats(): void {
     /* ignore */
   }
   emit();
+}
+
+/* ---- self marks: how the student judged their own written answer ---- */
+
+const SELF_KEY = 'zanqa-selfmarks';
+
+export function getSelfMarks(): Record<string, SelfMark> {
+  return read<Record<string, SelfMark>>(SELF_KEY, {});
+}
+
+export function recordSelfMark(slug: string, questionId: string, mark: SelfMark): void {
+  const all = getSelfMarks();
+  all[`${slug}:${questionId}`] = mark;
+  write(SELF_KEY, all);
+  emit();
+}
+
+/** How many written questions in one subject the student marked themselves. */
+export function selfMarkCounts(slug: string): { got: number; partly: number; no: number } {
+  const out = { got: 0, partly: 0, no: 0 };
+  for (const [key, mark] of Object.entries(getSelfMarks())) {
+    if (!key.startsWith(slug + ':')) continue;
+    out[mark] += 1;
+  }
+  return out;
 }
 
 export function getSession(): QuizSession | null {

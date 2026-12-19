@@ -163,6 +163,7 @@ export default function Course({ subject, tab }: Props) {
                 <option value="mixed">Mixed</option>
                 <option value="mcq">Multiple choice</option>
                 <option value="true_false">True / false</option>
+                <option value="matching">Matching</option>
                 <option value="essay">Essay</option>
               </select>
             </label>
