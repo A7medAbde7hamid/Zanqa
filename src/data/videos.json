@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "source": "Google Drive: مواد الامتحانات / <subject folder>",
   "bySubject": {
     "safety": [
@@ -102,6 +102,24 @@
         "sizeMb": 11.2,
         "embed": "https://drive.google.com/file/d/1F24SDvfM7VvG3GVcFNLy0XWXHQyGCpZp/preview",
         "open": "https://drive.google.com/file/d/1F24SDvfM7VvG3GVcFNLy0XWXHQyGCpZp/view"
+      },
+      {
+        "title": "الذكاء الاصطناعي — ارسمها معايا ١: الشبكات والخريطة (AIT301)",
+        "driveId": "19nNCb00xjNKIMIve_89T25IaRMVgaJuO",
+        "duration": "21:47",
+        "seconds": 1307,
+        "sizeMb": 21.3,
+        "embed": "https://drive.google.com/file/d/19nNCb00xjNKIMIve_89T25IaRMVgaJuO/preview",
+        "open": "https://drive.google.com/file/d/19nNCb00xjNKIMIve_89T25IaRMVgaJuO/view"
+      },
+      {
+        "title": "الذكاء الاصطناعي — ارسمها معايا ٢: الشجرات والرسومات (AIT301)",
+        "driveId": "1l-oKbM9Uo7nveW1NkPm2nCd3Y-63Q4eq",
+        "duration": "14:20",
+        "seconds": 860,
+        "sizeMb": 13.6,
+        "embed": "https://drive.google.com/file/d/1l-oKbM9Uo7nveW1NkPm2nCd3Y-63Q4eq/preview",
+        "open": "https://drive.google.com/file/d/1l-oKbM9Uo7nveW1NkPm2nCd3Y-63Q4eq/view"
       }
     ],
     "java": [
