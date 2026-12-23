@@ -86,15 +86,17 @@
       "past": false,
       "primaryLang": "en",
       "langs": {
-        "en": 34
+        "en": 46
       },
-      "questions": 34,
+      "questions": 46,
       "materials": "Expert Systems",
       "lectures": [
+        "Introduction to AI and Expert Systems",
+        "Knowledge Representation and Rule-Based Systems",
         "Professor's model-answer bank: Chapter One"
       ],
       "tables": 4,
-      "essays": 22
+      "essays": 24
     },
     {
       "slug": "health-and-safety",
