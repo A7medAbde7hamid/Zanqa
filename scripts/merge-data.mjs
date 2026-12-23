@@ -44,7 +44,7 @@ const hasArabic = s => /[\u0600-\u06FF]/.test(String(s ?? ''));
 // Page headers that leaked in when a question-bank PDF was converted.
 const HEADER = /\s*Question Bank\s*[–—-]\s*Introduction to Computer Programming\s*\(Java\)\s*$/i;
 
-const REPLACE = new Set(['datasci', 'expert']);
+const REPLACE = new Set(['datasci']);
 
 const report = { generatedAt: new Date().toISOString(), dropped: [], sameStem: [], cleaned: [], counts: {} };
 
@@ -169,9 +169,10 @@ for (const [stem, { raw, questions }] of Object.entries(theirs)) {
   const entry = Object.entries(MAP).find(([, m]) => m.stem === stem);
   const meta = entry ? entry[1] : { name: stem, ar: '' };
   const mySrc = entry ? mine.find(s => s.id === entry[0]) : null;
-  // Data Science was replaced wholesale by the AIT304 bank (2026-12-23) and
-  // Expert Systems by the professor's Chapter One bank (2026-12-23); the
-  // exam-bank questions for both must not be merged back in.
+  // Data Science was replaced wholesale by the AIT304 bank (2026-12-23); the
+  // exam-bank questions for it must not be merged back in. Expert Systems keeps
+  // its own bank merged with the professor's Chapter One bank, so it is not in
+  // this set.
   const myQs = entry && !REPLACE.has(entry[0]) ? converted[entry[0]] : [];
 
   const keys = new Map();
