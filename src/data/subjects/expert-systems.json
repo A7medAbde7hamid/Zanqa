@@ -7,11 +7,456 @@
   "past": false,
   "primaryLang": "en",
   "langs": {
-    "en": 34
+    "en": 46
   },
   "lectures": [
     {
       "lecture_number": 1,
+      "lecture_title": "Introduction to AI and Expert Systems",
+      "topics": [
+        {
+          "topic_name": "AI and Expert System Fundamentals",
+          "questions": [
+            {
+              "question_id": "L01-Q003",
+              "type": "mcq",
+              "difficulty": "medium",
+              "question_text": "Which of the following is NOT a main objective of expert systems?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Supporting decision-making"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Diagnosing problems and faults"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Replacing all human experts completely"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Preserving expert knowledge for reuse"
+                }
+              ],
+              "correct_answer": "C",
+              "explanation": "The lecture lists supporting decision-making, diagnosing problems, providing expertise, reducing time to solution, and preserving knowledge as objectives. Expert systems do not aim to completely replace human experts.",
+              "source": {
+                "lecture": "Introduction to AI and Expert Systems",
+                "topic": "AI and Expert System Fundamentals",
+                "page": 11,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "zanqa",
+              "tags": []
+            },
+            {
+              "question_id": "L01-Q004",
+              "type": "true_false",
+              "difficulty": "easy",
+              "question_text": "An expert system is a specialized application of Artificial Intelligence.",
+              "correct_answer": true,
+              "explanation": "The lecture states that expert systems are one of the applications of Artificial Intelligence.",
+              "correction": null,
+              "source": {
+                "lecture": "Introduction to AI and Expert Systems",
+                "topic": "AI and Expert System Fundamentals",
+                "page": 4,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "zanqa",
+              "tags": []
+            },
+            {
+              "question_id": "L01-Q006",
+              "type": "essay",
+              "difficulty": "hard",
+              "question_text": "Compare expert systems with conventional programs, explaining at least four differences.",
+              "max_score": 10,
+              "model_answer": "1) Traditional programs rely on algorithms, while expert systems rely on knowledge and rules. 2) In traditional programs, logic and data are often intertwined; in expert systems, knowledge is separated from inference. 3) Modifying a traditional program may require changing the program code, whereas expert systems allow rules to be modified. 4) Traditional programs are suitable for algorithmically defined problems; expert systems are suitable for problems that depend on expertise. 5) Traditional programs often only provide a result; expert systems can also explain the reasoning behind the result.",
+              "grading_rubric": [
+                {
+                  "criterion": "Algorithm vs knowledge-based",
+                  "description": "States traditional programs use algorithms, expert systems use knowledge and rules.",
+                  "points": 2
+                },
+                {
+                  "criterion": "Logic/data separation",
+                  "description": "Explains that expert systems separate knowledge from inference.",
+                  "points": 2
+                },
+                {
+                  "criterion": "Modifiability",
+                  "description": "Explains that expert system rules can be modified more easily than program code.",
+                  "points": 2
+                },
+                {
+                  "criterion": "Problem suitability",
+                  "description": "Distinguishes algorithmic problems from expertise-based problems.",
+                  "points": 2
+                },
+                {
+                  "criterion": "Explanation capability",
+                  "description": "Notes that expert systems can explain their reasoning.",
+                  "points": 2
+                }
+              ],
+              "grading_notes": "Accept any four differences accurately drawn from the lecture's comparison.",
+              "source": {
+                "lecture": "Introduction to AI and Expert Systems",
+                "topic": "AI and Expert System Fundamentals",
+                "page": 11,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "zanqa",
+              "tags": []
+            }
+          ]
+        },
+        {
+          "topic_name": "Components of an Expert System",
+          "questions": [
+            {
+              "question_id": "L01-Q009",
+              "type": "mcq",
+              "difficulty": "medium",
+              "question_text": "What is the role of the Explanation Facility in an expert system?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Stores specialized facts and rules"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Applies rules to derive conclusions"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Explains the reasoning behind conclusions and identifies rules used"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Allows users to enter data"
+                }
+              ],
+              "correct_answer": "C",
+              "explanation": "The lecture states that the explanation facility explains the reasoning behind conclusions and identifies the rules used.",
+              "source": {
+                "lecture": "Introduction to AI and Expert Systems",
+                "topic": "Components of an Expert System",
+                "page": 9,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "zanqa",
+              "tags": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lecture_number": 2,
+      "lecture_title": "Knowledge Representation and Rule-Based Systems",
+      "topics": [
+        {
+          "topic_name": "Knowledge Representation",
+          "questions": [
+            {
+              "question_id": "L02-Q001",
+              "type": "mcq",
+              "difficulty": "easy",
+              "question_text": "What is Declarative Knowledge?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Knowledge about how to perform a task"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Factual statements such as 'Birds have wings' or 'Cairo is in Egypt'"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Knowledge represented as IF-THEN rules"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Procedural steps for problem solving"
+                }
+              ],
+              "correct_answer": "B",
+              "explanation": "The lecture defines declarative knowledge as factual statements like 'Birds have wings', 'Ahmed is an engineer', and 'Cairo is in Egypt'.",
+              "source": {
+                "lecture": "Knowledge Representation and Rule-Based Systems",
+                "topic": "Knowledge Representation",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "zanqa",
+              "tags": []
+            },
+            {
+              "question_id": "L02-Q002",
+              "type": "mcq",
+              "difficulty": "medium",
+              "question_text": "What is Procedural Knowledge?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Factual statements about the world"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Knowledge about how to perform something, often represented as IF-THEN rules"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Declarative facts stored in a database"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Knowledge about relationships between concepts"
+                }
+              ],
+              "correct_answer": "B",
+              "explanation": "The lecture defines procedural knowledge as knowledge about how something is performed, such as 'IF temperature > 100 THEN turn cooling system ON'.",
+              "source": {
+                "lecture": "Knowledge Representation and Rule-Based Systems",
+                "topic": "Knowledge Representation",
+                "page": 2,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "zanqa",
+              "tags": []
+            },
+            {
+              "question_id": "L02-Q003",
+              "type": "mcq",
+              "difficulty": "medium",
+              "question_text": "Which of the following is a method of Knowledge Representation?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Production Rules"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Semantic Networks"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Frames"
+                },
+                {
+                  "option_id": "D",
+                  "text": "All of the above"
+                }
+              ],
+              "correct_answer": "D",
+              "explanation": "The lecture lists Production Rules, Semantic Networks, Frames, and Logic as methods of knowledge representation.",
+              "source": {
+                "lecture": "Knowledge Representation and Rule-Based Systems",
+                "topic": "Knowledge Representation",
+                "page": 14,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "zanqa",
+              "tags": []
+            },
+            {
+              "question_id": "L02-Q004",
+              "type": "true_false",
+              "difficulty": "easy",
+              "question_text": "Facts are pieces of information that the system considers to be true.",
+              "correct_answer": true,
+              "explanation": "The lecture defines a fact as information that the system considers true, such as 'Patient(Fahmy)' or 'HasFever(Fahmy)'.",
+              "correction": null,
+              "source": {
+                "lecture": "Knowledge Representation and Rule-Based Systems",
+                "topic": "Knowledge Representation",
+                "page": 3,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "zanqa",
+              "tags": []
+            }
+          ]
+        },
+        {
+          "topic_name": "Production Rules and Inference",
+          "questions": [
+            {
+              "question_id": "L02-Q008",
+              "type": "mcq",
+              "difficulty": "medium",
+              "question_text": "What is Forward Chaining?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Goal-driven reasoning that starts with a hypothesis"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Data-driven reasoning that starts with available facts and derives conclusions"
+                },
+                {
+                  "option_id": "C",
+                  "text": "A method for storing facts in a database"
+                },
+                {
+                  "option_id": "D",
+                  "text": "A type of user interface"
+                }
+              ],
+              "correct_answer": "B",
+              "explanation": "The lecture states that forward chaining is data-driven reasoning that starts from known facts and proceeds forward to derive conclusions.",
+              "source": {
+                "lecture": "Knowledge Representation and Rule-Based Systems",
+                "topic": "Production Rules and Inference",
+                "page": 17,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "zanqa",
+              "tags": []
+            },
+            {
+              "question_id": "L02-Q009",
+              "type": "mcq",
+              "difficulty": "medium",
+              "question_text": "What is Backward Chaining?",
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Data-driven reasoning that starts with facts"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Goal-driven reasoning that starts with a goal or hypothesis and searches for evidence to support it"
+                },
+                {
+                  "option_id": "C",
+                  "text": "A method for sorting data"
+                },
+                {
+                  "option_id": "D",
+                  "text": "A type of production rule"
+                }
+              ],
+              "correct_answer": "B",
+              "explanation": "The lecture states that backward chaining is goal-driven reasoning that starts with a goal or hypothesis and determines whether it can be supported.",
+              "source": {
+                "lecture": "Knowledge Representation and Rule-Based Systems",
+                "topic": "Production Rules and Inference",
+                "page": 17,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "zanqa",
+              "tags": []
+            },
+            {
+              "question_id": "L02-Q012",
+              "type": "true_false",
+              "difficulty": "easy",
+              "question_text": "Forward chaining starts with a goal or hypothesis to determine whether it can be supported.",
+              "correct_answer": false,
+              "explanation": "Forward chaining starts with available facts and derives conclusions. Backward chaining starts with a goal or hypothesis.",
+              "correction": "Forward chaining starts with available facts, while backward chaining starts with a goal or hypothesis.",
+              "source": {
+                "lecture": "Knowledge Representation and Rule-Based Systems",
+                "topic": "Production Rules and Inference",
+                "page": 17,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "zanqa",
+              "tags": []
+            },
+            {
+              "question_id": "L02-Q015",
+              "type": "essay",
+              "difficulty": "hard",
+              "question_text": "Design an expert system for diagnosing air conditioner faults. Write three production rules and explain how the inference engine would use them.",
+              "max_score": 10,
+              "model_answer": "Rule 1: IF the air conditioner does not operate AND the power supply is disconnected THEN the problem is a power supply interruption. Rule 2: IF the air conditioner operates AND cooling is weak THEN check the refrigerant level. Rule 3: IF the air conditioner does not operate AND the power supply is connected THEN check the electrical fuse. The inference engine matches facts entered by the user (e.g., whether the unit operates, whether power is connected, whether cooling is weak) with the conditions of the rules, identifies the applicable rule, and derives the appropriate conclusion. For example, if the user enters that the unit does not operate and the power supply is disconnected, the inference engine fires Rule 1 and concludes that the problem is a power supply interruption.",
+              "grading_rubric": [
+                {
+                  "criterion": "Rule 1",
+                  "description": "Provides a valid IF-THEN rule for power supply interruption.",
+                  "points": 2
+                },
+                {
+                  "criterion": "Rule 2",
+                  "description": "Provides a valid IF-THEN rule for weak cooling.",
+                  "points": 2
+                },
+                {
+                  "criterion": "Rule 3",
+                  "description": "Provides a valid IF-THEN rule for electrical fuse check.",
+                  "points": 2
+                },
+                {
+                  "criterion": "Inference engine explanation",
+                  "description": "Explains how the inference engine matches facts with rule conditions and derives conclusions.",
+                  "points": 2
+                },
+                {
+                  "criterion": "Example application",
+                  "description": "Provides a concrete example of applying a rule to reach a conclusion.",
+                  "points": 2
+                }
+              ],
+              "grading_notes": "Accept any valid rules and explanation that correctly demonstrate the use of production rules and inference.",
+              "source": {
+                "lecture": "Knowledge Representation and Rule-Based Systems",
+                "topic": "Production Rules and Inference",
+                "page": 20,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "zanqa",
+              "tags": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "lecture_number": 3,
       "lecture_title": "Professor's model-answer bank: Chapter One",
       "topics": [
         {
