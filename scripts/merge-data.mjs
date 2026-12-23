@@ -44,6 +44,8 @@ const hasArabic = s => /[\u0600-\u06FF]/.test(String(s ?? ''));
 // Page headers that leaked in when a question-bank PDF was converted.
 const HEADER = /\s*Question Bank\s*[–—-]\s*Introduction to Computer Programming\s*\(Java\)\s*$/i;
 
+const REPLACE = new Set(['datasci']);
+
 const report = { generatedAt: new Date().toISOString(), dropped: [], sameStem: [], cleaned: [], counts: {} };
 
 const dedupeKey = q => {
@@ -73,7 +75,7 @@ for (const file of fs.readdirSync(SUB_DIR).filter(f => f.endsWith('.json'))) {
           if (o.text !== b) report.cleaned.push({ bank: stem, id: qq.question_id, field: 'option ' + o.option_id, before: b, after: o.text });
         }
         qq.lang = hasArabic(qq.question_text) ? 'ar' : 'en';
-        qq.origin = 'zanqa';
+        qq.origin = qq.origin || 'zanqa';
         qq.tags = qq.tags || [];
         questions.push({ lec, topic, q: qq });
       }
@@ -167,7 +169,9 @@ for (const [stem, { raw, questions }] of Object.entries(theirs)) {
   const entry = Object.entries(MAP).find(([, m]) => m.stem === stem);
   const meta = entry ? entry[1] : { name: stem, ar: '' };
   const mySrc = entry ? mine.find(s => s.id === entry[0]) : null;
-  const myQs = entry ? converted[entry[0]] : [];
+  // Data Science was replaced wholesale by the AIT304 bank (2026-12-23); the
+  // exam-bank questions for it must not be merged back in.
+  const myQs = entry && !REPLACE.has(entry[0]) ? converted[entry[0]] : [];
 
   const keys = new Map();
   const stems = new Map();
