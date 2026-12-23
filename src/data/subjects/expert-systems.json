@@ -1,1600 +1,1065 @@
 {
- "key": "Expert Systems",
- "name": "Expert Systems",
- "nameAr": "الأنظمة الخبيرة",
- "when": "2026-12-16T09:00:00+02:00",
- "room": "G202",
- "past": false,
- "primaryLang": "en",
- "langs": {
-  "en": 26,
-  "ar": 26
- },
- "lectures": [
-  {
-   "lecture_number": 1,
-   "lecture_title": "Introduction to AI and Expert Systems",
-   "topics": [
+  "key": "Expert Systems",
+  "name": "Expert Systems",
+  "nameAr": "الأنظمة الخبيرة",
+  "when": "2026-12-16T09:00:00+02:00",
+  "room": "G202",
+  "past": false,
+  "primaryLang": "en",
+  "langs": {
+    "en": 34
+  },
+  "lectures": [
     {
-     "topic_name": "AI and Expert System Fundamentals",
-     "questions": [
-      {
-       "question_id": "L01-Q001",
-       "type": "mcq",
-       "difficulty": "easy",
-       "question_text": "What is Artificial Intelligence (AI)?",
-       "options": [
+      "lecture_number": 1,
+      "lecture_title": "Professor's model-answer bank: Chapter One",
+      "topics": [
         {
-         "option_id": "A",
-         "text": "A branch of computer science that aims to develop systems capable of performing tasks that typically require human intelligence"
+          "topic_name": "Definitions",
+          "questions": [
+            {
+              "question_id": "ESQ-001",
+              "type": "essay",
+              "difficulty": "easy",
+              "question_text": "Define: Artificial Intelligence (AI).",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Definitions",
+                "page": 11,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "A branch of computer science that aims to develop systems capable of performing tasks that typically require human intelligence, such as learning, reasoning, and problem solving.",
+              "mark_points": [
+                "A branch of computer science",
+                "Tasks that typically require human intelligence",
+                "Examples: learning, reasoning, problem solving"
+              ],
+              "max_score": 4
+            },
+            {
+              "question_id": "ESQ-002",
+              "type": "essay",
+              "difficulty": "easy",
+              "question_text": "Define: Expert Systems.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Definitions",
+                "page": 11,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "Computer programs that use specialized knowledge and inference rules to solve specific problems in a way that simulates certain aspects of human expert reasoning.",
+              "mark_points": [
+                "Computer programs",
+                "Specialized knowledge and inference rules",
+                "Simulates aspects of human expert reasoning"
+              ],
+              "max_score": 4
+            },
+            {
+              "question_id": "ESQ-003",
+              "type": "essay",
+              "difficulty": "easy",
+              "question_text": "Define: Knowledge Base.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Definitions",
+                "page": 11,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "The component that contains the facts, rules, and specialized knowledge required to solve problems in a particular domain.",
+              "mark_points": [
+                "Facts and rules",
+                "Specialized knowledge of one domain"
+              ],
+              "max_score": 4
+            },
+            {
+              "question_id": "ESQ-004",
+              "type": "essay",
+              "difficulty": "easy",
+              "question_text": "Define: Inference Engine.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Definitions",
+                "page": 11,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "The component responsible for applying rules to available facts to derive conclusions and make recommendations.",
+              "mark_points": [
+                "Applies rules to available facts",
+                "Derives conclusions and recommendations"
+              ],
+              "max_score": 4
+            },
+            {
+              "question_id": "ESQ-005",
+              "type": "essay",
+              "difficulty": "easy",
+              "question_text": "Define: User Interface.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Definitions",
+                "page": 11,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "The means through which users interact with a system to enter information and receive results.",
+              "mark_points": [
+                "Users interact with the system",
+                "Enter information and receive results"
+              ],
+              "max_score": 4
+            },
+            {
+              "question_id": "ESQ-006",
+              "type": "essay",
+              "difficulty": "medium",
+              "question_text": "What is an expert system? What are its main objectives?",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Definitions",
+                "page": 11,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "An expert system is a computer-based system that uses specialized knowledge in a particular domain, together with logical rules and inference mechanisms, to provide solutions or recommendations for specific problems. Its main objectives include: supporting decision-making; diagnosing problems and faults; providing specialized expertise when needed; reducing the time required to reach a solution; preserving expert knowledge so that it can be reused.",
+              "mark_points": [
+                "Definition: computer-based system using specialized knowledge plus logical rules and inference",
+                "Supporting decision-making",
+                "Diagnosing problems and faults",
+                "Providing specialized expertise when needed",
+                "Reducing the time to reach a solution",
+                "Preserving expert knowledge for reuse"
+              ],
+              "max_score": 10
+            },
+            {
+              "question_id": "ESQ-007",
+              "type": "essay",
+              "difficulty": "medium",
+              "question_text": "Define Knowledge Engineering and explain its importance.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Definitions",
+                "page": 12,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "Knowledge Engineering is the process of collecting knowledge from human experts and specialized sources, then analyzing, organizing, and representing that knowledge in a form that an expert system can use. Its importance lies in transforming human expertise into organized facts and rules, allowing computers to analyze problems and derive appropriate solutions.",
+              "mark_points": [
+                "Definition: collecting knowledge from experts and specialized sources",
+                "Then analyzing, organizing and representing it in a usable form",
+                "Importance: turns human expertise into organized facts and rules",
+                "Lets the computer analyze problems and derive solutions"
+              ],
+              "max_score": 8
+            },
+            {
+              "question_id": "ESQ-008",
+              "type": "essay",
+              "difficulty": "medium",
+              "question_text": "What are Production Rules? Give an example.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Definitions",
+                "page": 12,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "Production Rules are a method of representing knowledge in the form of conditions and conclusions. They are commonly written using the following structure: IF condition THEN conclusion. This means that if a specified condition is satisfied, the system derives a conclusion or recommends an appropriate action. Example: IF temperature is high THEN check cooling system. This rule means that when the temperature is high, the cooling system should be checked.",
+              "mark_points": [
+                "Knowledge represented as conditions and conclusions",
+                "Structure: IF condition THEN conclusion",
+                "If the condition is satisfied the system concludes or acts",
+                "A worked example in IF-THEN form"
+              ],
+              "max_score": 8
+            },
+            {
+              "question_id": "ESQ-009",
+              "type": "essay",
+              "difficulty": "medium",
+              "question_text": "Define Domain Expert and Knowledge Engineer. Explain the difference between them.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Definitions",
+                "page": 12,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "Domain Expert: A person who possesses specialized knowledge and practical experience in a particular field, such as medicine, electrical engineering, or industrial maintenance. Knowledge Engineer: A person responsible for acquiring knowledge from domain experts and transforming it into facts and rules that an expert system can use. The main difference is that the domain expert provides specialized knowledge, while the knowledge engineer organizes and represents that knowledge within the computer system.",
+              "mark_points": [
+                "Domain expert: specialized knowledge and practical experience in a field",
+                "Knowledge engineer: acquires that knowledge and turns it into facts and rules",
+                "Difference: the expert owns the knowledge, the engineer represents it in the system"
+              ],
+              "max_score": 8
+            }
+          ]
         },
         {
-         "option_id": "B",
-         "text": "A programming language used for web development"
+          "topic_name": "Explanation",
+          "questions": [
+            {
+              "question_id": "ESQ-010",
+              "type": "essay",
+              "difficulty": "medium",
+              "question_text": "Explain the main components of an expert system and the function of each component.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Explanation",
+                "page": 13,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "A traditional expert system consists of several main components: 1) Knowledge Base: stores specialized facts and rules. 2) Inference Engine: applies rules and derives conclusions. 3) Working Memory: stores facts and information related to the current problem. 4) User Interface: allows users to enter information and view results. 5) Explanation Facility: explains the reasoning behind conclusions and identifies the rules used. 6) Knowledge Acquisition Component: supports the collection, addition, and updating of knowledge, depending on the system's design.",
+              "mark_points": [
+                "Knowledge base: facts and rules",
+                "Inference engine: applies rules, derives conclusions",
+                "Working memory: facts about the current problem",
+                "User interface: input and results",
+                "Explanation facility: reasoning and rules used",
+                "Knowledge acquisition: collecting, adding and updating knowledge"
+              ],
+              "max_score": 10
+            },
+            {
+              "question_id": "ESQ-011",
+              "type": "essay",
+              "difficulty": "medium",
+              "question_text": "Explain how an expert system works, from receiving a problem to reaching a solution.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Explanation",
+                "page": 13,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "An expert system typically operates through the following steps: 1) The user enters the problem data. 2) The relevant facts are stored in working memory. 3) The inference engine examines the rules in the knowledge base. 4) The system identifies rules whose conditions match the available facts. 5) The system derives new conclusions or identifies appropriate actions. 6) The result or recommendation is presented to the user. 7) The explanation facility may explain how the conclusion was reached. Example: if a user reports that an electric motor is overheating, the system may use specialized rules to identify possible causes, such as excessive load or inadequate ventilation, and recommend appropriate inspections.",
+              "mark_points": [
+                "User enters the problem data",
+                "Facts stored in working memory",
+                "Inference engine examines the rules",
+                "Rules whose conditions match are selected",
+                "New conclusions or actions derived",
+                "Result presented to the user",
+                "Explanation facility can justify the conclusion",
+                "The motor-overheating example"
+              ],
+              "max_score": 10
+            },
+            {
+              "question_id": "ESQ-012",
+              "type": "essay",
+              "difficulty": "medium",
+              "question_text": "What is Knowledge Representation? Explain its main methods.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Explanation",
+                "page": 14,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "Knowledge Representation is the process of organizing information and expertise into a form that a computer can store, process, and use for reasoning. The main methods include: Production Rules, representing knowledge using IF-THEN rules; Semantic Networks, representing relationships between concepts; Frames, organizing knowledge into structured entities with attributes and values; and Logic, expressing facts and relationships using logical statements. The appropriate method depends on the nature of the problem and the design of the expert system.",
+              "mark_points": [
+                "Definition: organizing information so a computer can store, process and reason with it",
+                "Production rules: IF-THEN",
+                "Semantic networks: relationships between concepts",
+                "Frames: entities with attributes and values",
+                "Logic: facts and relationships as logical statements",
+                "Choice depends on the problem and the system design"
+              ],
+              "max_score": 8
+            },
+            {
+              "question_id": "ESQ-013",
+              "type": "essay",
+              "difficulty": "medium",
+              "question_text": "Explain the main applications of expert systems, giving an example of each.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Explanation",
+                "page": 14,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "The main applications are: 1) Medicine: analyzing symptoms and identifying possible diagnoses. 2) Industry: diagnosing faults in machines and industrial equipment. 3) Agriculture: identifying plant diseases and recommending suitable treatments. 4) Education: providing learning guidance based on students' mistakes. 5) Banking: supporting risk assessment and decision-making based on predefined rules. 6) Electrical Engineering: assisting in the diagnosis of electrical circuit and power system faults. In sensitive applications, particularly medicine and industrial safety, expert-system recommendations should be reviewed by qualified professionals.",
+              "mark_points": [
+                "Medicine: symptoms and possible diagnoses",
+                "Industry: faults in machines and equipment",
+                "Agriculture: plant diseases and treatments",
+                "Education: guidance from students' mistakes",
+                "Banking: risk assessment and decisions by rules",
+                "Electrical engineering: circuit and power system faults",
+                "Sensitive fields: results reviewed by specialists"
+              ],
+              "max_score": 10
+            },
+            {
+              "question_id": "ESQ-014",
+              "type": "essay",
+              "difficulty": "medium",
+              "question_text": "Explain the main advantages and disadvantages of expert systems.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Explanation",
+                "page": 15,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "Advantages: fast processing of well-defined problems; continuous availability of stored specialized knowledge; consistent decisions when the same rules are applied; ability to explain conclusions in many rule-based systems; preservation and documentation of human expertise. Disadvantages: difficulty in acquiring knowledge from experts; potentially high development and maintenance costs; limited ability to handle unfamiliar cases not represented in the knowledge base; dependence on the quality and accuracy of the rules and facts; need for regular knowledge-base updates.",
+              "mark_points": [
+                "Advantages: speed on well-defined problems",
+                "Advantages: knowledge always available, consistent decisions",
+                "Advantages: explanation in rule-based systems, expertise preserved",
+                "Disadvantages: knowledge acquisition is hard, costs can be high",
+                "Disadvantages: unfamiliar cases, quality of rules and facts, constant updates"
+              ],
+              "max_score": 10
+            }
+          ]
         },
         {
-         "option_id": "C",
-         "text": "A type of database management system"
+          "topic_name": "Comparison",
+          "questions": [
+            {
+              "question_id": "ESQ-015",
+              "type": "essay",
+              "difficulty": "hard",
+              "question_text": "Compare Artificial Intelligence and Expert Systems.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Comparison",
+                "page": 15,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "Concept: Artificial Intelligence is a broad field concerned with developing intelligent systems; Expert Systems are a specialized application of AI. Objective: AI performs tasks such as learning, planning, and reasoning; Expert Systems solve specialized problems using domain knowledge. Methods: AI uses machine learning, reasoning, planning, and others; Expert Systems use knowledge bases and inference engines in traditional systems. Example: an image-recognition system for AI; a system for diagnosing equipment faults for Expert Systems.",
+              "mark_points": [
+                "Concept: broad field vs specialized application of AI",
+                "Objective: learning/planning/reasoning vs specialized problems with domain knowledge",
+                "Methods: machine learning and reasoning vs knowledge bases and inference engines",
+                "Example: image recognition vs equipment-fault diagnosis"
+              ],
+              "max_score": 8
+            },
+            {
+              "question_id": "ESQ-016",
+              "type": "essay",
+              "difficulty": "hard",
+              "question_text": "Compare an expert system with a human expert.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Comparison",
+                "page": 15,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "Source of knowledge: the expert system's knowledge is represented within the system; the human expert's comes from education, experience, and practical learning. Working speed: the expert system is fast for problems within its designed scope; the human expert varies according to the person and problem. Unfamiliar cases: the expert system may struggle outside its knowledge domain; the human expert can use judgment and broader experience. Availability: the expert system can operate whenever the system is available; the human expert may not always be available and requires rest. Explanation: the expert system can present the rules used; the human expert can explain decisions using professional experience. Flexibility: the expert system is limited by the knowledge and capabilities represented in the system; the human expert is often more flexible in complex or unfamiliar situations.",
+              "mark_points": [
+                "Source of knowledge",
+                "Working speed",
+                "Unfamiliar cases",
+                "Availability",
+                "Explanation",
+                "Flexibility"
+              ],
+              "max_score": 10
+            },
+            {
+              "question_id": "ESQ-017",
+              "type": "essay",
+              "difficulty": "hard",
+              "question_text": "Compare the Knowledge Base and Working Memory.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Comparison",
+                "page": 16,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "Content: the knowledge base holds specialized facts and rules; working memory holds facts about the current case and temporary results. Function: the knowledge base provides the knowledge needed for problem-solving; working memory holds information about the problem during reasoning. Usage: the knowledge base is used across multiple cases; working memory usually changes from one case to another. Example: the knowledge base holds a rule stating that excessive load may increase motor temperature; working memory holds the fact that the current motor is operating under excessive load.",
+              "mark_points": [
+                "Content: specialized facts and rules vs facts of the current case",
+                "Function: knowledge for solving vs holding the problem while reasoning",
+                "Usage: many cases vs changes case by case",
+                "Example: the rule vs the current motor's fact"
+              ],
+              "max_score": 8
+            },
+            {
+              "question_id": "ESQ-018",
+              "type": "essay",
+              "difficulty": "hard",
+              "question_text": "Compare Forward Chaining and Backward Chaining.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Comparison",
+                "page": 16,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "Starting point: forward chaining starts from the available facts; backward chaining starts from a goal or hypothesis to be verified. Reasoning direction: forward chaining goes from facts to conclusions; backward chaining goes from a goal to the evidence needed. Objective: forward chaining discovers conclusions that follow from known facts; backward chaining determines whether a specific hypothesis is supported. Application: forward chaining diagnoses a problem from observed symptoms; backward chaining tests whether a particular fault is the cause. Example of forward chaining: fact, the motor temperature is high; rule, IF the temperature is high THEN check the cooling system; conclusion, the system recommends checking the cooling system. Example of backward chaining: goal, determine whether the cooling system is faulty; the system examines the facts and evidence related to this goal; it determines whether the conditions required to support the conclusion are satisfied.",
+              "mark_points": [
+                "Starting point: facts vs goal or hypothesis",
+                "Reasoning direction: facts to conclusions vs goal to evidence",
+                "Objective: conclusions from facts vs testing a hypothesis",
+                "Application: diagnosis from symptoms vs testing a suspected fault",
+                "Both worked examples"
+              ],
+              "max_score": 12
+            }
+          ]
         },
         {
-         "option_id": "D",
-         "text": "A hardware component for data storage"
+          "topic_name": "Fill in the blanks",
+          "questions": [
+            {
+              "question_id": "ESQ-019",
+              "type": "essay",
+              "difficulty": "medium",
+              "question_text": "Complete the following statements: 1) An expert system is an application of ______. 2) The component that contains specialized facts and rules is called the ______. 3) The component responsible for applying rules and deriving conclusions is called the ______. 4) A person who possesses specialized knowledge in a particular field is called a ______. 5) A production rule commonly consists of IF and ______. 6) The process of collecting and organizing knowledge to build an expert system is called ______.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Fill in the blanks",
+                "page": 17,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "1) Artificial Intelligence. 2) Knowledge Base. 3) Inference Engine. 4) Domain Expert. 5) THEN. 6) Knowledge Engineering.",
+              "mark_points": [
+                "1) Artificial Intelligence",
+                "2) Knowledge Base",
+                "3) Inference Engine",
+                "4) Domain Expert",
+                "5) THEN",
+                "6) Knowledge Engineering"
+              ],
+              "max_score": 6
+            },
+            {
+              "question_id": "ESQ-020",
+              "type": "essay",
+              "difficulty": "medium",
+              "question_text": "Complete the following statements: 1) Forward chaining starts with ______ to derive conclusions. 2) Backward chaining starts with a ______ to determine whether it can be supported. 3) The component that allows users to enter data and receive results is the ______. 4) The Explanation Facility helps clarify the ______ that led to a conclusion. 5) A historical medical expert system is called ______.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Fill in the blanks",
+                "page": 18,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "1) Available facts. 2) Goal or hypothesis. 3) User Interface. 4) Rules and reasoning. 5) MYCIN.",
+              "mark_points": [
+                "1) Available facts",
+                "2) Goal or hypothesis",
+                "3) User Interface",
+                "4) Rules and reasoning",
+                "5) MYCIN"
+              ],
+              "max_score": 5
+            }
+          ]
+        },
+        {
+          "topic_name": "True/False and MCQ",
+          "questions": [
+            {
+              "question_id": "ESQ-021",
+              "type": "true_false",
+              "difficulty": "easy",
+              "question_text": "The knowledge base contains specialized facts and rules.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "True/False and MCQ",
+                "page": 18,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "correct_answer": true,
+              "explanation": "True. The knowledge base is the component that stores the domain's facts and rules."
+            },
+            {
+              "question_id": "ESQ-022",
+              "type": "true_false",
+              "difficulty": "easy",
+              "question_text": "The inference engine is the same as the user interface.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "True/False and MCQ",
+                "page": 18,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "correct_answer": false,
+              "explanation": "False. The inference engine applies rules, while the user interface enables interaction with the user."
+            },
+            {
+              "question_id": "ESQ-023",
+              "type": "true_false",
+              "difficulty": "easy",
+              "question_text": "Expert systems can be used to diagnose industrial equipment faults.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "True/False and MCQ",
+                "page": 18,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "correct_answer": true,
+              "explanation": "True. Industry is one of the main application areas, for diagnosing faults in machines and industrial equipment."
+            },
+            {
+              "question_id": "ESQ-024",
+              "type": "true_false",
+              "difficulty": "medium",
+              "question_text": "Every expert system must learn autonomously from data.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "True/False and MCQ",
+                "page": 18,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "correct_answer": false,
+              "explanation": "False. Traditional expert systems generally rely on knowledge and rules provided by experts; autonomous learning is not required."
+            },
+            {
+              "question_id": "ESQ-025",
+              "type": "true_false",
+              "difficulty": "easy",
+              "question_text": "Forward chaining uses available facts to derive new conclusions.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "True/False and MCQ",
+                "page": 18,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "correct_answer": true,
+              "explanation": "True. Forward chaining starts from the available facts and reasons towards conclusions."
+            },
+            {
+              "question_id": "ESQ-026",
+              "type": "true_false",
+              "difficulty": "easy",
+              "question_text": "Expert systems are limited to the medical field.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "True/False and MCQ",
+                "page": 18,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "correct_answer": false,
+              "explanation": "False. Expert systems are used in medicine, industry, agriculture, engineering, and other fields."
+            },
+            {
+              "question_id": "ESQ-027",
+              "type": "true_false",
+              "difficulty": "easy",
+              "question_text": "Knowledge can be represented using IF-THEN rules.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "True/False and MCQ",
+                "page": 18,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "correct_answer": true,
+              "explanation": "True. Production rules represent knowledge as IF condition THEN conclusion."
+            },
+            {
+              "question_id": "ESQ-028",
+              "type": "mcq",
+              "difficulty": "easy",
+              "question_text": "Which component is responsible for applying knowledge rules?",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "True/False and MCQ",
+                "page": 19,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "User Interface"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Inference Engine"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Keyboard"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Screen"
+                }
+              ],
+              "correct_answer": "B",
+              "explanation": "The inference engine applies the rules in the knowledge base to the facts to derive conclusions."
+            },
+            {
+              "question_id": "ESQ-029",
+              "type": "mcq",
+              "difficulty": "easy",
+              "question_text": "Which of the following represents a production rule?",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "True/False and MCQ",
+                "page": 19,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "An expert system is a computer program."
+                },
+                {
+                  "option_id": "B",
+                  "text": "IF temperature is high THEN check the cooling system."
+                },
+                {
+                  "option_id": "C",
+                  "text": "A computer is an electronic device."
+                },
+                {
+                  "option_id": "D",
+                  "text": "Knowledge is important."
+                }
+              ],
+              "correct_answer": "B",
+              "explanation": "A production rule has the form IF condition THEN conclusion; option B is the only one in that form."
+            },
+            {
+              "question_id": "ESQ-030",
+              "type": "mcq",
+              "difficulty": "medium",
+              "question_text": "Which reasoning method starts with a goal and searches for evidence to support it?",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "True/False and MCQ",
+                "page": 19,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Forward Chaining"
+                },
+                {
+                  "option_id": "B",
+                  "text": "Backward Chaining"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Image Processing"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Data Sorting"
+                }
+              ],
+              "correct_answer": "B",
+              "explanation": "Backward chaining starts from a goal or hypothesis and works back to the evidence needed to support it."
+            },
+            {
+              "question_id": "ESQ-031",
+              "type": "mcq",
+              "difficulty": "easy",
+              "question_text": "Who is responsible for transforming expert knowledge into rules that a computer can use?",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "True/False and MCQ",
+                "page": 20,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "Knowledge Engineer"
+                },
+                {
+                  "option_id": "B",
+                  "text": "End User Only"
+                },
+                {
+                  "option_id": "C",
+                  "text": "Computer Operator"
+                },
+                {
+                  "option_id": "D",
+                  "text": "Network Manager"
+                }
+              ],
+              "correct_answer": "A",
+              "explanation": "The knowledge engineer acquires knowledge from the domain expert and represents it as facts and rules in the system."
+            },
+            {
+              "question_id": "ESQ-032",
+              "type": "mcq",
+              "difficulty": "easy",
+              "question_text": "Which of the following is a disadvantage of expert systems?",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "True/False and MCQ",
+                "page": 20,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "options": [
+                {
+                  "option_id": "A",
+                  "text": "The ability to store knowledge."
+                },
+                {
+                  "option_id": "B",
+                  "text": "The speed of applying rules."
+                },
+                {
+                  "option_id": "C",
+                  "text": "The difficulty of acquiring and updating knowledge."
+                },
+                {
+                  "option_id": "D",
+                  "text": "The ability to explain some conclusions."
+                }
+              ],
+              "correct_answer": "C",
+              "explanation": "Acquiring knowledge from experts and keeping the knowledge base up to date is one of the main disadvantages; the other options are advantages."
+            }
+          ]
+        },
+        {
+          "topic_name": "Applied and essay",
+          "questions": [
+            {
+              "question_id": "ESQ-033",
+              "type": "essay",
+              "difficulty": "hard",
+              "question_text": "An expert system for diagnosing air-conditioner faults uses these rules: Rule 1: IF the air conditioner does not operate AND the power supply is disconnected THEN the problem is a power supply interruption. Rule 2: IF the air conditioner operates AND cooling is weak THEN check the refrigerant level. Rule 3: IF the air conditioner does not operate AND the power supply is connected THEN check the electrical fuse. Answer: 1) What facts does the system need to know? 2) What is the result if the air conditioner does not operate and the power supply is disconnected? 3) What is the result if the air conditioner does not operate and the power supply is connected? 4) What is the role of the inference engine in this example? 5) Write an additional rule to diagnose another air conditioner problem.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Applied and essay",
+                "page": 20,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "1) The system needs to know whether the air conditioner is operating, whether the power supply is connected, and whether cooling is weak when the unit operates. 2) The system concludes that the problem is a power supply interruption, according to Rule 1. 3) The system recommends checking the electrical fuse, according to Rule 3. 4) The inference engine matches the facts entered by the user with the conditions of the rules, identifies the applicable rule, and derives the appropriate conclusion. 5) IF the air conditioner operates AND airflow is weak THEN inspect the air filter. This rule recommends inspecting the air filter when the unit operates but the airflow is weak.",
+              "mark_points": [
+                "1) Operating state, power supply state, cooling strength",
+                "2) Power supply interruption (Rule 1)",
+                "3) Check the electrical fuse (Rule 3)",
+                "4) Matches facts to rule conditions, selects the rule, derives the conclusion",
+                "5) A valid additional IF-THEN rule for another fault"
+              ],
+              "max_score": 10
+            },
+            {
+              "question_id": "ESQ-034",
+              "type": "essay",
+              "difficulty": "hard",
+              "question_text": "Write a short essay about expert systems, explaining their components, applications, advantages, and disadvantages.",
+              "source": {
+                "lecture": "Professor's model-answer bank: Chapter One",
+                "topic": "Applied and essay",
+                "page": 21,
+                "slide": null
+              },
+              "approval_status": "pending",
+              "review_notes": [],
+              "lang": "en",
+              "origin": "es-bank",
+              "tags": [],
+              "model_answer": "Expert systems are an important application of Artificial Intelligence. They use specialized knowledge to solve specific problems and provide recommendations or decision support. An expert system typically consists of a Knowledge Base, which stores facts and rules; an Inference Engine, which applies the rules to derive conclusions; Working Memory, which stores information about the current problem; a User Interface, which enables interaction with users; and an Explanation Facility, which explains the reasoning behind the results. Expert systems are used in several fields, including medical diagnosis, industrial maintenance, electrical fault analysis, agriculture, and financial decision support. Their main advantages include fast reasoning, the ability to preserve and reuse expertise, and consistent application of predefined rules. However, their limitations include the difficulty of acquiring expert knowledge, the need to update the knowledge base, and limited performance when dealing with unfamiliar situations. Expert systems remain useful tools for decision support. They can also be integrated with modern AI technologies to improve their capabilities, while their outputs should be reviewed by qualified professionals in sensitive applications.",
+              "mark_points": [
+                "Definition as an AI application using specialized knowledge",
+                "Components: knowledge base, inference engine, working memory, user interface, explanation facility",
+                "Applications across several fields",
+                "Advantages: speed, preserved expertise, consistent decisions",
+                "Disadvantages: knowledge acquisition, updates, unfamiliar cases",
+                "Closing point: still useful, integrate with modern AI, review in sensitive use"
+              ],
+              "max_score": 15
+            }
+          ]
         }
-       ],
-       "correct_answer": "A",
-       "explanation": "The lecture defines AI as a branch of computer science concerned with developing systems that can perform tasks that normally require human intelligence, such as reasoning, learning, decision making, problem solving, natural language processing, and computer vision.",
-       "source": {
-        "lecture": "Introduction to AI and Expert Systems",
-        "topic": "AI and Expert System Fundamentals",
-        "page": 3,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L01-Q002",
-       "type": "mcq",
-       "difficulty": "easy",
-       "question_text": "What is an Expert System?",
-       "options": [
-        {
-         "option_id": "A",
-         "text": "A computer program that uses specialized knowledge and inference rules to simulate human expert decision-making in a specific domain"
-        },
-        {
-         "option_id": "B",
-         "text": "A general-purpose programming language"
-        },
-        {
-         "option_id": "C",
-         "text": "A type of computer hardware"
-        },
-        {
-         "option_id": "D",
-         "text": "A network protocol"
-        }
-       ],
-       "correct_answer": "A",
-       "explanation": "The lecture defines an expert system as a computer-based system that uses specialized knowledge in a particular domain, together with logical rules and inference mechanisms, to provide solutions or recommendations.",
-       "source": {
-        "lecture": "Introduction to AI and Expert Systems",
-        "topic": "AI and Expert System Fundamentals",
-        "page": 4,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L01-Q003",
-       "type": "mcq",
-       "difficulty": "medium",
-       "question_text": "Which of the following is NOT a main objective of expert systems?",
-       "options": [
-        {
-         "option_id": "A",
-         "text": "Supporting decision-making"
-        },
-        {
-         "option_id": "B",
-         "text": "Diagnosing problems and faults"
-        },
-        {
-         "option_id": "C",
-         "text": "Replacing all human experts completely"
-        },
-        {
-         "option_id": "D",
-         "text": "Preserving expert knowledge for reuse"
-        }
-       ],
-       "correct_answer": "C",
-       "explanation": "The lecture lists supporting decision-making, diagnosing problems, providing expertise, reducing time to solution, and preserving knowledge as objectives. Expert systems do not aim to completely replace human experts.",
-       "source": {
-        "lecture": "Introduction to AI and Expert Systems",
-        "topic": "AI and Expert System Fundamentals",
-        "page": 11,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L01-Q004",
-       "type": "true_false",
-       "difficulty": "easy",
-       "question_text": "An expert system is a specialized application of Artificial Intelligence.",
-       "correct_answer": true,
-       "explanation": "The lecture states that expert systems are one of the applications of Artificial Intelligence.",
-       "correction": null,
-       "source": {
-        "lecture": "Introduction to AI and Expert Systems",
-        "topic": "AI and Expert System Fundamentals",
-        "page": 4,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L01-Q005",
-       "type": "true_false",
-       "difficulty": "medium",
-       "question_text": "Every expert system must learn autonomously from data.",
-       "correct_answer": false,
-       "explanation": "Traditional expert systems generally rely on knowledge and rules provided by experts; autonomous learning is not required. The lecture notes that traditional expert systems depend on knowledge and rules specified by experts.",
-       "correction": "Traditional expert systems generally rely on knowledge and rules provided by experts; autonomous learning is not a requirement.",
-       "source": {
-        "lecture": "Introduction to AI and Expert Systems",
-        "topic": "AI and Expert System Fundamentals",
-        "page": 18,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L01-Q006",
-       "type": "essay",
-       "difficulty": "hard",
-       "question_text": "Compare expert systems with conventional programs, explaining at least four differences.",
-       "max_score": 10,
-       "model_answer": "1) Traditional programs rely on algorithms, while expert systems rely on knowledge and rules. 2) In traditional programs, logic and data are often intertwined; in expert systems, knowledge is separated from inference. 3) Modifying a traditional program may require changing the program code, whereas expert systems allow rules to be modified. 4) Traditional programs are suitable for algorithmically defined problems; expert systems are suitable for problems that depend on expertise. 5) Traditional programs often only provide a result; expert systems can also explain the reasoning behind the result.",
-       "grading_rubric": [
-        {
-         "criterion": "Algorithm vs knowledge-based",
-         "description": "States traditional programs use algorithms, expert systems use knowledge and rules.",
-         "points": 2
-        },
-        {
-         "criterion": "Logic/data separation",
-         "description": "Explains that expert systems separate knowledge from inference.",
-         "points": 2
-        },
-        {
-         "criterion": "Modifiability",
-         "description": "Explains that expert system rules can be modified more easily than program code.",
-         "points": 2
-        },
-        {
-         "criterion": "Problem suitability",
-         "description": "Distinguishes algorithmic problems from expertise-based problems.",
-         "points": 2
-        },
-        {
-         "criterion": "Explanation capability",
-         "description": "Notes that expert systems can explain their reasoning.",
-         "points": 2
-        }
-       ],
-       "grading_notes": "Accept any four differences accurately drawn from the lecture's comparison.",
-       "source": {
-        "lecture": "Introduction to AI and Expert Systems",
-        "topic": "AI and Expert System Fundamentals",
-        "page": 11,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      }
-     ]
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Q11 - Artificial Intelligence vs Expert Systems",
+      "columns": [
+        "Comparison Aspect",
+        "Artificial Intelligence",
+        "Expert Systems"
+      ],
+      "rows": [
+        [
+          "Concept",
+          "A broad field concerned with developing intelligent systems",
+          "A specialized application of AI"
+        ],
+        [
+          "Objective",
+          "Performing tasks such as learning, planning, and reasoning",
+          "Solving specialized problems using domain knowledge"
+        ],
+        [
+          "Methods",
+          "Machine learning, reasoning, planning, and others",
+          "Knowledge bases and inference engines in traditional systems"
+        ],
+        [
+          "Example",
+          "An image-recognition system",
+          "A system for diagnosing equipment faults"
+        ]
+      ]
     },
     {
-     "topic_name": "Components of an Expert System",
-     "questions": [
-      {
-       "question_id": "L01-Q007",
-       "type": "mcq",
-       "difficulty": "easy",
-       "question_text": "Which component of an expert system contains specialized facts and rules?",
-       "options": [
-        {
-         "option_id": "A",
-         "text": "Inference Engine"
-        },
-        {
-         "option_id": "B",
-         "text": "Knowledge Base"
-        },
-        {
-         "option_id": "C",
-         "text": "User Interface"
-        },
-        {
-         "option_id": "D",
-         "text": "Explanation Facility"
-        }
-       ],
-       "correct_answer": "B",
-       "explanation": "The lecture defines the knowledge base as the component that contains the facts, rules, and specialized knowledge required to solve problems in a particular domain.",
-       "source": {
-        "lecture": "Introduction to AI and Expert Systems",
-        "topic": "Components of an Expert System",
-        "page": 6,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L01-Q008",
-       "type": "mcq",
-       "difficulty": "easy",
-       "question_text": "Which component of an expert system is responsible for applying rules to facts to derive conclusions?",
-       "options": [
-        {
-         "option_id": "A",
-         "text": "Knowledge Base"
-        },
-        {
-         "option_id": "B",
-         "text": "Inference Engine"
-        },
-        {
-         "option_id": "C",
-         "text": "User Interface"
-        },
-        {
-         "option_id": "D",
-         "text": "Working Memory"
-        }
-       ],
-       "correct_answer": "B",
-       "explanation": "The lecture states that the inference engine is responsible for applying rules to available facts to derive conclusions and make recommendations.",
-       "source": {
-        "lecture": "Introduction to AI and Expert Systems",
-        "topic": "Components of an Expert System",
-        "page": 7,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L01-Q009",
-       "type": "mcq",
-       "difficulty": "medium",
-       "question_text": "What is the role of the Explanation Facility in an expert system?",
-       "options": [
-        {
-         "option_id": "A",
-         "text": "Stores specialized facts and rules"
-        },
-        {
-         "option_id": "B",
-         "text": "Applies rules to derive conclusions"
-        },
-        {
-         "option_id": "C",
-         "text": "Explains the reasoning behind conclusions and identifies rules used"
-        },
-        {
-         "option_id": "D",
-         "text": "Allows users to enter data"
-        }
-       ],
-       "correct_answer": "C",
-       "explanation": "The lecture states that the explanation facility explains the reasoning behind conclusions and identifies the rules used.",
-       "source": {
-        "lecture": "Introduction to AI and Expert Systems",
-        "topic": "Components of an Expert System",
-        "page": 9,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L01-Q010",
-       "type": "true_false",
-       "difficulty": "easy",
-       "question_text": "The Inference Engine and the User Interface are the same component.",
-       "correct_answer": false,
-       "explanation": "The inference engine applies rules and derives conclusions, while the user interface enables interaction with the user.",
-       "correction": "The Inference Engine applies rules and derives conclusions, whereas the User Interface allows users to enter information and view results.",
-       "source": {
-        "lecture": "Introduction to AI and Expert Systems",
-        "topic": "Components of an Expert System",
-        "page": 8,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L01-Q011",
-       "type": "essay",
-       "difficulty": "medium",
-       "question_text": "Explain the main components of an expert system and the function of each component.",
-       "max_score": 10,
-       "model_answer": "A traditional expert system consists of several main components: 1) Knowledge Base: Stores specialized facts and rules. 2) Inference Engine: Applies rules and derives conclusions. 3) Working Memory: Stores facts and information related to the current problem. 4) User Interface: Allows users to enter information and view results. 5) Explanation Facility: Explains the reasoning behind conclusions and identifies the rules used. 6) Knowledge Acquisition Component: Supports the collection, addition, and updating of knowledge.",
-       "grading_rubric": [
-        {
-         "criterion": "Knowledge Base",
-         "description": "Explains it stores specialized facts and rules.",
-         "points": 2
-        },
-        {
-         "criterion": "Inference Engine",
-         "description": "Explains it applies rules and derives conclusions.",
-         "points": 2
-        },
-        {
-         "criterion": "Working Memory",
-         "description": "Explains it stores facts about the current problem.",
-         "points": 1
-        },
-        {
-         "criterion": "User Interface",
-         "description": "Explains it allows user interaction.",
-         "points": 1
-        },
-        {
-         "criterion": "Explanation Facility",
-         "description": "Explains it clarifies the reasoning behind conclusions.",
-         "points": 2
-        },
-        {
-         "criterion": "Knowledge Acquisition",
-         "description": "Explains it supports collecting and updating knowledge.",
-         "points": 2
-        }
-       ],
-       "grading_notes": "Accept accurate descriptions of each component based on the lecture.",
-       "source": {
-        "lecture": "Introduction to AI and Expert Systems",
-        "topic": "Components of an Expert System",
-        "page": 6,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "lecture_number": 2,
-   "lecture_title": "Knowledge Representation and Rule-Based Systems",
-   "topics": [
-    {
-     "topic_name": "Knowledge Representation",
-     "questions": [
-      {
-       "question_id": "L02-Q001",
-       "type": "mcq",
-       "difficulty": "easy",
-       "question_text": "What is Declarative Knowledge?",
-       "options": [
-        {
-         "option_id": "A",
-         "text": "Knowledge about how to perform a task"
-        },
-        {
-         "option_id": "B",
-         "text": "Factual statements such as 'Birds have wings' or 'Cairo is in Egypt'"
-        },
-        {
-         "option_id": "C",
-         "text": "Knowledge represented as IF-THEN rules"
-        },
-        {
-         "option_id": "D",
-         "text": "Procedural steps for problem solving"
-        }
-       ],
-       "correct_answer": "B",
-       "explanation": "The lecture defines declarative knowledge as factual statements like 'Birds have wings', 'Ahmed is an engineer', and 'Cairo is in Egypt'.",
-       "source": {
-        "lecture": "Knowledge Representation and Rule-Based Systems",
-        "topic": "Knowledge Representation",
-        "page": 2,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L02-Q002",
-       "type": "mcq",
-       "difficulty": "medium",
-       "question_text": "What is Procedural Knowledge?",
-       "options": [
-        {
-         "option_id": "A",
-         "text": "Factual statements about the world"
-        },
-        {
-         "option_id": "B",
-         "text": "Knowledge about how to perform something, often represented as IF-THEN rules"
-        },
-        {
-         "option_id": "C",
-         "text": "Declarative facts stored in a database"
-        },
-        {
-         "option_id": "D",
-         "text": "Knowledge about relationships between concepts"
-        }
-       ],
-       "correct_answer": "B",
-       "explanation": "The lecture defines procedural knowledge as knowledge about how something is performed, such as 'IF temperature > 100 THEN turn cooling system ON'.",
-       "source": {
-        "lecture": "Knowledge Representation and Rule-Based Systems",
-        "topic": "Knowledge Representation",
-        "page": 2,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L02-Q003",
-       "type": "mcq",
-       "difficulty": "medium",
-       "question_text": "Which of the following is a method of Knowledge Representation?",
-       "options": [
-        {
-         "option_id": "A",
-         "text": "Production Rules"
-        },
-        {
-         "option_id": "B",
-         "text": "Semantic Networks"
-        },
-        {
-         "option_id": "C",
-         "text": "Frames"
-        },
-        {
-         "option_id": "D",
-         "text": "All of the above"
-        }
-       ],
-       "correct_answer": "D",
-       "explanation": "The lecture lists Production Rules, Semantic Networks, Frames, and Logic as methods of knowledge representation.",
-       "source": {
-        "lecture": "Knowledge Representation and Rule-Based Systems",
-        "topic": "Knowledge Representation",
-        "page": 14,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L02-Q004",
-       "type": "true_false",
-       "difficulty": "easy",
-       "question_text": "Facts are pieces of information that the system considers to be true.",
-       "correct_answer": true,
-       "explanation": "The lecture defines a fact as information that the system considers true, such as 'Patient(Fahmy)' or 'HasFever(Fahmy)'.",
-       "correction": null,
-       "source": {
-        "lecture": "Knowledge Representation and Rule-Based Systems",
-        "topic": "Knowledge Representation",
-        "page": 3,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L02-Q005",
-       "type": "essay",
-       "difficulty": "medium",
-       "question_text": "Explain Knowledge Representation and its main methods.",
-       "max_score": 10,
-       "model_answer": "Knowledge Representation is the process of organizing information and expertise into a form that a computer can store, process, and use for reasoning. The main methods include: Production Rules (representing knowledge using IF-THEN rules), Semantic Networks (representing relationships between concepts), Frames (organizing knowledge into structured entities with attributes and values), and Logic (expressing facts and relationships using logical statements). The appropriate method depends on the nature of the problem and the design of the expert system.",
-       "grading_rubric": [
-        {
-         "criterion": "Definition of Knowledge Representation",
-         "description": "Explains it as organizing information for computer storage and reasoning.",
-         "points": 2
-        },
-        {
-         "criterion": "Production Rules",
-         "description": "Explains IF-THEN representation.",
-         "points": 2
-        },
-        {
-         "criterion": "Semantic Networks",
-         "description": "Explains representing relationships between concepts.",
-         "points": 2
-        },
-        {
-         "criterion": "Frames",
-         "description": "Explains structured entities with attributes and values.",
-         "points": 2
-        },
-        {
-         "criterion": "Logic",
-         "description": "Explains logical statements for facts and relationships.",
-         "points": 2
-        }
-       ],
-       "grading_notes": "Accept accurate descriptions of each method from the lecture.",
-       "source": {
-        "lecture": "Knowledge Representation and Rule-Based Systems",
-        "topic": "Knowledge Representation",
-        "page": 14,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      }
-     ]
+      "title": "Q12 - Expert System vs Human Expert",
+      "columns": [
+        "Comparison Aspect",
+        "Expert System",
+        "Human Expert"
+      ],
+      "rows": [
+        [
+          "Source of knowledge",
+          "Knowledge represented within the system",
+          "Education, experience, and practical learning"
+        ],
+        [
+          "Working speed",
+          "Fast for problems within its designed scope",
+          "Varies according to the person and problem"
+        ],
+        [
+          "Unfamiliar cases",
+          "May struggle outside its knowledge domain",
+          "Can use judgment and broader experience"
+        ],
+        [
+          "Availability",
+          "Can operate whenever the system is available",
+          "May not always be available and requires rest"
+        ],
+        [
+          "Explanation",
+          "Can present the rules used",
+          "Can explain decisions using professional experience"
+        ],
+        [
+          "Flexibility",
+          "Limited by the knowledge and capabilities represented in the system",
+          "Often more flexible in complex or unfamiliar situations"
+        ]
+      ]
     },
     {
-     "topic_name": "Production Rules and Inference",
-     "questions": [
-      {
-       "question_id": "L02-Q006",
-       "type": "mcq",
-       "difficulty": "easy",
-       "question_text": "What is the structure of a Production Rule?",
-       "options": [
-        {
-         "option_id": "A",
-         "text": "INPUT-PROCESS-OUTPUT"
-        },
-        {
-         "option_id": "B",
-         "text": "IF condition THEN conclusion/action"
-        },
-        {
-         "option_id": "C",
-         "text": "BEGIN-END"
-        },
-        {
-         "option_id": "D",
-         "text": "FOR-WHILE"
-        }
-       ],
-       "correct_answer": "B",
-       "explanation": "The lecture states that production rules are commonly written using the structure: IF condition THEN conclusion/action.",
-       "source": {
-        "lecture": "Knowledge Representation and Rule-Based Systems",
-        "topic": "Production Rules and Inference",
-        "page": 4,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L02-Q007",
-       "type": "mcq",
-       "difficulty": "medium",
-       "question_text": "What does the Inference Engine do?",
-       "options": [
-        {
-         "option_id": "A",
-         "text": "Stores specialized facts and rules"
-        },
-        {
-         "option_id": "B",
-         "text": "Searches for rules that can be applied based on current facts to derive conclusions"
-        },
-        {
-         "option_id": "C",
-         "text": "Provides a user interface"
-        },
-        {
-         "option_id": "D",
-         "text": "Explains the reasoning behind conclusions"
-        }
-       ],
-       "correct_answer": "B",
-       "explanation": "The lecture states that the inference engine searches for rules that can be applied based on current facts and derives conclusions.",
-       "source": {
-        "lecture": "Knowledge Representation and Rule-Based Systems",
-        "topic": "Production Rules and Inference",
-        "page": 5,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L02-Q008",
-       "type": "mcq",
-       "difficulty": "medium",
-       "question_text": "What is Forward Chaining?",
-       "options": [
-        {
-         "option_id": "A",
-         "text": "Goal-driven reasoning that starts with a hypothesis"
-        },
-        {
-         "option_id": "B",
-         "text": "Data-driven reasoning that starts with available facts and derives conclusions"
-        },
-        {
-         "option_id": "C",
-         "text": "A method for storing facts in a database"
-        },
-        {
-         "option_id": "D",
-         "text": "A type of user interface"
-        }
-       ],
-       "correct_answer": "B",
-       "explanation": "The lecture states that forward chaining is data-driven reasoning that starts from known facts and proceeds forward to derive conclusions.",
-       "source": {
-        "lecture": "Knowledge Representation and Rule-Based Systems",
-        "topic": "Production Rules and Inference",
-        "page": 17,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L02-Q009",
-       "type": "mcq",
-       "difficulty": "medium",
-       "question_text": "What is Backward Chaining?",
-       "options": [
-        {
-         "option_id": "A",
-         "text": "Data-driven reasoning that starts with facts"
-        },
-        {
-         "option_id": "B",
-         "text": "Goal-driven reasoning that starts with a goal or hypothesis and searches for evidence to support it"
-        },
-        {
-         "option_id": "C",
-         "text": "A method for sorting data"
-        },
-        {
-         "option_id": "D",
-         "text": "A type of production rule"
-        }
-       ],
-       "correct_answer": "B",
-       "explanation": "The lecture states that backward chaining is goal-driven reasoning that starts with a goal or hypothesis and determines whether it can be supported.",
-       "source": {
-        "lecture": "Knowledge Representation and Rule-Based Systems",
-        "topic": "Production Rules and Inference",
-        "page": 17,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L02-Q010",
-       "type": "mcq",
-       "difficulty": "easy",
-       "question_text": "Who is responsible for transforming expert knowledge into rules that a computer can use?",
-       "options": [
-        {
-         "option_id": "A",
-         "text": "Knowledge Engineer"
-        },
-        {
-         "option_id": "B",
-         "text": "End User"
-        },
-        {
-         "option_id": "C",
-         "text": "Computer Operator"
-        },
-        {
-         "option_id": "D",
-         "text": "Network Manager"
-        }
-       ],
-       "correct_answer": "A",
-       "explanation": "The lecture states that the knowledge engineer is responsible for acquiring knowledge from domain experts and transforming it into facts and rules that an expert system can use.",
-       "source": {
-        "lecture": "Knowledge Representation and Rule-Based Systems",
-        "topic": "Production Rules and Inference",
-        "page": 12,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L02-Q011",
-       "type": "mcq",
-       "difficulty": "medium",
-       "question_text": "Which of the following is a disadvantage of expert systems?",
-       "options": [
-        {
-         "option_id": "A",
-         "text": "The ability to store knowledge"
-        },
-        {
-         "option_id": "B",
-         "text": "The speed of applying rules"
-        },
-        {
-         "option_id": "C",
-         "text": "The difficulty of acquiring and updating knowledge"
-        },
-        {
-         "option_id": "D",
-         "text": "The ability to explain conclusions"
-        }
-       ],
-       "correct_answer": "C",
-       "explanation": "The lecture lists difficulty in acquiring knowledge from experts, potentially high development and maintenance costs, and the need for regular knowledge-base updates as disadvantages.",
-       "source": {
-        "lecture": "Knowledge Representation and Rule-Based Systems",
-        "topic": "Production Rules and Inference",
-        "page": 15,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L02-Q012",
-       "type": "true_false",
-       "difficulty": "easy",
-       "question_text": "Forward chaining starts with a goal or hypothesis to determine whether it can be supported.",
-       "correct_answer": false,
-       "explanation": "Forward chaining starts with available facts and derives conclusions. Backward chaining starts with a goal or hypothesis.",
-       "correction": "Forward chaining starts with available facts, while backward chaining starts with a goal or hypothesis.",
-       "source": {
-        "lecture": "Knowledge Representation and Rule-Based Systems",
-        "topic": "Production Rules and Inference",
-        "page": 17,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L02-Q013",
-       "type": "true_false",
-       "difficulty": "medium",
-       "question_text": "Production rules use an IF-THEN structure to represent knowledge.",
-       "correct_answer": true,
-       "explanation": "The lecture states that production rules are commonly written using the structure: IF condition THEN conclusion/action.",
-       "correction": null,
-       "source": {
-        "lecture": "Knowledge Representation and Rule-Based Systems",
-        "topic": "Production Rules and Inference",
-        "page": 4,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L02-Q014",
-       "type": "essay",
-       "difficulty": "hard",
-       "question_text": "Compare Forward Chaining and Backward Chaining, explaining the starting point, reasoning direction, objective, and application of each.",
-       "max_score": 10,
-       "model_answer": "Forward Chaining: Starting point is available facts; reasoning direction is from facts to conclusions; objective is to discover conclusions that follow from known facts; application is diagnosing a problem from observed symptoms. Backward Chaining: Starting point is a goal or hypothesis to be verified; reasoning direction is from a goal to the evidence needed; objective is to determine whether a specific hypothesis is supported; application is testing whether a particular fault is the cause. Example of forward chaining: Fact: motor temperature is high. Rule: IF temperature is high THEN check cooling system. Conclusion: system recommends checking the cooling system. Example of backward chaining: Goal: determine whether the cooling system is faulty. The system examines facts and evidence related to this goal and determines whether the conditions required to support the conclusion are satisfied.",
-       "grading_rubric": [
-        {
-         "criterion": "Forward chaining starting point and direction",
-         "description": "Explains it starts with available facts and reasons from facts to conclusions.",
-         "points": 2
-        },
-        {
-         "criterion": "Forward chaining objective and application",
-         "description": "Explains discovering conclusions from facts and diagnosing from symptoms.",
-         "points": 2
-        },
-        {
-         "criterion": "Backward chaining starting point and direction",
-         "description": "Explains it starts with a goal and reasons from goal to evidence.",
-         "points": 2
-        },
-        {
-         "criterion": "Backward chaining objective and application",
-         "description": "Explains verifying a hypothesis and testing a specific fault.",
-         "points": 2
-        },
-        {
-         "criterion": "Examples",
-         "description": "Provides valid examples for both forward and backward chaining.",
-         "points": 2
-        }
-       ],
-       "grading_notes": "Accept accurate comparisons and examples from the lecture.",
-       "source": {
-        "lecture": "Knowledge Representation and Rule-Based Systems",
-        "topic": "Production Rules and Inference",
-        "page": 17,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      },
-      {
-       "question_id": "L02-Q015",
-       "type": "essay",
-       "difficulty": "hard",
-       "question_text": "Design an expert system for diagnosing air conditioner faults. Write three production rules and explain how the inference engine would use them.",
-       "max_score": 10,
-       "model_answer": "Rule 1: IF the air conditioner does not operate AND the power supply is disconnected THEN the problem is a power supply interruption. Rule 2: IF the air conditioner operates AND cooling is weak THEN check the refrigerant level. Rule 3: IF the air conditioner does not operate AND the power supply is connected THEN check the electrical fuse. The inference engine matches facts entered by the user (e.g., whether the unit operates, whether power is connected, whether cooling is weak) with the conditions of the rules, identifies the applicable rule, and derives the appropriate conclusion. For example, if the user enters that the unit does not operate and the power supply is disconnected, the inference engine fires Rule 1 and concludes that the problem is a power supply interruption.",
-       "grading_rubric": [
-        {
-         "criterion": "Rule 1",
-         "description": "Provides a valid IF-THEN rule for power supply interruption.",
-         "points": 2
-        },
-        {
-         "criterion": "Rule 2",
-         "description": "Provides a valid IF-THEN rule for weak cooling.",
-         "points": 2
-        },
-        {
-         "criterion": "Rule 3",
-         "description": "Provides a valid IF-THEN rule for electrical fuse check.",
-         "points": 2
-        },
-        {
-         "criterion": "Inference engine explanation",
-         "description": "Explains how the inference engine matches facts with rule conditions and derives conclusions.",
-         "points": 2
-        },
-        {
-         "criterion": "Example application",
-         "description": "Provides a concrete example of applying a rule to reach a conclusion.",
-         "points": 2
-        }
-       ],
-       "grading_notes": "Accept any valid rules and explanation that correctly demonstrate the use of production rules and inference.",
-       "source": {
-        "lecture": "Knowledge Representation and Rule-Based Systems",
-        "topic": "Production Rules and Inference",
-        "page": 20,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "en",
-       "origin": "zanqa",
-       "tags": []
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "lecture_number": 3,
-   "lecture_title": "Added practice",
-   "topics": [
+      "title": "Q13 - Knowledge Base vs Working Memory",
+      "columns": [
+        "Comparison Aspect",
+        "Knowledge Base",
+        "Working Memory"
+      ],
+      "rows": [
+        [
+          "Content",
+          "Specialized facts and rules",
+          "Facts about the current case and temporary results"
+        ],
+        [
+          "Function",
+          "Provides the knowledge needed for problem-solving",
+          "Holds information about the problem during reasoning"
+        ],
+        [
+          "Usage",
+          "Used across multiple cases",
+          "Usually changes from one case to another"
+        ],
+        [
+          "Example",
+          "A rule stating that excessive load may increase motor temperature",
+          "A fact stating that the current motor is operating under excessive load"
+        ]
+      ]
+    },
     {
-     "topic_name": "Added practice",
-     "questions": [
-      {
-       "question_id": "expert-001",
-       "type": "true_false",
-       "difficulty": null,
-       "question_text": "قاعدة المعرفة تحتوي على قواعد وحقائق متخصصة",
-       "correct_answer": true,
-       "explanation": "ده تعريفها الحرفي.",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-002",
-       "type": "true_false",
-       "difficulty": null,
-       "question_text": "محرك الاستدلال هو نفسه واجهة المستخدم",
-       "correct_answer": false,
-       "explanation": "المحرك بيطبّق القواعد، والواجهة بتتفاعل مع المستخدم.",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-003",
-       "type": "true_false",
-       "difficulty": null,
-       "question_text": "يمكن استخدام الأنظمة الخبيرة في تشخيص أعطال المعدات الصناعية",
-       "correct_answer": true,
-       "explanation": "من أشهر تطبيقاتها (الصيانة الصناعية).",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-004",
-       "type": "true_false",
-       "difficulty": null,
-       "question_text": "يجب أن يتعلم كل نظام خبير ذاتيًا من البيانات",
-       "correct_answer": false,
-       "explanation": "الأنظمة التقليدية بتعتمد على معرفة وقواعد بيحددها الخبراء، والتعلّم الذاتي مش شرط.",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-005",
-       "type": "true_false",
-       "difficulty": null,
-       "question_text": "الاستدلال الأمامي يستخدم الحقائق المتاحة للوصول لنتائج جديدة",
-       "correct_answer": true,
-       "explanation": "ده تعريفه: مدفوع بالبيانات.",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-006",
-       "type": "true_false",
-       "difficulty": null,
-       "question_text": "تقتصر الأنظمة الخبيرة على المجال الطبي فقط",
-       "correct_answer": false,
-       "explanation": "بتستخدم في الطب والصناعة والزراعة والهندسة وغيرها.",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-007",
-       "type": "true_false",
-       "difficulty": null,
-       "question_text": "يمكن تمثيل المعرفة باستخدام قواعد IF–THEN",
-       "correct_answer": true,
-       "explanation": "قواعد الإنتاج أشهر طرق التمثيل.",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-008",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "عرّف المصطلحات الآتية: 1. الذكاء الاصطناعي. 2. الأنظمة الخبيرة. 3. قاعدة المعرفة. 4. محرك الاستدلال. 5. واجهة المستخدم.",
-       "model_answer": "1. الذكاء الاصطناعي: فرع من علوم الحاسوب يهدف إلى تطوير أنظمة تستطيع تنفيذ مهام تتطلب عادةً قدرات بشرية، مثل التعلم والاستدلال وحل المشكلات. 2. الأنظمة الخبيرة: برامج حاسوبية تستخدم المعرفة المتخصصة وقواعد الاستدلال لحل مشكلات محددة بطريقة تحاكي بعض جوانب تفكير الخبراء. 3. قاعدة المعرفة: الجزء الذي يحتوي على الحقائق والقواعد والمعرفة المتخصصة اللازمة لحل المشكلات. 4. محرك الاستدلال: الجزء المسؤول عن تطبيق القواعد على الحقائق المتاحة للوصول إلى نتائج واستنتاجات. 5. واجهة المستخدم: الوسيلة التي يتفاعل من خلالها المستخدم مع النظام لإدخال البيانات والحصول على النتائج.",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-009",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "ما المقصود بالنظام الخبير؟ وما أهم أهدافه؟",
-       "model_answer": "النظام الخبير هو نظام حاسوبي يعتمد على المعرفة المتخصصة في مجال معين، ويستخدم قواعد منطقية وآليات استدلال لتقديم حلول أو توصيات للمشكلات. ومن أهم أهدافه: • المساعدة في اتخاذ القرارات. • تشخيص المشكلات والأعطال. • توفير الخبرة المتخصصة عند الحاجة. • تقليل الوقت اللازم للوصول إلى الحل. • المحافظة على المعرفة والخبرات المتخصصة وإمكانية إعادة استخدامها.",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-010",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "عرّف هندسة المعرفة، ووضح أهميتها.",
-       "model_answer": "هندسة المعرفة هي عملية جمع المعرفة من الخبراء والمصادر المتخصصة. ثم تحليلها وتنظيمها وتمثيلها بطريقة يستطيع النظام الخبير استخدامها. وتتمثل أهميتها في تحويل الخبرة البشرية إلى قواعد وحقائق منظمة؛ مما يسمح للحاسوب باستخدامها في تحليل المشكلات واستنتاج الحلول.",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-011",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "ما المقصود بقواعد الإنتاج؟ اذكر مثالا.",
-       "model_answer": "قواعد الإنتاج هي قواعد تستخدم لتمثيل المعرفة في صورة شروط ونتائج، وغالبًا ما تكتب باستخدام الصيغة: لو تحقق الشرط يبقى النتيجة. أي: إذا تحقق الشرط، فإن النظام يستنتج النتيجة أو ينفذ الإجراء المحدد. مثال: لو درجة الحرارة مرتفعة، يبقى افحص نظام التبريد. المعنى: إذا كانت درجة الحرارة مرتفعة، فيجب فحص نظام التبريد.",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-012",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "عرّف خبير المجال ومهندس المعرفة، ووضح الفرق بينهما.",
-       "model_answer": "• خبير المجال: شخص يمتلك معرفة وخبرة متخصصة في مجال معين، مثل الطب أو الكهرباء أو الصيانة الصناعية. • مهندس المعرفة: . شخص مسؤول عن جمع المعرفة من خبير المجال وتحويلها إلى قواعد وحقائق مناسبة للنظام الخبير. الفرق الأساسي هو أن خبير المجال يمتلك الخبرة التخصصية، بينما يعمل مهندس المعرفة على تمثيل هذه الخبرة داخل النظام الحاسوبي.",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-013",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "اشرح المكونات الأساسية للنظام الخبير ووظيفة كل مكون.",
-       "model_answer": "يتكون النظام الخبير التقليدي من عدة أجزاء أساسية: 1. قاعدة المعرفة: تخزن الحقائق والقواعد المتخصصة. 2. محرك الاستدلال: يطبق القواعد ويستنتج النتائج. 3. الذاكرة العاملة: تحتفظ بالحقائق والبيانات المتعلقة بالمشكلة الحالية. 4. واجهة المستخدم: تسمح بإدخال المعلومات وعرض النتائج. 5. وحدة تفسير النتائج: توضح أسباب الوصول إلى النتيجة.",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-014",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "اشرح خطوات عمل النظام الخبير منذ إدخال المشكلة حتى الوصول إلى الحل.",
-       "model_answer": "تتم عملية العمل عادةً وفق الخطوات التالية: 1. يدخل المستخدم بيانات المشكلة. 2. تُحفظ الحقائق المتعلقة بالمشكلة في الذاكرة العاملة. 3. يفحص محرك الاستدلال القواعد الموجودة في قاعدة المعرفة. 4. يحدد القواعد التي تنطبق شروطها على الحقائق. 5. يستنتج نتائج جديدة أو يحدد الإجراء المناسب. 6. يعرض النظام الحل أو التوصية للمستخدم. 7. يمكن لوحدة تفسير النتائج توضيح كيفية الوصول إلى الحل. مثال: إذا أدخل المستخدم أن محركًا كهربائيًا ترتفع درجة حرارته؛ فقد يستخدم النظام قواعد متخصصة لتحديد الأسباب المحتملة، مثل زيادة الحمل أو ضعف التهوية، ثم يقترح الفحوص المناسبة.",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-015",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "ما المقصود بتمثيل المعرفة؟ وما أهم طرقه؟",
-       "model_answer": "تمثيل المعرفة هو تنظيم المعلومات والخبرات في صيغة يستطيع الحاسوب تخزينها ومعالجتها واستخدامها في الاستدلال. ومن أهم طرق تمثيل المعرفة: • قواعد الإنتاج: تمثيل المعرفة بقواعد لو يبقى. • الشبكات الدلالية: تمثيل العلاقات بين المفاهيم. • الأطر المعرفية: تنظيم المعلومات في صورة كيانات لها خصائص وقيم. • المنطق: التعبير عن الحقائق والعلاقات باستخدام صيغ منطقية.",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-016",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "اذكر أهم تطبيقات الأنظمة الخبيرة مع مثال لكل تطبيق.",
-       "model_answer": "1. الطب: المساعدة في تحليل الأعراض وتحديد التشخيصات المحتملة. 2. الصناعة: تشخيص أعطال الآلات والمعدات. 3. الزراعة: المساعدة في تحديد أمراض النباتات وطرق التعامل معها. 4. التعليم: تقديم إرشادات تعليمية مناسبة لأخطاء المتعلم. 5. المجال المصرفي: دعم تقييم بعض المخاطر واتخاذ القرارات وفق قواعد محددة. 6. الهندسة الكهربائية: المساعدة في تحليل أعطال الدوائر وأنظمة القدرة. ويجب أن تُراجع النتائج في المجالات الحساسة بواسطة المختصين، خاصة في القرارات الطبية والسلامة الصناعية.",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-017",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "وضّح أهم مميزات الأنظمة الخبيرة وعيوبها.",
-       "model_answer": "المميزات: • سرعة معالجة المشكلات المحددة. • توافر المعرفة المتخصصة باستمرار. • توحيد القرارات عند تطبيق القواعد نفسها. • إمكانية تفسير النتائج في كثير من الأنظمة القائمة على القواعد. • الاستفادة من الخبرة البشرية وتوثيقها. العيوب: • صعوبة جمع المعرفة من الخبراء. • ارتفاع تكلفة التطوير والصيانة في بعض الحالات. • محدودية التعامل مع الحالات الجديدة غير الممثلة في المعرفة المخزنة. • تأثر النتائج بجودة القواعد والحقائق. • الحاجة إلى تحديث قاعدة المعرفة باستمرار.",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-018",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "أكمل العبارات التالية. 1. يبدأ الاستدلال الأمامي من. . . . . . . . . . . . . . . . . . . . للوصول إلى النتائج. 2. يبدأ الاستدلال الخلفي من. . . . . . . . . . . . . . . . . . . . للتحقق منها. 3. الجزء الذي يسمح للمستخدم بإدخال البيانات واستقبال النتائج هو. . . . . . . . . . . . . . . . . . . . 4. تساعد وحدة تفسير النتائج على توضيح. . . . . . . . . . . . . . . . . . . . التي أدت إلى الاستنتاج. 5. من الأنظمة الخبيرة التاريخية المستخدمة في المجال الطبي نظام. . . . . . . . . . . . . . . . . . . .",
-       "model_answer": "1. الحقائق المتاحة. 2. هدف أو فرضية. 3. واجهة المستخدم. 4. القواعد والأسباب. 5. مايسن.",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-019",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "ضع علامة صح أو خطأ، مع تصحيح الخطأ. 1. تحتوي قاعدة المعرفة على قواعد وحقائق متخصصة. 2. محرك الاستدلال هو نفس واجهة المستخدم. 3. يمكن استخدام الأنظمة الخبيرة في تشخيص أعطال المعدات الصناعية. 4. يجب أن يتعلم كل نظام خبير ذاتيًا من البيانات. 5. يستخدم الاستدلال الأمامي الحقائق المتاحة للوصول إلى نتائج جديدة. 6. تقتصر الأنظمة الخبيرة على المجال الطبي فقط.",
-       "model_answer": "1. صح. 2. خطأ؛ محرك الاستدلال يطبق القواعد، بينما واجهة المستخدم مسؤولة عن التفاعل مع المستخدم. 3. صح. 4. خطأ؛ الأنظمة الخبيرة التقليدية تعتمد غالبًا على معرفة وقواعد يحددها الخبراء، ولا يشترط أن تتعلم ذاتيًا. 5. صح. 6. خطأ؛ تستخدم الأنظمة الخبيرة في الطب والصناعة والزراعة والهندسة وغيرها.",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-020",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "نظام خبير لتشخيص أعطال جهاز تكييف: لنفترض وجود نظام خبير يستخدم القواعد التالية: • القاعدة الأولى: إذا كان الجهاز لا يعمل ومصدر الكهرباء مفصولًا فإن المشكلة هي انقطاع مصدر الكهرباء. • القاعدة الثانية: إذا كان الجهاز يعمل والتبريد ضعيفًا، فيجب فحص مستوى وسيط التبريد. • القاعدة الثالثة: إذا كان الجهاز لا يعمل ومصدر الكهرباء متصلًا، فيجب فحص المصهر الكهربائي. أجب عن الأسئلة التالية: 1. ما الحقائق التي يحتاج النظام إلى معرفتها؟ 2. ما النتيجة إذا كان الجهاز لا يعمل ومصدر الكهرباء مفصولًا؟ 3. ما النتيجة إذا كان الجهاز لا يعمل ومصدر الكهرباء متصلًا؟ 4. ما دور محرك الاستدلال في هذه العملية؟ 5. اكتب قاعدة إضافية لتشخيص مشكلة أخرى في جهاز التكييف.",
-       "model_answer": "1. يحتاج إلى معرفة ما إذا كان الجهاز يعمل، وحالة مصدر الكهرباء، وما إذا كان التبريد ضعيفًا عند التشغيل. 2. يستنتج النظام أن انقطاع مصدر الكهرباء هو سبب المشكلة وفقًا للقاعدة الأولى. 3. يوصي النظام بفحص المصهر الكهربائي وفقًا للقاعدة الثالثة. 4. يطابق الحقائق التي أدخلها المستخدم مع شروط القواعد، ويحدد القاعدة المناسبة ثم يستنتج النتيجة. 5. إذا كان الجهاز يعمل وكان تدفق الهواء ضعيفًا، فيجب فحص فلتر الهواء وتنظيفه عند الحاجة.",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-021",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "اكتب موضوعًا مختصرًا عن الأنظمة الخبيرة، موضحًا مكوناتها وتطبيقاتها ومميزاتها وعيوبها.",
-       "model_answer": "الأنظمة الخبيرة هي أحد تطبيقات الذكاء الاصطناعي، وتهدف إلى استخدام المعرفة المتخصصة لحل مشكلات الاستدلال الذي يطبق القواعد للوصول إلى النتائج، بالإضافة إلى الذاكرة العاملة وواجهة المستخدم ووحدة تفسير النتائج. تستخدم الأنظمة الخبيرة في مجالات متعددة، مثل تشخيص الأمراض، وصيانة المعدات الصناعية، وتحليل الأعطال الكهربائية، والزراعة، ودعم القرارات المالية. ومن أهم مميزاتها سرعة الاستدلال، وإمكانية تخزين الخبرات وإعادة استخدامها، وتوحيد القرارات المبنية على القواعد نفسها. أما عيوبها فتشمل صعوبة جمع المعرفة، والحاجة إلى تحديث القواعد، ومحدودية التعامل مع الحالات غير المعروفة. وتظل الأنظمة الخبيرة أداة مهمة لدعم القرار، ويمكن دمجها مع تقنيات الذكاء الاصطناعي الحديثة لتحسين قدرتها على معالجة المشكلات، مع ضرورة مراجعة نتائجها بواسطة المتخصصين في التطبيقات الحساسة.",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-022",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "الجزء المسؤول عن تطبيق قواعد المعرفة",
-       "model_answer": "محرك الاستدلال",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-023",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "أي مما يلي يمثل قاعدة إنتاج؟",
-       "model_answer": "IF الحرارة مرتفعة THEN افحص نظام التبريد",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-024",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "أي أسلوب يبدأ بهدف ثم يبحث عن الأدلة؟",
-       "model_answer": "الاستدلال الخلفي",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-025",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "من المسؤول عن تحويل معرفة الخبير لقواعد؟",
-       "model_answer": "مهندس المعرفة",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      },
-      {
-       "question_id": "expert-026",
-       "type": "essay",
-       "difficulty": null,
-       "question_text": "أي مما يلي من عيوب الأنظمة الخبيرة؟",
-       "model_answer": "صعوبة جمع المعرفة وتحديثها",
-       "explanation": "",
-       "source": {
-        "lecture": "Added practice",
-        "topic": "Added practice",
-        "page": null,
-        "slide": null
-       },
-       "approval_status": "pending",
-       "review_notes": [],
-       "lang": "ar",
-       "origin": "exam-banks",
-       "tags": []
-      }
-     ]
+      "title": "Q14 - Forward Chaining vs Backward Chaining",
+      "columns": [
+        "Comparison Aspect",
+        "Forward Chaining",
+        "Backward Chaining"
+      ],
+      "rows": [
+        [
+          "Starting point",
+          "Available facts",
+          "A goal or hypothesis to be verified"
+        ],
+        [
+          "Reasoning direction",
+          "From facts to conclusions",
+          "From a goal to the evidence needed"
+        ],
+        [
+          "Objective",
+          "Discover conclusions that follow from known facts",
+          "Determine whether a specific hypothesis is supported"
+        ],
+        [
+          "Application",
+          "Diagnosing a problem from observed symptoms",
+          "Testing whether a particular fault is the cause"
+        ]
+      ]
     }
-   ]
-  }
- ],
- "tables": [
-  {
-   "title": "١١ · الذكاء الاصطناعي مقابل الأنظمة الخبيرة",
-   "columns": [
-    "وجه المقارنة",
-    "الذكاء الاصطناعي",
-    "الأنظمة الخبيرة"
-   ],
-   "rows": [
-    [
-     "المفهوم",
-     "مجال واسع لتطوير أنظمة ذكية",
-     "تطبيق متخصص جوه الذكاء الاصطناعي"
-    ],
-    [
-     "الهدف",
-     "مهام زي التعلّم والتخطيط والاستدلال",
-     "حل مشكلات متخصصة بمعرفة المجال"
-    ],
-    [
-     "الأساليب",
-     "تعلّم الآلة، الاستدلال، التخطيط...",
-     "قواعد معرفة + محرك استدلال (تقليديًا)"
-    ],
-    [
-     "مثال",
-     "نظام التعرّف على الصور",
-     "نظام تشخيص أعطال المعدات"
-    ]
-   ]
-  },
-  {
-   "title": "١٢ · النظام الخبير مقابل الخبير البشري",
-   "columns": [
-    "وجه المقارنة",
-    "النظام الخبير",
-    "الخبير البشري"
-   ],
-   "rows": [
-    [
-     "مصدر المعرفة",
-     "معرفة ممثّلة داخل النظام",
-     "دراسة وخبرة وتجربة"
-    ],
-    [
-     "سرعة العمل",
-     "سريع في المسائل اللي اتصمم لها",
-     "بتختلف حسب الشخص والمشكلة"
-    ],
-    [
-     "الحالات الجديدة",
-     "ممكن يتعثر برّه نطاق معرفته",
-     "بيقدر يستخدم حكم وخبرة أوسع"
-    ],
-    [
-     "التوافر",
-     "بيشتغل طول ما النظام شغّال",
-     "بيحتاج راحة ومش دايمًا متاح"
-    ],
-    [
-     "التفسير",
-     "بيعرض القواعد المستخدمة",
-     "بيفسّر من خبرته"
-    ],
-    [
-     "المرونة",
-     "محدودة بما تم تمثيله",
-     "غالبًا أكثر مرونة في المواقف المعقدة"
-    ]
-   ]
-  },
-  {
-   "title": "١٣ · قاعدة المعرفة مقابل الذاكرة العاملة",
-   "columns": [
-    "وجه المقارنة",
-    "قاعدة المعرفة",
-    "الذاكرة العاملة"
-   ],
-   "rows": [
-    [
-     "المحتوى",
-     "قواعد وحقائق متخصصة",
-     "حقائق الحالة الحالية والنتائج المؤقتة"
-    ],
-    [
-     "الوظيفة",
-     "توفير المعرفة اللازمة للحل",
-     "الاحتفاظ ببيانات المشكلة أثناء الاستدلال"
-    ],
-    [
-     "الاستخدام",
-     "بتتستخدم في حالات كتير",
-     "بتتغير من مشكلة لمشكلة"
-    ],
-    [
-     "مثال",
-     "قاعدة: زيادة الحمل قد ترفع حرارة المحرك",
-     "حقيقة: المحرك حاليًا شغّال بحمل مرتفع"
-    ]
-   ]
-  },
-  {
-   "title": "١٤ · الاستدلال الأمامي مقابل الخلفي",
-   "columns": [
-    "وجه المقارنة",
-    "Forward Chaining",
-    "Backward Chaining"
-   ],
-   "rows": [
-    [
-     "نقطة البداية",
-     "الحقائق المتاحة",
-     "هدف أو فرضية عايز تتحقق منها"
-    ],
-    [
-     "اتجاه التفكير",
-     "من الحقائق للنتائج",
-     "من الهدف للأدلة المطلوبة"
-    ],
-    [
-     "الهدف",
-     "اكتشاف كل النتائج الممكنة",
-     "التحقق من صحة فرضية معيّنة"
-    ],
-    [
-     "الاستخدام",
-     "التشخيص انطلاقًا من الأعراض",
-     "اختبار ما إذا كان عطل معيّن هو السبب"
-    ]
-   ]
-  }
- ],
- "slug": "expert-systems"
+  ],
+  "slug": "expert-systems"
 }
