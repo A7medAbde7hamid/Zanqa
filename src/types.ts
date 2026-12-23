@@ -24,7 +24,7 @@ export type Question = {
   approval_status?: string;
   review_notes?: string[];
   lang: 'en' | 'ar';
-  origin: 'zanqa' | 'exam-banks';
+  origin: 'zanqa' | 'exam-banks' | 'ait304';
   tags?: string[];
   note?: string;
 };
