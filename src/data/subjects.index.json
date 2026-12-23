@@ -60,17 +60,21 @@
    "past": true,
    "primaryLang": "en",
    "langs": {
-    "en": 333
+    "en": 310
    },
-   "questions": 333,
+   "questions": 310,
    "materials": "Data Science",
    "lectures": [
-    "Introduction to Data Science",
-    "Comprehensive Assessment Bank",
-    "Added practice"
+    "Data science and AI shape how decisions are made",
+    "Learning from Big Data",
+    "Neural Networks",
+    "Deep Learning and Deep Big Data Analytics",
+    "Artificial Intelligence and Image Analysis",
+    "Data Science in Radiology",
+    "Ontology and Natural Language Processing"
    ],
    "tables": 0,
-   "essays": 30
+   "essays": 10
   },
   {
    "slug": "expert-systems",
